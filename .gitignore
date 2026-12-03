@@ -1,0 +1,14 @@
+# dipendenze e cache
+node_modules/
+.cache/
+.next/
+.DS_Store
+*.log
+npm-debug.log*
+
+# screenshot di lavoro e file temporanei
+screenshots/
+tmp/
+*.tmp
+.idea/
+.vscode/

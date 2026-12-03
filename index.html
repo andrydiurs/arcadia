@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arcadia — le notizie dello spazio, sulla mappa</title>
+  <meta name="description" content="Arcadia: le notizie dello spazio, sulla mappa. Anteprima con notizie da Astrospace, NASA ed ESA su Terra, Luna, Marte e il Sistema Solare." />
+  <meta name="theme-color" content="#16122a" />
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="./assets/favicon.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+  <meta property="og:title" content="Arcadia" />
+  <meta property="og:description" content="Le notizie dello spazio, sulla mappa." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://andrydiurs.github.io/arcadia/" />
+  <meta property="og:image" content="https://andrydiurs.github.io/arcadia/docs/og.jpg" />
+  <meta property="og:locale" content="it_IT" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Arcadia" />
+  <meta name="twitter:description" content="Le notizie dello spazio, sulla mappa." />
+  <meta name="twitter:image" content="https://andrydiurs.github.io/arcadia/docs/og.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="globe-root"><div id="labels"></div><div class="bottomleft"><nav id="ladder" class="ladder" aria-label="Livello di zoom"></nav><div id="scene-note" class="scene-note"></div></div></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="row">
+        <h1>Arcadia</h1>
+        <div class="tag">Anteprima</div>
+      </div>
+      <p class="sub">Le notizie dello spazio, sulla mappa</p>
+    </div>
+    <div class="topright">
+      <nav class="bodies" aria-label="Scelta rapida: Terra, Luna, Marte, L2, Sistema Solare">
+        <button type="button" data-body="earth" class="active">Terra<span class="n">0</span></button>
+        <button type="button" data-body="moon">Luna<span class="n">0</span></button>
+        <button type="button" data-body="mars">Marte<span class="n">0</span></button>
+        <button type="button" data-body="l2">L2<span class="n">0</span></button>
+        <button type="button" data-body="sistema">Sistema<span class="n">0</span></button>
+      </nav>
+      <select id="goto" class="goto" aria-label="Vai a un altro corpo o livello"></select>
+      <button type="button" id="reset-view" class="ghostbtn" title="Torna alla vista iniziale del corpo o livello attuale">⟲ Vista</button>
+    </div>
+  </header>
+
+  <aside class="panel">
+    <header>
+      <h2>Ultime notizie</h2>
+      <p>Fonti: Astrospace, comunicati NASA ed ESA · orari in ora di Roma · titoli nella lingua originale</p>
+    </header>
+    <div class="filters">
+      <div class="toggles">
+        <button type="button" id="f-all" class="tog on">Tutte</button>
+        <button type="button" id="f-curated" class="tog"><span class="ic"></span>★ Scelte da Andrea</button>
+        <button type="button" id="f-sites" class="tog on">Siti fissi</button>
+      </div>
+      <div id="srcchips" class="chips srcrow" role="group" aria-label="Fonti"></div>
+      <div id="chips" class="chips" role="group" aria-label="Categorie"></div>
+      <div class="hint">Clic su una categoria = solo quella; altri clic aggiungono o tolgono.</div>
+    </div>
+    <div class="status" id="status">Caricamento…</div>
+    <article class="card" id="card"></article>
+    <div class="list-title" id="list-title"></div>
+    <div class="news-list" id="news-list"></div>
+  </aside>
+
+  <div id="tip" class="tip"></div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

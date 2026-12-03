@@ -1,0 +1,119 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "curated-news.schema.json",
+  "title": "Notizie curate da Andrea",
+  "description": "Elenco di notizie scritte a mano. Posizione: «luogo» (id in data/places.json) OPPURE «lat»+«lon» (solo terra, luna, marte); «corpo» indica il corpo (Terra, Luna, Marte, L2, Mercurio, Venere, Giove, Saturno, Urano, Nettuno, Sole). Se manca la posizione ma c'è «corpo», la notizia va nel marcatore generico del corpo.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "titolo",
+      "data"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "description": "Identificativo breve e unico (opzionale)."
+      },
+      "esempio": {
+        "type": "boolean",
+        "description": "true = mostra il badge «Esempio»; toglilo dalle notizie vere."
+      },
+      "titolo": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Titolo (resta come lo scrivi, non viene tradotto)."
+      },
+      "testo": {
+        "type": "string",
+        "description": "Commento o riassunto."
+      },
+      "link": {
+        "type": "string",
+        "format": "uri",
+        "description": "Link all'articolo."
+      },
+      "data": {
+        "type": "string",
+        "format": "date-time",
+        "description": "ISO 8601 con fuso, es. 2026-12-03T09:00:00+01:00. Mostrata in ora di Roma."
+      },
+      "corpo": {
+        "type": "string",
+        "enum": [
+          "terra",
+          "luna",
+          "marte",
+          "l2",
+          "mercurio",
+          "venere",
+          "giove",
+          "saturno",
+          "urano",
+          "nettuno",
+          "sole",
+          "earth",
+          "moon",
+          "mars",
+          "mercury",
+          "venus",
+          "jupiter",
+          "saturn",
+          "uranus",
+          "neptune",
+          "sun"
+        ],
+        "description": "Corpo su cui compare la notizia. Default: il corpo del «luogo», altrimenti terra."
+      },
+      "luogo": {
+        "type": "string",
+        "description": "id di un luogo in data/places.json (es. starbase, apollo11, jezero, jwst-l2, bepicolombo, juno)."
+      },
+      "lat": {
+        "type": "number",
+        "minimum": -90,
+        "maximum": 90,
+        "description": "Latitudine in gradi (sul corpo indicato da «corpo»)."
+      },
+      "lon": {
+        "type": "number",
+        "minimum": -180,
+        "maximum": 180,
+        "description": "Longitudine in gradi, EST positiva (per Marte converti 0–360 in -180…180)."
+      },
+      "nome_luogo": {
+        "type": "string",
+        "description": "Nome da mostrare per lat/lon."
+      },
+      "categoria": {
+        "type": "string",
+        "enum": [
+          "starship",
+          "lancio",
+          "stazioni",
+          "esplorazione",
+          "scienza",
+          "industria",
+          "altro"
+        ],
+        "description": "Se omessa, viene scelta con le parole chiave."
+      },
+      "in_evidenza": {
+        "type": "boolean",
+        "description": "true = in cima all'elenco."
+      },
+      "immagine": {
+        "type": "string",
+        "format": "uri",
+        "description": "Immagine (opzionale): usa solo immagini di cui hai i diritti o quelle ufficiali."
+      }
+    },
+    "not": {
+      "required": [
+        "luogo",
+        "lat"
+      ]
+    }
+  }
+}

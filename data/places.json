@@ -1,0 +1,2010 @@
+[
+ {
+  "id": "starbase",
+  "name": "SpaceX Starbase",
+  "body": "earth",
+  "type": "launch",
+  "lat": 25.9962,
+  "lon": -97.154423,
+  "keywords": [
+   "starbase",
+   "boca chica",
+   "olp-1",
+   "olp-2",
+   "orbital launch pad 1",
+   "orbital launch pad 2",
+   "massey's",
+   "megabay"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 – pad «Orbital Launch Pad 1»",
+  "area": "Starbase (Texas)",
+  "major": true
+ },
+ {
+  "id": "lc39a",
+  "name": "Kennedy LC-39A",
+  "body": "earth",
+  "type": "launch",
+  "lat": 28.60822681,
+  "lon": -80.60428186,
+  "keywords": [
+   "lc-39a",
+   "lc 39a",
+   "launch complex 39a",
+   "kennedy space center",
+   "ksc",
+   "pad 39a",
+   "vehicle assembly building",
+   "vab",
+   "centro spaziale kennedy"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 – «Launch Complex 39A»",
+  "area": "Cape Canaveral / KSC (Florida)",
+  "major": true
+ },
+ {
+  "id": "slc40",
+  "name": "Cape Canaveral SLC-40",
+  "body": "earth",
+  "type": "launch",
+  "lat": 28.56194122,
+  "lon": -80.57735736,
+  "keywords": [
+   "slc-40",
+   "slc 40",
+   "space launch complex 40",
+   "cape canaveral",
+   "ccsfs",
+   "slc-41",
+   "slc-37",
+   "slc-14"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 – «Space Launch Complex 40»",
+  "area": "Cape Canaveral / KSC (Florida)",
+  "major": true
+ },
+ {
+  "id": "vandenberg",
+  "name": "Vandenberg SLC-4E",
+  "body": "earth",
+  "type": "launch",
+  "lat": 34.632,
+  "lon": -120.611,
+  "keywords": [
+   "vandenberg",
+   "slc-4e",
+   "vandenberg sfb",
+   "vafb",
+   "slc-6"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 – «Space Launch Complex 4E»",
+  "area": "Vandenberg (California)",
+  "major": true
+ },
+ {
+  "id": "baikonur",
+  "name": "Baikonur",
+  "body": "earth",
+  "type": "launch",
+  "lat": 45.996034,
+  "lon": 63.564003,
+  "keywords": [
+   "baikonur",
+   "baykonur",
+   "baikour",
+   "cosmodromo di baikonur"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 – pad «31/6»",
+  "area": "Baikonur (Kazakhstan)",
+  "major": true
+ },
+ {
+  "id": "kourou",
+  "name": "Centre Spatial Guyanais (Kourou)",
+  "body": "earth",
+  "type": "launch",
+  "lat": 5.239,
+  "lon": -52.768,
+  "keywords": [
+   "kourou",
+   "guiana space",
+   "centre spatial guyanais",
+   "ela-3",
+   "ela-4",
+   "ariane 6",
+   "ariane 5",
+   "vega-c",
+   "guyana francese",
+   "spazioporto europeo"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 – «Ariane Launch Area 3» (coordinate del complesso; Ariane 6 usa ELA-4 lì vicino)",
+  "area": "Kourou (Guyana francese)",
+  "major": true
+ },
+ {
+  "id": "jiuquan",
+  "name": "Jiuquan",
+  "body": "earth",
+  "type": "launch",
+  "lat": 40.960482,
+  "lon": 100.298059,
+  "keywords": [
+   "jiuquan",
+   "jslc"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 – «Launch Area 94»",
+  "area": "Jiuquan (Cina)",
+  "major": true
+ },
+ {
+  "id": "plesetsk",
+  "name": "Plesetsk",
+  "body": "earth",
+  "type": "launch",
+  "lat": 62.925556,
+  "lon": 40.577778,
+  "keywords": [
+   "plesetsk"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 (località)",
+  "area": "Plesetsk (Russia)"
+ },
+ {
+  "id": "xichang",
+  "name": "Xichang",
+  "body": "earth",
+  "type": "launch",
+  "lat": 28.246017,
+  "lon": 102.026556,
+  "keywords": [
+   "xichang"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 (località)",
+  "area": "Xichang (Cina)"
+ },
+ {
+  "id": "taiyuan",
+  "name": "Taiyuan",
+  "body": "earth",
+  "type": "launch",
+  "lat": 38.8491,
+  "lon": 111.608,
+  "keywords": [
+   "taiyuan"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 (località)",
+  "area": "Taiyuan (Cina)"
+ },
+ {
+  "id": "wenchang",
+  "name": "Wenchang",
+  "body": "earth",
+  "type": "launch",
+  "lat": 19.614492,
+  "lon": 110.951133,
+  "keywords": [
+   "wenchang",
+   "hainan commercial"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 (località)",
+  "area": "Wenchang (Cina)"
+ },
+ {
+  "id": "sriharikota",
+  "name": "Satish Dhawan (Sriharikota)",
+  "body": "earth",
+  "type": "launch",
+  "lat": 13.72,
+  "lon": 80.23,
+  "keywords": [
+   "sriharikota",
+   "satish dhawan"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 (località)",
+  "area": "Sriharikota (India)"
+ },
+ {
+  "id": "tanegashima",
+  "name": "Tanegashima",
+  "body": "earth",
+  "type": "launch",
+  "lat": 30.4,
+  "lon": 130.97,
+  "keywords": [
+   "tanegashima"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 (località)",
+  "area": "Tanegashima (Giappone)"
+ },
+ {
+  "id": "mahia",
+  "name": "Rocket Lab LC-1 (Mahia)",
+  "body": "earth",
+  "type": "launch",
+  "lat": -39.26085,
+  "lon": 177.86586,
+  "keywords": [
+   "mahia",
+   "launch complex 1",
+   "rocket lab launch complex"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 (località)",
+  "area": "Mahia (Nuova Zelanda)"
+ },
+ {
+  "id": "wallops",
+  "name": "Wallops",
+  "body": "earth",
+  "type": "launch",
+  "lat": 37.933333,
+  "lon": -75.467778,
+  "keywords": [
+   "wallops",
+   "mid-atlantic regional spaceport"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 (località)",
+  "area": "Wallops (Virginia)"
+ },
+ {
+  "id": "vostochny",
+  "name": "Vostochny",
+  "body": "earth",
+  "type": "launch",
+  "lat": 51.884395,
+  "lon": 128.333932,
+  "keywords": [
+   "vostochny"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 (località)",
+  "area": "Vostochny (Russia)"
+ },
+ {
+  "id": "kodiak",
+  "name": "Pacific Spaceport Complex (Kodiak)",
+  "body": "earth",
+  "type": "launch",
+  "lat": 57.435278,
+  "lon": -152.34,
+  "keywords": [
+   "kodiak",
+   "pacific spaceport complex"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 (località)",
+  "area": "Kodiak (Alaska)"
+ },
+ {
+  "id": "andoya",
+  "name": "Andøya Spaceport",
+  "body": "earth",
+  "type": "launch",
+  "lat": 69.294167,
+  "lon": 16.020833,
+  "keywords": [
+   "andoya",
+   "andøya"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 (località)",
+  "area": "Andøya (Norvegia)"
+ },
+ {
+  "id": "esrange",
+  "name": "Esrange",
+  "body": "earth",
+  "type": "launch",
+  "lat": 67.893889,
+  "lon": 21.106944,
+  "keywords": [
+   "esrange"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 (località)",
+  "area": "Esrange (Svezia)"
+ },
+ {
+  "id": "saxavord",
+  "name": "SaxaVord",
+  "body": "earth",
+  "type": "launch",
+  "lat": 60.8184,
+  "lon": -0.7692,
+  "keywords": [
+   "saxavord"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 (località)",
+  "area": "SaxaVord (Scozia)"
+ },
+ {
+  "id": "spaceport-america",
+  "name": "Spaceport America",
+  "body": "earth",
+  "type": "launch",
+  "lat": 32.990278,
+  "lon": -106.969722,
+  "keywords": [
+   "spaceport america"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 (località)",
+  "area": "Spaceport America (New Mexico)"
+ },
+ {
+  "id": "corn-ranch",
+  "name": "Corn Ranch (Blue Origin)",
+  "body": "earth",
+  "type": "launch",
+  "lat": 31.422927,
+  "lon": -104.757152,
+  "keywords": [
+   "corn ranch",
+   "van horn"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 (località)",
+  "area": "Corn Ranch (Texas)"
+ },
+ {
+  "id": "alcantara",
+  "name": "Alcântara",
+  "body": "earth",
+  "type": "launch",
+  "lat": -2.339444,
+  "lon": -44.4175,
+  "keywords": [
+   "alcantara",
+   "alcântara"
+  ],
+  "source": "Launch Library 2 (pad/località), verificato 3 dic 2026 (località)",
+  "area": "Alcântara (Brasile)"
+ },
+ {
+  "id": "hawthorne",
+  "name": "SpaceX HQ (Hawthorne)",
+  "body": "earth",
+  "type": "hq",
+  "lat": 33.9207,
+  "lon": -118.3278,
+  "keywords": [
+   "hawthorne",
+   "spacex headquarters"
+  ],
+  "source": "Coordinate approssimative da fonti pubbliche; da ricontrollare in produzione",
+  "area": "Hawthorne (California)"
+ },
+ {
+  "id": "nasa-hq",
+  "name": "NASA Headquarters",
+  "body": "earth",
+  "type": "hq",
+  "lat": 38.8829,
+  "lon": -77.0163,
+  "keywords": [
+   "nasa headquarters",
+   "nasa hq"
+  ],
+  "source": "Coordinate approssimative da fonti pubbliche; da ricontrollare in produzione",
+  "area": "Washington D.C."
+ },
+ {
+  "id": "jpl",
+  "name": "NASA JPL",
+  "body": "earth",
+  "type": "research",
+  "lat": 34.2013,
+  "lon": -118.1714,
+  "keywords": [
+   "jet propulsion laboratory",
+   "jpl pasadena",
+   "nasa jpl"
+  ],
+  "source": "Coordinate approssimative da fonti pubbliche; da ricontrollare in produzione",
+  "area": "Pasadena (California)"
+ },
+ {
+  "id": "jsc",
+  "name": "NASA Johnson Space Center",
+  "body": "earth",
+  "type": "research",
+  "lat": 29.5593,
+  "lon": -95.089,
+  "keywords": [
+   "johnson space center",
+   "mission control houston",
+   "nasa jsc"
+  ],
+  "source": "Coordinate approssimative da fonti pubbliche; da ricontrollare in produzione",
+  "area": "Houston (Texas)"
+ },
+ {
+  "id": "goddard",
+  "name": "NASA Goddard",
+  "body": "earth",
+  "type": "research",
+  "lat": 38.993,
+  "lon": -76.8489,
+  "keywords": [
+   "goddard space flight center",
+   "nasa goddard"
+  ],
+  "source": "Coordinate approssimative da fonti pubbliche; da ricontrollare in produzione",
+  "area": "Greenbelt (Maryland)"
+ },
+ {
+  "id": "marshall",
+  "name": "NASA Marshall",
+  "body": "earth",
+  "type": "research",
+  "lat": 34.6479,
+  "lon": -86.6741,
+  "keywords": [
+   "marshall space flight center",
+   "nasa marshall",
+   "huntsville"
+  ],
+  "source": "Coordinate approssimative da fonti pubbliche; da ricontrollare in produzione",
+  "area": "Huntsville (Alabama)"
+ },
+ {
+  "id": "ames",
+  "name": "NASA Ames",
+  "body": "earth",
+  "type": "research",
+  "lat": 37.409,
+  "lon": -122.064,
+  "keywords": [
+   "ames research center",
+   "nasa ames"
+  ],
+  "source": "Coordinate approssimative da fonti pubbliche; da ricontrollare in produzione",
+  "area": "Mountain View (California)"
+ },
+ {
+  "id": "stsci",
+  "name": "Space Telescope Science Institute",
+  "body": "earth",
+  "type": "research",
+  "lat": 39.3295,
+  "lon": -76.6205,
+  "keywords": [
+   "space telescope science institute",
+   "stsci"
+  ],
+  "source": "Coordinate approssimative da fonti pubbliche; da ricontrollare in produzione",
+  "area": "Baltimora (Maryland)"
+ },
+ {
+  "id": "estec",
+  "name": "ESA ESTEC",
+  "body": "earth",
+  "type": "research",
+  "lat": 52.2169,
+  "lon": 4.4197,
+  "keywords": [
+   "estec",
+   "noordwijk"
+  ],
+  "source": "Coordinate approssimative da fonti pubbliche; da ricontrollare in produzione",
+  "area": "Noordwijk (Paesi Bassi)"
+ },
+ {
+  "id": "esoc",
+  "name": "ESA ESOC",
+  "body": "earth",
+  "type": "research",
+  "lat": 49.871,
+  "lon": 8.6226,
+  "keywords": [
+   "esoc",
+   "darmstadt"
+  ],
+  "source": "Coordinate approssimative da fonti pubbliche; da ricontrollare in produzione",
+  "area": "Darmstadt (Germania)"
+ },
+ {
+  "id": "cnes-toulouse",
+  "name": "CNES Tolosa",
+  "body": "earth",
+  "type": "research",
+  "lat": 43.5605,
+  "lon": 1.478,
+  "keywords": [
+   "cnes",
+   "toulouse"
+  ],
+  "source": "Coordinate approssimative da fonti pubbliche; da ricontrollare in produzione",
+  "area": "Tolosa (Francia)"
+ },
+ {
+  "id": "asi-roma",
+  "name": "ASI – Agenzia Spaziale Italiana",
+  "body": "earth",
+  "type": "hq",
+  "lat": 41.8546,
+  "lon": 12.6285,
+  "keywords": [
+   "agenzia spaziale italiana",
+   "asi roma",
+   "asi"
+  ],
+  "source": "Coordinate approssimative da fonti pubbliche; da ricontrollare in produzione",
+  "area": "Roma"
+ },
+ {
+  "id": "jaxa-tsukuba",
+  "name": "JAXA Tsukuba",
+  "body": "earth",
+  "type": "research",
+  "lat": 36.0656,
+  "lon": 140.126,
+  "keywords": [
+   "jaxa",
+   "tsukuba"
+  ],
+  "source": "Coordinate approssimative da fonti pubbliche; da ricontrollare in produzione",
+  "area": "Tsukuba (Giappone)"
+ },
+ {
+  "id": "isro",
+  "name": "ISRO (Bengaluru)",
+  "body": "earth",
+  "type": "hq",
+  "lat": 13.0338,
+  "lon": 77.5714,
+  "keywords": [
+   "isro",
+   "bengaluru",
+   "bangalore"
+  ],
+  "source": "Coordinate approssimative da fonti pubbliche; da ricontrollare in produzione",
+  "area": "Bengaluru (India)"
+ },
+ {
+  "id": "eso-paranal",
+  "name": "ESO Paranal",
+  "body": "earth",
+  "type": "research",
+  "lat": -24.6275,
+  "lon": -70.4044,
+  "keywords": [
+   "paranal",
+   "very large telescope",
+   "eso's vlt"
+  ],
+  "source": "Coordinate approssimative da fonti pubbliche; da ricontrollare in produzione",
+  "area": "Paranal (Cile)"
+ },
+ {
+  "id": "apollo11",
+  "name": "Apollo 11 · Mare Tranquillitatis",
+  "body": "moon",
+  "type": "landing",
+  "lat": 0.67416,
+  "lon": 23.47315,
+  "stato": "Allunaggio 20 luglio 1969",
+  "status": "concluso",
+  "keywords": [
+   "apollo 11",
+   "tranquility base",
+   "mare tranquillitatis",
+   "sea of tranquility"
+  ],
+  "source": "NASA/LROC; coerente con Wikipedia «Tranquility Base» (0,69°N 23,43°E)",
+  "major": true
+ },
+ {
+  "id": "apollo12",
+  "name": "Apollo 12 · Oceanus Procellarum",
+  "body": "moon",
+  "type": "landing",
+  "lat": -3.01239,
+  "lon": -23.42157,
+  "stato": "Allunaggio 19 novembre 1969",
+  "status": "concluso",
+  "keywords": [
+   "apollo 12"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Apollo 12»",
+  "major": false
+ },
+ {
+  "id": "apollo14",
+  "name": "Apollo 14 · Fra Mauro",
+  "body": "moon",
+  "type": "landing",
+  "lat": -3.65,
+  "lon": -17.47,
+  "stato": "Allunaggio 5 febbraio 1971",
+  "status": "concluso",
+  "keywords": [
+   "apollo 14",
+   "fra mauro"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Apollo 14»",
+  "major": false
+ },
+ {
+  "id": "apollo15",
+  "name": "Apollo 15 · Hadley–Apennine",
+  "body": "moon",
+  "type": "landing",
+  "lat": 26.1322,
+  "lon": 3.6339,
+  "stato": "Allunaggio 30 luglio 1971",
+  "status": "concluso",
+  "keywords": [
+   "apollo 15",
+   "hadley rille",
+   "hadley-apennine"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Apollo 15»; LL2 (Hadley–Apennine) concorda",
+  "major": false
+ },
+ {
+  "id": "apollo16",
+  "name": "Apollo 16 · Descartes",
+  "body": "moon",
+  "type": "landing",
+  "lat": -8.97301,
+  "lon": 15.50019,
+  "stato": "Allunaggio 21 aprile 1972",
+  "status": "concluso",
+  "keywords": [
+   "apollo 16",
+   "descartes highlands"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Apollo 16»; LL2 (Descartes Highlands) concorda",
+  "major": false
+ },
+ {
+  "id": "apollo17",
+  "name": "Apollo 17 · Taurus–Littrow",
+  "body": "moon",
+  "type": "landing",
+  "lat": 20.1908,
+  "lon": 30.7717,
+  "stato": "Allunaggio 11 dicembre 1972 (ultima missione umana)",
+  "status": "concluso",
+  "keywords": [
+   "apollo 17",
+   "taurus-littow"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Apollo 17»",
+  "major": true
+ },
+ {
+  "id": "change3",
+  "name": "Chang'e 3 · Mare Imbrium",
+  "body": "moon",
+  "type": "landing",
+  "lat": 44.1214,
+  "lon": -19.5116,
+  "stato": "Atterraggio 14 dicembre 2013 (rover Yutu)",
+  "status": "concluso",
+  "keywords": [
+   "chang'e 3",
+   "chang'e-3",
+   "change-3",
+   "yutu rover"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Chang'e 3»",
+  "major": false
+ },
+ {
+  "id": "change4",
+  "name": "Chang'e 4 · cratere Von Kármán (lato nascosto)",
+  "body": "moon",
+  "type": "landing",
+  "lat": -45.444,
+  "lon": 177.599,
+  "stato": "Primo atterraggio sul lato nascosto, 3 gennaio 2019 (rover Yutu-2)",
+  "status": "concluso",
+  "keywords": [
+   "chang'e 4",
+   "chang'e-4",
+   "change-4",
+   "yutu-2",
+   "von karman crater",
+   "von karman"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Chang'e 4»",
+  "major": true
+ },
+ {
+  "id": "change5",
+  "name": "Chang'e 5 · Oceanus Procellarum (Mons Rümker)",
+  "body": "moon",
+  "type": "landing",
+  "lat": 43.0576,
+  "lon": -51.9161,
+  "stato": "Campioni riportati sulla Terra, dicembre 2020",
+  "status": "concluso",
+  "keywords": [
+   "chang'e 5",
+   "chang'e-5",
+   "change-5",
+   "mons rumker"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Chang'e 5»",
+  "major": false
+ },
+ {
+  "id": "change6",
+  "name": "Chang'e 6 · bacino Apollo (lato nascosto)",
+  "body": "moon",
+  "type": "landing",
+  "lat": -41.6385,
+  "lon": -153.9852,
+  "stato": "Primi campioni dal lato nascosto, giugno 2024",
+  "status": "concluso",
+  "keywords": [
+   "chang'e 6",
+   "chang'e-6",
+   "change-6",
+   "apollo basin"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Chang'e 6»",
+  "major": true
+ },
+ {
+  "id": "chandrayaan3",
+  "name": "Chandrayaan-3 · Shiv Shakti",
+  "body": "moon",
+  "type": "landing",
+  "lat": -69.373,
+  "lon": 32.319,
+  "stato": "Atterraggio 23 agosto 2023 (India, prima vicino al polo sud)",
+  "status": "concluso",
+  "keywords": [
+   "chandrayaan-3",
+   "chandrayaan 3",
+   "vikram lander",
+   "pragyan rover",
+   "shiv shakti"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Chandrayaan-3»",
+  "major": false
+ },
+ {
+  "id": "slim",
+  "name": "SLIM (JAXA) · cratere Shioli",
+  "body": "moon",
+  "type": "landing",
+  "lat": -13.316,
+  "lon": 25.251,
+  "stato": "Atterraggio di precisione, 19 gennaio 2024",
+  "status": "concluso",
+  "keywords": [
+   "smart lander for investigating moon",
+   "slim lander",
+   "jaxa slim"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «SLIM»",
+  "major": false
+ },
+ {
+  "id": "im1",
+  "name": "IM-1 Odysseus · Malapert A",
+  "body": "moon",
+  "type": "landing",
+  "lat": -80.13,
+  "lon": 1.44,
+  "stato": "Intuitive Machines: atterraggio 22 febbraio 2024 (inclinato)",
+  "status": "concluso",
+  "keywords": [
+   "im-1",
+   "odysseus lander",
+   "intuitive machines odysseus"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «IM-1»",
+  "major": false
+ },
+ {
+  "id": "im2",
+  "name": "IM-2 Athena · Mons Mouton",
+  "body": "moon",
+  "type": "landing",
+  "lat": -84.7906,
+  "lon": 29.1957,
+  "stato": "Intuitive Machines: atterraggio 6 marzo 2025 (ribaltato)",
+  "status": "concluso",
+  "keywords": [
+   "im-2",
+   "athena lander",
+   "intuitive machines athena"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Mons Mouton»/IM-2",
+  "major": false
+ },
+ {
+  "id": "blueghost1",
+  "name": "Blue Ghost 1 · Mare Crisium",
+  "body": "moon",
+  "type": "landing",
+  "lat": 18.56,
+  "lon": 61.81,
+  "stato": "Firefly: atterraggio riuscito, 2 marzo 2025",
+  "status": "concluso",
+  "keywords": [
+   "blue ghost mission 1",
+   "blue ghost m1",
+   "mare crisium"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Blue Ghost Mission 1»",
+  "major": false
+ },
+ {
+  "id": "hakutor1",
+  "name": "Hakuto-R M1 · cratere Atlas",
+  "body": "moon",
+  "type": "landing",
+  "lat": 47.581,
+  "lon": 44.094,
+  "stato": "ispace: schianto in atterraggio, 25 aprile 2023",
+  "status": "fallito",
+  "keywords": [
+   "hakuto-r mission 1",
+   "hakuto-r m1",
+   "atlas crater"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Hakuto-R Mission 1»",
+  "major": false
+ },
+ {
+  "id": "hakutor2",
+  "name": "Hakuto-R M2 · Mare Frigoris",
+  "body": "moon",
+  "type": "landing",
+  "lat": 60.5,
+  "lon": -4.6,
+  "stato": "ispace: schianto in atterraggio, giugno 2025 (lander Resilience)",
+  "status": "fallito",
+  "keywords": [
+   "hakuto-r mission 2",
+   "hakuto-r m2",
+   "resilience lander",
+   "mare frigoris"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Hakuto-R Mission 2»",
+  "major": false
+ },
+ {
+  "id": "haworth",
+  "name": "Haworth",
+  "body": "moon",
+  "type": "candidate",
+  "lat": -86.9,
+  "lon": -4.0,
+  "stato": "Regione candidata per l'atterraggio Artemis (NASA, elenco 2024)",
+  "status": "candidato",
+  "keywords": [
+   "haworth"
+  ],
+  "source": "NASA: elenco di 9 regioni candidate Artemis III (28 ott 2024). Coordinate del cratere/rilievo che dà il nome; la regione (15×15 km) è nelle vicinanze. Coordinate: Wikipedia (coordinate delle voci), controllate il 3 dic 2026",
+  "major": false,
+  "area": "Polo sud lunare (candidati Artemis)"
+ },
+ {
+  "id": "malapert",
+  "name": "Malapert Massif",
+  "body": "moon",
+  "type": "candidate",
+  "lat": -84.9,
+  "lon": 12.9,
+  "stato": "Regione candidata per l'atterraggio Artemis (NASA, elenco 2024)",
+  "status": "candidato",
+  "keywords": [
+   "malapert"
+  ],
+  "source": "NASA: elenco di 9 regioni candidate Artemis III (28 ott 2024). Coordinate del cratere/rilievo che dà il nome; la regione (15×15 km) è nelle vicinanze. Coordinate: Wikipedia (coordinate delle voci), controllate il 3 dic 2026",
+  "major": false,
+  "area": "Polo sud lunare (candidati Artemis)"
+ },
+ {
+  "id": "monsmouton",
+  "name": "Mons Mouton",
+  "body": "moon",
+  "type": "candidate",
+  "lat": -84.6,
+  "lon": 31.0,
+  "stato": "Regione candidata per l'atterraggio Artemis (NASA, elenco 2024)",
+  "status": "candidato",
+  "keywords": [
+   "mons mouton"
+  ],
+  "source": "NASA: elenco di 9 regioni candidate Artemis III (28 ott 2024). Coordinate del cratere/rilievo che dà il nome; la regione (15×15 km) è nelle vicinanze. Coordinate: Wikipedia (coordinate delle voci), controllate il 3 dic 2026",
+  "major": false,
+  "area": "Polo sud lunare (candidati Artemis)"
+ },
+ {
+  "id": "nobile",
+  "name": "Nobile (Rim 1 e 2)",
+  "body": "moon",
+  "type": "candidate",
+  "lat": -85.28,
+  "lon": 53.27,
+  "stato": "Regione candidata per l'atterraggio Artemis (NASA, elenco 2024)",
+  "status": "candidato",
+  "keywords": [
+   "nobile crater",
+   "nobile rim"
+  ],
+  "source": "NASA: elenco di 9 regioni candidate Artemis III (28 ott 2024). Coordinate del cratere/rilievo che dà il nome; la regione (15×15 km) è nelle vicinanze. Coordinate: Wikipedia (coordinate delle voci), controllate il 3 dic 2026",
+  "major": false,
+  "area": "Polo sud lunare (candidati Artemis)"
+ },
+ {
+  "id": "degerlache",
+  "name": "de Gerlache (Rim 2)",
+  "body": "moon",
+  "type": "candidate",
+  "lat": -88.5,
+  "lon": -87.1,
+  "stato": "Regione candidata per l'atterraggio Artemis (NASA, elenco 2024)",
+  "status": "candidato",
+  "keywords": [
+   "de gerlache"
+  ],
+  "source": "NASA: elenco di 9 regioni candidate Artemis III (28 ott 2024). Coordinate del cratere/rilievo che dà il nome; la regione (15×15 km) è nelle vicinanze. Coordinate: Wikipedia (coordinate delle voci), controllate il 3 dic 2026",
+  "major": false,
+  "area": "Polo sud lunare (candidati Artemis)"
+ },
+ {
+  "id": "cabeus",
+  "name": "Cabeus (Peak near Cabeus B)",
+  "body": "moon",
+  "type": "candidate",
+  "lat": -84.9,
+  "lon": -35.5,
+  "stato": "Regione candidata per l'atterraggio Artemis (NASA, elenco 2024)",
+  "status": "candidato",
+  "keywords": [
+   "cabeus"
+  ],
+  "source": "NASA: elenco di 9 regioni candidate Artemis III (28 ott 2024). Coordinate del cratere/rilievo che dà il nome; la regione (15×15 km) è nelle vicinanze. Coordinate: Wikipedia (coordinate delle voci), controllate il 3 dic 2026",
+  "major": false,
+  "area": "Polo sud lunare (candidati Artemis)"
+ },
+ {
+  "id": "shackleton",
+  "name": "Shackleton",
+  "body": "moon",
+  "type": "candidate",
+  "lat": -89.67,
+  "lon": 129.78,
+  "stato": "Cratere polare; era tra le 13 regioni candidate del 2022, non nell'elenco 2024",
+  "status": "candidato",
+  "keywords": [
+   "shackleton crater",
+   "shackleton"
+  ],
+  "source": "NASA: elenco di 9 regioni candidate Artemis III (28 ott 2024). Coordinate del cratere/rilievo che dà il nome; la regione (15×15 km) è nelle vicinanze. Coordinate: Wikipedia (coordinate delle voci), controllate il 3 dic 2026",
+  "major": false,
+  "area": "Polo sud lunare (candidati Artemis)"
+ },
+ {
+  "id": "faustini",
+  "name": "Faustini",
+  "body": "moon",
+  "type": "candidate",
+  "lat": -87.3,
+  "lon": 77.0,
+  "stato": "Cratere polare; era tra le 13 regioni candidate del 2022, non nell'elenco 2024",
+  "status": "candidato",
+  "keywords": [
+   "faustini"
+  ],
+  "source": "NASA: elenco di 9 regioni candidate Artemis III (28 ott 2024). Coordinate del cratere/rilievo che dà il nome; la regione (15×15 km) è nelle vicinanze. Coordinate: Wikipedia (coordinate delle voci), controllate il 3 dic 2026",
+  "major": false,
+  "area": "Polo sud lunare (candidati Artemis)"
+ },
+ {
+  "id": "moon-south-pole",
+  "name": "Polo sud lunare",
+  "body": "moon",
+  "type": "feature",
+  "lat": -89.5,
+  "lon": 0.0,
+  "stato": "Zona di ghiaccio d'acqua nei crateri in ombra permanente",
+  "status": "area",
+  "keywords": [
+   "lunar south pole",
+   "moon's south pole",
+   "south pole of the moon",
+   "lunar south polar",
+   "artemis landing region",
+   "artemis landing site",
+   "polo sud lunare",
+   "polo sud della luna"
+  ],
+  "source": "Polo geografico lunare",
+  "major": true,
+  "area": "Polo sud lunare (candidati Artemis)"
+ },
+ {
+  "id": "moon",
+  "name": "Luna · notizie generali",
+  "body": "moon",
+  "type": "body",
+  "lat": null,
+  "lon": null,
+  "stato": "Notizie sulla Luna senza un luogo preciso",
+  "status": "area",
+  "keywords": [
+   "moon",
+   "lunar",
+   "artemis",
+   "blue moon",
+   "moonshot",
+   "luna",
+   "lunare",
+   "lunari",
+   "allunaggio",
+   "superficie lunare"
+  ],
+  "source": "Corpo generico: nessun punto preciso",
+  "major": true,
+  "exclude": [
+   "jupiter's moon",
+   "saturn's moon",
+   "moons of",
+   "moon of",
+   "titan",
+   "enceladus",
+   "ganymede",
+   "callisto",
+   "phobos",
+   "deimos",
+   "artemis ii",
+   "artemis 2",
+   "artemis i",
+   "artemis 1",
+   "artemis accords",
+   "i am artemis",
+   "full moon",
+   "supermoon",
+   "harvest moon",
+   "blood moon",
+   "strawberry moon",
+   "wolf moon",
+   "cold moon",
+   "vehicle assembly building",
+   "vab",
+   "wet dress",
+   "static fire",
+   "core stage",
+   "mobile launcher",
+   "crawler",
+   "stennis",
+   "michoud",
+   "spacesuit contract",
+   "spacesuits",
+   "luna di miele",
+   "luna piena",
+   "superluna",
+   "lune di",
+   "luna di giove",
+   "luna di saturno",
+   "luna di urano",
+   "luna di nettuno",
+   "luna di marte",
+   "lune ghiacciate",
+   "europa clipper"
+  ]
+ },
+ {
+  "id": "jezero",
+  "name": "Jezero · Perseverance e Ingenuity",
+  "body": "mars",
+  "type": "landing",
+  "lat": 18.4447,
+  "lon": 77.4508,
+  "stato": "Perseverance: atterraggio 18 febbraio 2021 (in attività); Ingenuity: ritirato nel 2024",
+  "status": "attivo",
+  "keywords": [
+   "perseverance rover",
+   "perseverance mars rover",
+   "perseverance's",
+   "perseverance blog",
+   "ingenuity helicopter",
+   "ingenuity",
+   "jezero",
+   "mars 2020",
+   "perseverance",
+   "rover perseverance"
+  ],
+  "source": "NASA (sito di atterraggio Octavia E. Butler); Wikipedia «Jezero» (18,38°N 77,58°E)",
+  "major": true
+ },
+ {
+  "id": "gale",
+  "name": "Gale · Curiosity (Bradbury Landing)",
+  "body": "mars",
+  "type": "landing",
+  "lat": -4.5895,
+  "lon": 137.4417,
+  "stato": "Atterraggio 6 agosto 2012 (in attività)",
+  "status": "attivo",
+  "keywords": [
+   "curiosity rover",
+   "curiosity mars rover",
+   "curiosity blog",
+   "gale crater",
+   "mount sharp",
+   "bradbury landing",
+   "rover curiosity",
+   "curiosity"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Bradbury Landing»",
+  "major": true
+ },
+ {
+  "id": "zhurong",
+  "name": "Utopia Planitia · Zhurong (Tianwen-1)",
+  "body": "mars",
+  "type": "landing",
+  "lat": 25.066,
+  "lon": 109.925,
+  "stato": "Atterraggio 14 maggio 2021 (rover in letargo dal 2022)",
+  "status": "concluso",
+  "keywords": [
+   "zhurong",
+   "tianwen-1",
+   "tianwen 1",
+   "utopia planitia"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Tianwen-1»",
+  "major": true
+ },
+ {
+  "id": "insight",
+  "name": "Elysium Planitia · InSight",
+  "body": "mars",
+  "type": "landing",
+  "lat": 4.5024,
+  "lon": 135.6234,
+  "stato": "Atterraggio 26 novembre 2018; missione conclusa nel 2022",
+  "status": "concluso",
+  "keywords": [
+   "insight lander",
+   "nasa's insight",
+   "elysium planitia"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «InSight»",
+  "major": false
+ },
+ {
+  "id": "opportunity",
+  "name": "Meridiani Planum · Opportunity",
+  "body": "mars",
+  "type": "landing",
+  "lat": -1.9462,
+  "lon": -5.5266,
+  "stato": "Atterraggio 25 gennaio 2004; missione conclusa nel 2018",
+  "status": "concluso",
+  "keywords": [
+   "opportunity rover",
+   "meridiani planum"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Opportunity (rover)»",
+  "major": false
+ },
+ {
+  "id": "spirit",
+  "name": "Gusev · Spirit",
+  "body": "mars",
+  "type": "landing",
+  "lat": -14.5684,
+  "lon": 175.472636,
+  "stato": "Atterraggio 4 gennaio 2004; ultimo contatto nel 2010",
+  "status": "concluso",
+  "keywords": [
+   "spirit rover",
+   "gusev crater"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Spirit (rover)»",
+  "major": false
+ },
+ {
+  "id": "viking1",
+  "name": "Chryse Planitia · Viking 1",
+  "body": "mars",
+  "type": "landing",
+  "lat": 22.697,
+  "lon": -47.95,
+  "stato": "Atterraggio 20 luglio 1976",
+  "status": "concluso",
+  "keywords": [
+   "viking 1",
+   "viking-1"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Viking 1»",
+  "major": false
+ },
+ {
+  "id": "viking2",
+  "name": "Utopia Planitia · Viking 2",
+  "body": "mars",
+  "type": "landing",
+  "lat": 47.967,
+  "lon": 134.263,
+  "stato": "Atterraggio 3 settembre 1976",
+  "status": "concluso",
+  "keywords": [
+   "viking 2",
+   "viking-2"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Viking 2»",
+  "major": false
+ },
+ {
+  "id": "pathfinder",
+  "name": "Ares Vallis · Mars Pathfinder",
+  "body": "mars",
+  "type": "landing",
+  "lat": 19.13,
+  "lon": -33.22,
+  "stato": "Atterraggio 4 luglio 1997 (rover Sojourner)",
+  "status": "concluso",
+  "keywords": [
+   "mars pathfinder",
+   "sojourner rover",
+   "ares vallis"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Mars Pathfinder»",
+  "major": false
+ },
+ {
+  "id": "phoenix",
+  "name": "Vastitas Borealis · Phoenix",
+  "body": "mars",
+  "type": "landing",
+  "lat": 68.2188,
+  "lon": -125.7492,
+  "stato": "Atterraggio 25 maggio 2008",
+  "status": "concluso",
+  "keywords": [
+   "phoenix lander",
+   "mars phoenix",
+   "phoenix mars"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Phoenix (spacecraft)»",
+  "major": false
+ },
+ {
+  "id": "olympus",
+  "name": "Olympus Mons",
+  "body": "mars",
+  "type": "feature",
+  "lat": 18.65,
+  "lon": -133.8,
+  "stato": "Il vulcano più alto del Sistema Solare (~22 km)",
+  "status": "area",
+  "keywords": [
+   "olympus mons"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Olympus Mons»",
+  "major": true
+ },
+ {
+  "id": "valles",
+  "name": "Valles Marineris",
+  "body": "mars",
+  "type": "feature",
+  "lat": -13.9,
+  "lon": -59.2,
+  "stato": "Sistema di canyon lungo oltre 4.000 km",
+  "status": "area",
+  "keywords": [
+   "valles marineris"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Valles Marineris»",
+  "major": true
+ },
+ {
+  "id": "hellas",
+  "name": "Hellas Planitia",
+  "body": "mars",
+  "type": "feature",
+  "lat": -42.4,
+  "lon": 70.5,
+  "stato": "Il più grande bacino da impatto visibile su Marte",
+  "status": "area",
+  "keywords": [
+   "hellas planitia",
+   "hellas basin"
+  ],
+  "source": "Wikipedia (coordinate delle voci), controllate il 3 dic 2026 – «Hellas Planitia»",
+  "major": false
+ },
+ {
+  "id": "starship-ap1",
+  "name": "Arcadia Planitia AP-1",
+  "body": "mars",
+  "type": "candidate",
+  "lat": 39.8,
+  "lon": -157.9,
+  "stato": "Sito candidato Starship (studio JPL/SpaceX 2021)",
+  "status": "candidato",
+  "keywords": [
+   "arcadia planitia"
+  ],
+  "source": "Golombek et al., «SpaceX Starship landing sites on Mars», LPSC 2021, abstract 2420 (JPL/SpaceX), Tabella 1: siti candidati prioritari, non una decisione. Aggiornamento: nessuno verificato.",
+  "major": false,
+  "area": "Candidati per l'atterraggio di Starship (studio 2021)"
+ },
+ {
+  "id": "starship-ap9",
+  "name": "Arcadia Planitia AP-9",
+  "body": "mars",
+  "type": "candidate",
+  "lat": 40.02,
+  "lon": -156.65,
+  "stato": "Sito candidato Starship (studio JPL/SpaceX 2021)",
+  "status": "candidato",
+  "keywords": [],
+  "source": "Golombek et al., «SpaceX Starship landing sites on Mars», LPSC 2021, abstract 2420 (JPL/SpaceX), Tabella 1: siti candidati prioritari, non una decisione. Aggiornamento: nessuno verificato.",
+  "major": false,
+  "area": "Candidati per l'atterraggio di Starship (studio 2021)"
+ },
+ {
+  "id": "starship-em16",
+  "name": "Erebus Montes EM-16",
+  "body": "mars",
+  "type": "candidate",
+  "lat": 39.89,
+  "lon": -167.97,
+  "stato": "Sito candidato Starship (studio JPL/SpaceX 2021)",
+  "status": "candidato",
+  "keywords": [
+   "erebus montes"
+  ],
+  "source": "Golombek et al., «SpaceX Starship landing sites on Mars», LPSC 2021, abstract 2420 (JPL/SpaceX), Tabella 1: siti candidati prioritari, non una decisione. Aggiornamento: nessuno verificato.",
+  "major": false,
+  "area": "Erebus Montes (candidato Starship)"
+ },
+ {
+  "id": "starship-pm1",
+  "name": "Phlegra Montes PM-1",
+  "body": "mars",
+  "type": "candidate",
+  "lat": 35.23,
+  "lon": 163.95,
+  "stato": "Sito candidato Starship (studio JPL/SpaceX 2021)",
+  "status": "candidato",
+  "keywords": [
+   "phlegra montes"
+  ],
+  "source": "Golombek et al., «SpaceX Starship landing sites on Mars», LPSC 2021, abstract 2420 (JPL/SpaceX), Tabella 1: siti candidati prioritari, non una decisione. Aggiornamento: nessuno verificato.",
+  "major": false,
+  "area": "Phlegra Montes (candidato Starship)"
+ },
+ {
+  "id": "mars",
+  "name": "Marte · notizie generali",
+  "body": "mars",
+  "type": "body",
+  "lat": null,
+  "lon": null,
+  "stato": "Notizie su Marte senza un luogo preciso",
+  "status": "area",
+  "keywords": [
+   "mars",
+   "martian",
+   "red planet",
+   "phobos",
+   "deimos",
+   "marte",
+   "marziano",
+   "marziana",
+   "marziani",
+   "marziane",
+   "pianeta rosso",
+   "mars odyssey",
+   "mars express",
+   "mro",
+   "maven"
+  ],
+  "exclude": [
+   "mars inc",
+   "bruno mars",
+   "mars wrigley",
+   "mars petcare",
+   "mars united",
+   "mars one",
+   "mars attacks",
+   "mars bar",
+   "campo di marte"
+  ],
+  "source": "Corpo generico: nessun punto preciso",
+  "major": true
+ },
+ {
+  "id": "jwst-l2",
+  "name": "JWST",
+  "body": "l2",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "status": "attivo",
+  "stato": "Lanciato 25 dic 2021; orbita ad alone attorno a L2 (NASA/ESA/CSA)",
+  "keywords": [
+   "jwst",
+   "james webb",
+   "webb space telescope",
+   "webb telescope",
+   "nasa's webb",
+   "webb",
+   "telescopio spaziale james webb",
+   "telescopio webb"
+  ],
+  "source": "NASA/ESA/CSA; Wikipedia «List of objects at Lagrange points» (3 dic 2026)",
+  "major": true
+ },
+ {
+  "id": "euclid",
+  "name": "Euclid",
+  "body": "l2",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "status": "attivo",
+  "stato": "Lanciato 1 lug 2023; orbita ad alone attorno a L2; survey dal 14 feb 2024 (ESA)",
+  "keywords": [
+   "euclid space telescope",
+   "euclid telescope",
+   "euclid mission",
+   "euclid"
+  ],
+  "source": "ESA (Euclid mission status); Wikipedia «List of objects at Lagrange points»",
+  "major": true
+ },
+ {
+  "id": "spektr-rg",
+  "name": "Spektr-RG",
+  "body": "l2",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "status": "attivo",
+  "stato": "Lanciato 13 lug 2019; missione nominale conclusa il 13 gen 2026, osservazioni X in corso (strumento ART-XC)",
+  "keywords": [
+   "spektr-rg",
+   "spektr rg",
+   "erosita",
+   "art-xc",
+   "mikhail pavlinsky"
+  ],
+  "source": "IKI/Roscosmos-DLR (nota del 13 gen 2026); Wikipedia «List of objects at Lagrange points»",
+  "major": true,
+  "title_only": true
+ },
+ {
+  "id": "roman",
+  "name": "Nancy Grace Roman",
+  "body": "l2",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "status": "in arrivo",
+  "stato": "Lanciato 30 ago 2026 (Falcon Heavy); verso L2, in messa in servizio; operazioni scientifiche dal 1 gen 2027 (NASA)",
+  "keywords": [
+   "roman space telescope",
+   "nancy grace roman",
+   "roman telescope"
+  ],
+  "source": "NASA (comunicato del 30 ago 2026; aggiornamento del 2 dic 2026)",
+  "major": true,
+  "title_only": true
+ },
+ {
+  "id": "gaia",
+  "name": "Gaia (dismesso)",
+  "body": "l2",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "status": "dismesso",
+  "stato": "Ritirato il 27 mar 2025: ha lasciato L2 per un'orbita attorno al Sole ed è stato spento (ESA)",
+  "keywords": [
+   "gaia spacecraft",
+   "gaia mission",
+   "gaia telescope",
+   "gaia dr4",
+   "gaia data release",
+   "gaia"
+  ],
+  "source": "ESA («The final commands are sent to Gaia», 27 mar 2025)",
+  "major": true,
+  "title_only": true
+ },
+ {
+  "id": "l2-point",
+  "name": "Punto L2 Sole–Terra",
+  "body": "l2",
+  "type": "feature",
+  "lat": null,
+  "lon": null,
+  "status": "area",
+  "stato": "Punto di Lagrange a ~1,5 milioni di km dalla Terra, in direzione opposta al Sole",
+  "keywords": [
+   "sun-earth l2",
+   "lagrange point",
+   "l2 point",
+   "second lagrange",
+   "l2 orbit",
+   "punto lagrangiano",
+   "punto l2",
+   "punto di lagrange"
+  ],
+  "source": "Wikipedia «List of objects at Lagrange points»",
+  "major": true
+ },
+ {
+  "id": "iss",
+  "name": "Stazione Spaziale Internazionale",
+  "body": "orbit",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "status": "attivo",
+  "stato": "In orbita bassa (~51,6°)",
+  "keywords": [
+   "international space station",
+   "iss",
+   "stazione spaziale internazionale"
+  ],
+  "source": "Orbita terrestre bassa; nessun punto fisso a terra",
+  "major": true
+ },
+ {
+  "id": "tiangong",
+  "name": "Tiangong (stazione cinese)",
+  "body": "orbit",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "status": "attivo",
+  "stato": "In orbita bassa (~41,5°)",
+  "keywords": [
+   "tiangong",
+   "chinese space station",
+   "shenzhou",
+   "tianzhou",
+   "stazione spaziale cinese"
+  ],
+  "source": "Orbita terrestre bassa; nessun punto fisso a terra",
+  "major": true
+ },
+ {
+  "id": "hubble",
+  "name": "Hubble",
+  "body": "orbit",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "status": "attivo",
+  "stato": "In orbita bassa (~28,5°)",
+  "keywords": [
+   "hubble space telescope",
+   "hubble"
+  ],
+  "source": "Orbita terrestre bassa; nessun punto fisso a terra",
+  "major": true
+ },
+ {
+  "id": "mercury",
+  "name": "Mercurio · notizie generali",
+  "body": "mercury",
+  "type": "body",
+  "lat": null,
+  "lon": null,
+  "stato": "Pianeta: BepiColombo in orbita dal 21 nov 2026",
+  "status": "area",
+  "keywords": [
+   "mercury",
+   "mercurio",
+   "planet mercury",
+   "pianeta mercurio",
+   "hermean"
+  ],
+  "exclude": [
+   "project mercury",
+   "mercury 7",
+   "mercury seven",
+   "mercury systems",
+   "freddie mercury",
+   "mercury-redstone",
+   "mercury-atlas",
+   "programma mercury",
+   "capsula mercury"
+  ],
+  "source": "Corpo generico",
+  "major": true
+ },
+ {
+  "id": "venus",
+  "name": "Venere · notizie generali",
+  "body": "venus",
+  "type": "body",
+  "lat": null,
+  "lon": null,
+  "stato": "Nessuna sonda in orbita (Akatsuki conclusa); Solar Orbiter la sorvola il 24 dic 2026",
+  "status": "area",
+  "keywords": [
+   "venus",
+   "venere",
+   "venusian",
+   "venusiano"
+  ],
+  "exclude": [
+   "venus williams",
+   "venere di milo",
+   "venus express"
+  ],
+  "source": "ESA (Solar Orbiter); JAXA (Akatsuki conclusa)",
+  "major": true
+ },
+ {
+  "id": "jupiter",
+  "name": "Giove · notizie generali",
+  "body": "jupiter",
+  "type": "body",
+  "lat": null,
+  "lon": null,
+  "stato": "Pianeta: Juno in orbita; JUICE ed Europa Clipper in viaggio",
+  "status": "area",
+  "keywords": [
+   "jupiter",
+   "giove",
+   "jovian",
+   "gioviano",
+   "gioviana",
+   "ganymede",
+   "ganimede",
+   "callisto",
+   "io volcano"
+  ],
+  "exclude": [
+   "jupiter, florida",
+   "jupiter inlet"
+  ],
+  "source": "Corpo generico",
+  "major": true
+ },
+ {
+  "id": "saturn",
+  "name": "Saturno · notizie generali",
+  "body": "saturn",
+  "type": "body",
+  "lat": null,
+  "lon": null,
+  "stato": "Nessuna missione attiva (Cassini terminata nel 2017); Dragonfly verso Titano in preparazione",
+  "status": "area",
+  "keywords": [
+   "saturn",
+   "saturno",
+   "enceladus",
+   "encelado",
+   "dragonfly"
+  ],
+  "exclude": [
+   "saturn v",
+   "saturn 5",
+   "saturno v",
+   "saturn ib"
+  ],
+  "source": "NASA (Cassini, Dragonfly)",
+  "major": true
+ },
+ {
+  "id": "uranus",
+  "name": "Urano · notizie generali",
+  "body": "uranus",
+  "type": "body",
+  "lat": null,
+  "lon": null,
+  "stato": "Nessuna missione attiva",
+  "status": "area",
+  "keywords": [
+   "uranus",
+   "urano"
+  ],
+  "source": "Corpo generico",
+  "major": false
+ },
+ {
+  "id": "neptune",
+  "name": "Nettuno · notizie generali",
+  "body": "neptune",
+  "type": "body",
+  "lat": null,
+  "lon": null,
+  "stato": "Nessuna missione attiva",
+  "status": "area",
+  "keywords": [
+   "neptune",
+   "nettuno"
+  ],
+  "source": "Corpo generico",
+  "major": false
+ },
+ {
+  "id": "sun",
+  "name": "Sole · notizie generali",
+  "body": "sun",
+  "type": "body",
+  "lat": null,
+  "lon": null,
+  "stato": "Stella: Parker Solar Probe e Solar Orbiter attive",
+  "status": "area",
+  "keywords": [
+   "sun",
+   "sole",
+   "solar wind",
+   "vento solare",
+   "solar flare",
+   "solar flares",
+   "brillamento solare",
+   "brillamenti solari",
+   "tempesta solare",
+   "tempeste solari",
+   "eruzione solare",
+   "corona solare",
+   "attivita solare",
+   "solar activity",
+   "solar maximum",
+   "massimo solare",
+   "coronal mass ejection",
+   "espulsione di massa coronale"
+  ],
+  "exclude": [
+   "pannelli solari",
+   "pannello solare",
+   "solar panel",
+   "solar panels",
+   "solar array",
+   "solar arrays",
+   "solar cell",
+   "sole 24 ore",
+   "da sole",
+   "sun-synchronous",
+   "eliosincrona",
+   "sun city"
+  ],
+  "source": "Corpo generico",
+  "major": true
+ },
+ {
+  "id": "bepicolombo",
+  "name": "BepiColombo",
+  "body": "mercury",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "stato": "In orbita attorno a Mercurio dal 21 nov 2026 (burn interrotto da un problema software: orbita di 75 h invece di 58 h, già ricalcolata). Separazione MPO–Mio prevista il 9–10 dic 2026, scienza da aprile 2027.",
+  "status": "attivo",
+  "keywords": [
+   "bepicolombo",
+   "bepi colombo",
+   "bepicolumbo",
+   "mercury planetary orbiter",
+   "mio orbiter"
+  ],
+  "source": "ESA, «BepiColombo safely in Mercury orbit despite unexpected challenge» (23 nov 2026); JAXA/ISAS Mio (27 nov 2026)",
+  "major": true,
+  "agency": "ESA/JAXA"
+ },
+ {
+  "id": "juno",
+  "name": "Juno",
+  "body": "jupiter",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "stato": "In orbita attorno a Giove dal 4 lug 2016; seconda estensione ott 2025 – set 2028 (perigiovio 89 il 13 nov 2026, il 90 il 16 dic).",
+  "status": "attivo",
+  "keywords": [
+   "juno",
+   "juno mission",
+   "sonda juno",
+   "juno spacecraft"
+  ],
+  "exclude": [
+   "juno beach"
+  ],
+  "source": "NASA/JPL (pagina missione: estensione); stato aggiornato da Wikipedia «Juno (spacecraft)» al 14 nov 2026 — la pagina NASA riporta ancora la vecchia fine set 2025",
+  "major": true,
+  "agency": "NASA"
+ },
+ {
+  "id": "juice",
+  "name": "JUICE",
+  "body": "space",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "stato": "In viaggio verso Giove (arrivo luglio 2031). Flyby della Terra il 28 set 2026; ultimo flyby della Terra gen 2029.",
+  "status": "in viaggio",
+  "keywords": [
+   "juice",
+   "jupiter icy moons explorer",
+   "sonda juice"
+  ],
+  "exclude": [
+   "orange juice",
+   "juice box"
+  ],
+  "source": "ESA, «Successful Earth flyby improves Juice’s course to Jupiter» (28 set 2026)",
+  "major": true,
+  "agency": "ESA",
+  "title_only": true
+ },
+ {
+  "id": "europa-clipper",
+  "name": "Europa Clipper",
+  "body": "space",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "stato": "In viaggio verso Giove: flyby della Terra oggi, 3 dic 2026 (gravity assist); arrivo a Giove aprile 2030.",
+  "status": "in viaggio",
+  "keywords": [
+   "europa clipper",
+   "clipper"
+  ],
+  "source": "NASA/JPL, «NASA’s Europa Clipper Zooming by Earth» (25 nov 2026)",
+  "major": true,
+  "agency": "NASA"
+ },
+ {
+  "id": "parker",
+  "name": "Parker Solar Probe",
+  "body": "sun",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "stato": "Attiva, missione estesa; perielio in corso (28 nov – 6 dic 2026), il 29° era il 4 set 2026.",
+  "status": "attivo",
+  "keywords": [
+   "parker solar probe",
+   "parker probe",
+   "sonda parker",
+   "parker"
+  ],
+  "source": "NASA, blog Parker Solar Probe (10 set 2026)",
+  "major": true,
+  "agency": "NASA",
+  "title_only": true
+ },
+ {
+  "id": "solar-orbiter",
+  "name": "Solar Orbiter",
+  "body": "sun",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "stato": "Attiva; prossimo flyby di Venere il 24 dic 2026.",
+  "status": "attivo",
+  "keywords": [
+   "solar orbiter",
+   "solo spacecraft"
+  ],
+  "source": "ESA (Solar Orbiter, cosmos.esa.int)",
+  "major": true,
+  "agency": "ESA/NASA"
+ },
+ {
+  "id": "psyche",
+  "name": "Psyche",
+  "body": "space",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "stato": "In viaggio con propulsione elettrica; flyby di Marte il 15 mag 2026; arrivo all'asteroide Psyche nell'estate 2029.",
+  "status": "in viaggio",
+  "keywords": [
+   "psyche",
+   "16 psyche",
+   "asteroide psyche",
+   "psyche mission"
+  ],
+  "source": "NASA, «NASA’s Psyche Mission Aces Mars Flyby» (2026) e blog 22 ott 2026",
+  "major": true,
+  "agency": "NASA"
+ },
+ {
+  "id": "lucy",
+  "name": "Lucy",
+  "body": "space",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "stato": "Arrivata nella regione dei troiani L4 di Giove (ott 2026); flyby di Eurybates e Queta l’11 ago 2027.",
+  "status": "in viaggio",
+  "keywords": [
+   "lucy",
+   "eurybates",
+   "queta",
+   "troiani di giove",
+   "jupiter trojans",
+   "trojan asteroids"
+  ],
+  "source": "NASA, blog Lucy (28 ott 2026)",
+  "major": true,
+  "agency": "NASA",
+  "title_only": true
+ },
+ {
+  "id": "hera",
+  "name": "Hera · Didymos",
+  "body": "space",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "stato": "Arrivata al sistema Didymos–Dimorphos il 4 nov 2026; caratterizzazione iniziale fino al 15 dic, poi a 9–20 km.",
+  "status": "attivo",
+  "keywords": [
+   "hera",
+   "didymos",
+   "dimorphos",
+   "missione hera"
+  ],
+  "source": "ESA, «Hera spacecraft in ‘rectangular orbit’ around target asteroids» (11 nov 2026)",
+  "major": true,
+  "agency": "ESA"
+ },
+ {
+  "id": "osiris-apex",
+  "name": "OSIRIS-APEX",
+  "body": "space",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "stato": "In viaggio verso Apophis (rendezvous previsto nel 2029); flyby della Terra a set 2025.",
+  "status": "in viaggio",
+  "keywords": [
+   "osiris-apex",
+   "osiris apex",
+   "apophis"
+  ],
+  "source": "NASA, pagina OSIRIS-APEX",
+  "major": true,
+  "agency": "NASA"
+ },
+ {
+  "id": "hayabusa2",
+  "name": "Hayabusa2#",
+  "body": "space",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "stato": "Missione estesa: flyby record dell'asteroide Torifune il 5 lug 2026; arrivo a 1998 KY26 previsto nel 2031.",
+  "status": "in viaggio",
+  "keywords": [
+   "hayabusa2",
+   "hayabusa 2",
+   "hayabusa2#",
+   "torifune",
+   "1998 ky26"
+  ],
+  "source": "JAXA, comunicato del 30 lug 2026",
+  "major": true,
+  "agency": "JAXA"
+ },
+ {
+  "id": "tianwen2",
+  "name": "Tianwen-2 · Kamoʻoalewa",
+  "body": "space",
+  "type": "spacecraft",
+  "lat": null,
+  "lon": null,
+  "stato": "All'asteroide Kamoʻoalewa da luglio 2026: rilievi prima del campionamento (entro apr 2027), rientro della capsula nov 2027.",
+  "status": "attivo",
+  "keywords": [
+   "tianwen-2",
+   "tianwen 2",
+   "kamo'oalewa",
+   "kamooalewa",
+   "kamoʻoalewa"
+  ],
+  "source": "CNSA via SpaceNews e Wikipedia «Tianwen-2» (non NASA/ESA/JAXA)",
+  "major": false,
+  "agency": "CNSA"
+ }
+]

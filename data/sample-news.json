@@ -1,0 +1,62 @@
+[
+  {
+    "id": "sample-1",
+    "title": "SpaceX prova i sistemi di cattura a Starbase in vista del prossimo volo",
+    "summary": "Attività al pad di Starbase, Texas, con i chopsticks e il veicolo di prova.",
+    "news_site": "Esempio",
+    "url": "https://api.spaceflightnewsapi.net/v4/docs/",
+    "published_at": "2026-12-03T16:00:00Z",
+    "placeId": "starbase",
+    "sample": true
+  },
+  {
+    "id": "sample-2",
+    "title": "Preparativi di lancio al Kennedy Space Center, LC-39A",
+    "summary": "Squadre al Launch Complex 39A per una campagna di volo in Florida.",
+    "news_site": "Esempio",
+    "url": "https://api.spaceflightnewsapi.net/v4/docs/",
+    "published_at": "2026-12-03T14:00:00Z",
+    "placeId": "lc39a",
+    "sample": true
+  },
+  {
+    "id": "sample-3",
+    "title": "Un Falcon 9 è in rampa a Cape Canaveral SLC-40",
+    "summary": "Campagna di lancio dal Space Launch Complex 40.",
+    "news_site": "Esempio",
+    "url": "https://api.spaceflightnewsapi.net/v4/docs/",
+    "published_at": "2026-12-02T20:00:00Z",
+    "placeId": "slc40",
+    "sample": true
+  },
+  {
+    "id": "sample-4",
+    "title": "Soyuz in preparazione a Baikonur per una missione verso la ISS",
+    "summary": "Attività al cosmodromo di Baikonur, Kazakhstan.",
+    "news_site": "Esempio",
+    "url": "https://api.spaceflightnewsapi.net/v4/docs/",
+    "published_at": "2026-12-02T09:00:00Z",
+    "placeId": "baikonur-31",
+    "sample": true
+  },
+  {
+    "id": "sample-5",
+    "title": "Il James Webb Space Telescope osserva una galassia lontana da L2",
+    "summary": "Nuove immagini dal JWST, in orbita attorno al punto di librazione Sole–Terra L2.",
+    "news_site": "Esempio",
+    "url": "https://api.spaceflightnewsapi.net/v4/docs/",
+    "published_at": "2026-12-01T18:00:00Z",
+    "placeId": "jwst-l2",
+    "sample": true
+  },
+  {
+    "id": "sample-6",
+    "title": "Perseverance raccoglie un nuovo campione nel cratere Jezero",
+    "summary": "Il rover NASA continua la campagna scientifica su Marte.",
+    "news_site": "Esempio",
+    "url": "https://api.spaceflightnewsapi.net/v4/docs/",
+    "published_at": "2026-11-30T12:00:00Z",
+    "placeId": "jezero",
+    "sample": true
+  }
+]
