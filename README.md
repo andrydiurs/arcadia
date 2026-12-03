@@ -23,6 +23,16 @@ Poi apri http://127.0.0.1:8765/ . Parametri utili: `?shot=1` ferma la rotazione 
 `?lod=mobile` forza la geometria ridotta per cellulari.
 
 
+## Telefono (touch)
+
+- **Sensibilità ridotta**: sul touch rotazione, zoom e pan sono molto più lenti che col mouse (rotazione ×0,4, zoom ×0,56) e c'è più smorzamento; da vicino la rotazione è ancora più fine.
+  Serve uno spostamento di almeno 10 px prima che la scena inizi a ruotare: un tocco breve non la muove.
+- **Tap ≠ trascinamento**: un pin, una sonda o un pianeta si aprono con un tocco (spostamento < 12 px, un solo dito); area di tocco di 52 px attorno ai marcatori.
+- **Elenco a «bottom sheet»**: chiuso di default con maniglia e conteggio («Notizie · 33»). Un tocco sulla maniglia lo apre a metà, poi a tutto schermo, poi lo chiude; si può anche trascinare.
+  Il globo occupa quasi tutto lo schermo a sheet chiuso; aprendo una scheda (tap su un pin) il sheet va a metà. I filtri sono in righe scorrevoli dentro il sheet; lo scroll del sheet non muove la scena e viceversa.
+- Barra in alto compatta (menu «Vai a…» e «⟲ Vista» accanto al titolo, pulsanti dei corpi sotto), rispetta le aree sicure di iPhone (`env(safe-area-inset-*)`) e usa `100dvh`.
+- Le notizie generali di un corpo (Luna, Marte, Giove…) hanno un segnaposto a goccia sul bordo del corpo e l'etichetta con icona della categoria + numero; l'icona «Luna, Marte e sonde» è ora un rover.
+
 ## Navigazione
 
 - **Zoom continuo**: dalla Terra, rotella indietro (o pizzico sul telefono) → sistema **Terra–Luna** (con L2) → **Sistema Solare interno** (Sole…Marte, fascia

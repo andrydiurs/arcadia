@@ -2,7 +2,7 @@ import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { CATEGORIES, CATEGORY_BY_ID, categorize } from "./categories.js";
 import { locate, angularDistance } from "./geolocate.js";
-import { buildNewsIcon, buildSiteIcon, buildCuratedHalo, buildSatelliteModel } from "./icons3d.js";
+import { buildNewsIcon, buildSiteIcon, buildCuratedHalo, buildSatelliteModel, buildPinBadge } from "./icons3d.js";
 import { CAT_SVG } from "./ui-icons.js";
 import { latLonToVec, vecToLatLon, hash } from "./geo.js";
 import { buildSphereTerrain, buildMoon, buildMars } from "./bodies.js";
@@ -97,7 +97,14 @@ renderer.setPixelRatio(Math.min(devicePixelRatio, MOBILE ? 1.5 : 2));
 root.insertBefore(renderer.domElement, labelsEl);
 const controls = new OrbitControls(camera, renderer.domElement);
 controls.enableDamping = true; controls.dampingFactor = 0.08; controls.enablePan = false;
-controls.rotateSpeed = 0.6; controls.zoomSpeed = 0.8;
+// Sensibilità: il touch è molto più lento del mouse (e smorzato di più). setInputMode() passa dall'uno all'altro in base al tipo di puntatore.
+const INPUT = { touch: { rotate: 0.24, zoom: 0.45, pan: 0.3, damping: 0.16 }, mouse: { rotate: 0.6, zoom: 0.8, pan: 1, damping: 0.08 } };
+let touchMode = false;
+function setInputMode(touch) {
+  touchMode = touch; const k = touch ? INPUT.touch : INPUT.mouse;
+  controls.rotateSpeed = k.rotate; controls.zoomSpeed = k.zoom; controls.panSpeed = k.pan; controls.dampingFactor = k.damping;
+}
+setInputMode(matchMedia("(pointer: coarse)").matches);
 let baseAutoRotate = !SHOT;
 controls.autoRotate = baseAutoRotate; controls.autoRotateSpeed = 0.5;
 controls.addEventListener("start", () => { baseAutoRotate = false; });
@@ -323,7 +330,7 @@ function anchorOf(c) {
   if (p.body === "orbit") return L.P.earth.clone().add(earthAnchors[p.id] || V3(0, 1.3, 0));
   if (p.body === "l2") return l2.anchors[p.id]?.clone() || L.P.l2.clone();
   if (p.type === "spacecraft" && L.probes[p.id]) return L.probes[p.id].clone();
-  if (p.type === "body") { const R = BODY_R[p.body] || 1; return L.P[p.body].clone().add(V3(R * 1.25 + 0.3, R * 0.45, R * 0.25)); }
+  if (p.type === "body") { const R = BODY_R[p.body] || 1; return L.P[p.body].clone().add(V3(0, R * 1.03, 0)); } // segnaposto sul bordo superiore del corpo (sempre in inquadratura)
   return null;
 }
 function markerPlan(f) {
@@ -341,11 +348,12 @@ function summaryList(b, f, vis) { // notizie aggregate di un corpo nelle viste d
     return p.body === b;
   });
 }
-function makeLabel(text, cls) { const el = document.createElement("div"); el.className = "label3d" + (cls ? " " + cls : ""); el.textContent = text; el.style.visibility = "hidden"; labelsEl.appendChild(el); return el; }
+function makeLabel(text, cls, html) { const el = document.createElement("div"); el.className = "label3d" + (cls ? " " + cls : ""); if (html) el.innerHTML = html; else el.textContent = text; el.style.visibility = "hidden"; labelsEl.appendChild(el); return el; }
 function makeBadge(n) { const el = document.createElement("div"); el.className = "badge3d"; el.textContent = n; el.style.visibility = "hidden"; if (n <= 1) el.style.display = "none"; labelsEl.appendChild(el); return el; }
 
 function addMarker({ baseW, normal, list, icon, model, newsBase, labelText, cluster, summaryBody, free }) {
   const top = list[0] || null;
+  const generic = !!summaryBody || cluster?.members?.[0]?.type === "body";
   const group = new THREE.Group(); group.position.copy(baseW); group.quaternion.setFromUnitVectors(UP, normal);
   const sg = new THREE.Group(); group.add(sg);
   if (icon) { const s = buildSiteIcon(icon.type, icon.status); s.scale.setScalar(0.6); sg.add(s); }
@@ -354,7 +362,8 @@ function addMarker({ baseW, normal, list, icon, model, newsBase, labelText, clus
   if (top) {
     const stem = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.018, newsBase, 4), new THREE.MeshLambertMaterial({ color: 0xdfd8f0, flatShading: true }));
     stem.position.y = newsBase / 2; sg.add(stem);
-    news = new THREE.Group(); news.position.y = newsBase; news.add(buildNewsIcon(top.category));
+    news = new THREE.Group(); news.position.y = newsBase;
+    news.add(generic ? buildPinBadge(CATEGORY_BY_ID[top.category].color) : buildNewsIcon(top.category)); // notizie generali di un corpo: segnaposto a goccia, mai un pianeta
     if (list.some((x) => x.curated)) news.add(buildCuratedHalo());
     sg.add(news);
   }
@@ -362,8 +371,9 @@ function addMarker({ baseW, normal, list, icon, model, newsBase, labelText, clus
   hit.position.y = top ? newsBase + 0.45 : 0.4; sg.add(hit);
   pinsRoot.add(group);
   const muted = cluster?.status === "dismesso";
-  const label = makeLabel(labelText, (list.some((x) => x.curated) ? "curated" : "") + (muted ? " muted" : "") + (summaryBody ? " summary" : ""));
-  const badge = makeBadge(list.length);
+  const label = makeLabel(labelText, (list.some((x) => x.curated) ? "curated" : "") + (muted ? " muted" : "") + (summaryBody ? " summary" : "") + (generic && top ? " gen" : ""),
+    generic && top ? `<i style="color:${CATEGORY_BY_ID[top.category].color}">${CAT_SVG[top.category]}</i><span>${esc(labelText)}</span><b>${list.length}</b>` : null);
+  const badge = makeBadge(generic ? 0 : list.length); // per le notizie generali il conteggio sta nell'etichetta
   const m = { cluster: cluster || { isMajor: true, id: "sum-" + summaryBody }, summaryBody, group, sg, news, list, top, label, badge, lw: label.offsetWidth || 90, baseW, normal, free, topH: (top ? newsBase : 0.3) + 1.0, phase: hash(markers.length + 7) * 6 };
   hit.userData.marker = m; hitMeshes.push(hit); markers.push(m);
   return m;
@@ -491,6 +501,7 @@ function tick() {
     if (k >= 1) { const done = A.onDone; camAnim = null; controls.enabled = true; done?.(); controls.update(); }
   } else {
     controls.autoRotate = baseAutoRotate && focus === "earth" && !hoverMarker && !selectedCluster;
+    { const F = FOCI[focus], k = touchMode ? INPUT.touch.rotate : INPUT.mouse.rotate; controls.rotateSpeed = k * (F.kind === "body" ? THREE.MathUtils.clamp(camDist() / F.view, 0.4, 1) : 1); } // più vicino = rotazione più fine
     controls.update();
     checkZoomLevel();
   }
@@ -591,8 +602,23 @@ function pick(ev) {
   const bodyHit = raycaster.intersectObjects(bodyPick.map((p) => p.obj), false)[0] || null;
   const hits = raycaster.intersectObjects(hitMeshes).filter((h) => h.object.userData.marker.facing > 0.12 && (!bodyHit || h.distance < bodyHit.distance + 0.12 * camDist()));
   if (hits[0]) return { marker: hits[0].object.userData.marker };
+  const touch = ev.pointerType === "touch";
+  if (touch) { const m = markerNear(ev.clientX - r.left, ev.clientY - r.top, 26); if (m) return { marker: m }; } // area di tocco ≥ 52 px
   if (bodyHit) { const b = bodyPick.find((p) => p.obj === bodyHit.object)?.body; if (b) return { body: b }; }
+  if (touch && FOCI[focus].kind === "level") { const g = bodyUnder(ev.clientX - r.left, ev.clientY - r.top); if (g) return { goto: g }; }
   return null;
+}
+const _w = new THREE.Vector3();
+function markerNear(x, y, rad) { // marcatore visibile più vicino al tocco, in pixel dello schermo
+  let best = null, bd = rad;
+  for (const m of markers) {
+    if (!m.group.visible || m.facing <= 0.12) continue;
+    m.group.updateWorldMatrix(true, false); _w.set(0, m.topH * 0.5, 0).applyMatrix4(m.sg.matrixWorld).project(camera);
+    if (_w.z > 1) continue;
+    const d = Math.hypot((_w.x * 0.5 + 0.5) * W - x, (-_w.y * 0.5 + 0.5) * H - y);
+    if (d < bd) { bd = d; best = m; }
+  }
+  return best;
 }
 const tip = $("tip");
 function showTip(h, ev) {
@@ -608,18 +634,43 @@ function showTip(h, ev) {
   tip.style.display = "block";
   tip.style.left = Math.min(ev.clientX + 14, innerWidth - 300) + "px"; tip.style.top = Math.min(ev.clientY + 14, innerHeight - 120) + "px";
 }
-let downAt = null;
+function handleTap(ev) {
+  const h = pick(ev); if (!h) return;
+  if (h.marker) { const m = h.marker; if (m.summaryBody) { const g = CHILD_TARGET[focus]?.[m.summaryBody] || m.summaryBody; goFocus(g); } else if (m.list.length) openCard(m.list, 0, m.cluster); else openSiteCard(m.cluster); }
+  else if (h.goto) goFocus(h.goto);
+  else if (h.body && h.body !== focus) goFocus(CHILD_TARGET[focus]?.[h.body] || h.body);
+}
 function bindPointer() {
   const el = renderer.domElement;
-  el.addEventListener("pointermove", (ev) => { const h = pick(ev); hoverMarker = h?.marker || null; el.style.cursor = h ? "pointer" : "grab"; showTip(h, ev); });
+  el.addEventListener("pointermove", (ev) => { if (ev.pointerType === "touch") return; const h = pick(ev); hoverMarker = h?.marker || null; el.style.cursor = h ? "pointer" : "grab"; showTip(h, ev); });
   el.addEventListener("pointerleave", () => { hoverMarker = null; showTip(null); });
-  el.addEventListener("pointerdown", (ev) => { downAt = [ev.clientX, ev.clientY]; });
-  el.addEventListener("click", (ev) => {
-    if (downAt && Math.hypot(ev.clientX - downAt[0], ev.clientY - downAt[1]) > 5) return;
-    const h = pick(ev); if (!h) return;
-    if (h.marker) { const m = h.marker; if (m.summaryBody) { const t = CHILD_TARGET[focus]?.[m.summaryBody] || m.summaryBody; goFocus(t); } else if (m.list.length) openCard(m.list, 0, m.cluster); else openSiteCard(m.cluster); }
-    else if (h.body && h.body !== focus) goFocus(CHILD_TARGET[focus]?.[h.body] || h.body);
+  // tap ≠ trascinamento: conta solo un dito, spostamento < 12 px (5 px col mouse) e durata breve
+  const downs = new Map(); let multi = false;
+  el.addEventListener("pointerdown", (ev) => { downs.set(ev.pointerId, { x: ev.clientX, y: ev.clientY, t: performance.now() }); multi = downs.size > 1; });
+  el.addEventListener("pointercancel", (ev) => { downs.delete(ev.pointerId); if (!downs.size) multi = false; });
+  el.addEventListener("pointerup", (ev) => {
+    const d = downs.get(ev.pointerId); downs.delete(ev.pointerId); const was = multi; if (!downs.size) multi = false;
+    if (!d || was) return;
+    const touch = ev.pointerType === "touch";
+    if (Math.hypot(ev.clientX - d.x, ev.clientY - d.y) > (touch ? 12 : 5) || performance.now() - d.t > (touch ? 800 : 5000)) return;
+    handleTap(ev);
   });
+}
+// Touch: soglia minima di movimento (10 px) prima che OrbitControls inizi a ruotare, così un tocco breve non muove la scena.
+function bindTouchGuard() {
+  const DEAD = 10, st = new Map();
+  root.addEventListener("pointerdown", (e) => {
+    setInputMode(e.pointerType === "touch");
+    if (e.pointerType !== "touch" || e.target !== renderer.domElement) return;
+    st.set(e.pointerId, { x: e.clientX, y: e.clientY, armed: false });
+    if (st.size > 1) st.forEach((s) => (s.armed = true)); // pinch: nessuna soglia
+  }, { capture: true });
+  root.addEventListener("pointermove", (e) => {
+    const s = st.get(e.pointerId); if (!s || s.armed) return;
+    if (Math.hypot(e.clientX - s.x, e.clientY - s.y) < DEAD) e.stopImmediatePropagation(); else s.armed = true;
+  }, { capture: true });
+  const end = (e) => st.delete(e.pointerId);
+  root.addEventListener("pointerup", end, { capture: true }); root.addEventListener("pointercancel", end, { capture: true });
 }
 
 // ======================= scheda, pannello =======================
@@ -648,7 +699,7 @@ function openCard(list, idx, cluster) {
       ${it.url ? `<a class="btn" href="${esc(it.url)}" target="_blank" rel="noopener">Leggi su ${esc(SOURCES[it.source]?.label || "il sito")}</a>` : ""}
       ${list.length > 1 ? `<span class="pager"><button id="card-prev" aria-label="Precedente">‹</button>${idx + 1} / ${list.length}<button id="card-next" aria-label="Successiva">›</button></span>` : ""}
     </div>`;
-  cardEl.classList.add("open");
+  cardEl.classList.add("open"); sheetOnCard();
   $("card-close").onclick = closeCard;
   if (list.length > 1) { $("card-prev").onclick = () => openCard(list, (idx + list.length - 1) % list.length, selectedCluster); $("card-next").onclick = () => openCard(list, (idx + 1) % list.length, selectedCluster); }
   focusCluster(selectedCluster); renderList();
@@ -663,7 +714,7 @@ function openSiteCard(c) {
   cardEl.classList.add("open"); $("card-close").onclick = closeCard;
   focusCluster(c); renderList();
 }
-function closeCard() { cardEl.classList.remove("open"); selectedId = null; selectedCluster = null; renderList(); }
+function closeCard() { cardEl.classList.remove("open"); panelEl.classList.remove("has-card"); selectedId = null; selectedCluster = null; renderList(); }
 
 function renderTabs() {
   const vis = items.filter(itemMatchesFilters), cnt = groupCounts(vis);
@@ -695,6 +746,7 @@ function renderChips() {
 }
 function renderList() {
   const all = visibleItems(), list = all.slice(0, 90), el = $("news-list");
+  $("sheet-title").textContent = `Notizie · ${all.length}`;
   $("list-title").textContent = `${focus === "completo" ? "Tutte le notizie" : FOCI[focus].label}${focus === "earth" ? " e non geolocalizzate" : ""} · ${all.length}`;
   const mis = missionsBox();
   if (!list.length) { el.innerHTML = mis + `<div class="empty">Nessuna notizia con questi filtri qui.</div>`; bindMissions(el); return; }
@@ -741,6 +793,48 @@ function bindUI() {
 function syncToggles() { $("f-curated").classList.toggle("on", filters.onlyCurated); $("f-sites").classList.toggle("on", filters.showSites); }
 
 // ======================= avvio =======================
+
+// ======================= bottom sheet (telefono) =======================
+const panelEl = document.querySelector(".panel"), handleEl = $("sheet-handle"), mqMobile = matchMedia("(max-width: 860px)");
+let sheetState = "peek";
+const probe = Object.assign(document.createElement("div"), {}); probe.style.cssText = "position:fixed;left:0;top:0;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)"; document.body.appendChild(probe);
+function sheetHeights() { const cs = getComputedStyle(probe), top = parseFloat(cs.paddingTop) || 0, bot = parseFloat(cs.paddingBottom) || 0, vh = window.innerHeight; return { peek: 60 + bot, half: Math.round(vh * 0.5), full: Math.round(vh - top - 56) }; }
+function applySheet(state) {
+  sheetState = state; panelEl.dataset.sheet = state;
+  const h = sheetHeights(), st = document.documentElement.style;
+  st.setProperty("--sheet-h", h[state] + "px"); st.setProperty("--root-bottom", (state === "peek" ? h.peek : h.half) + "px");
+  handleEl.setAttribute("aria-expanded", String(state !== "peek"));
+  resize();
+}
+function sheetOnCard() { panelEl.classList.add("has-card"); if (mqMobile.matches && sheetState !== "half") applySheet("half"); } // la scheda apre il sheet a metà: si vede anche il globo
+function bindSheet() {
+  let drag = null;
+  handleEl.addEventListener("pointerdown", (e) => {
+    if (!mqMobile.matches) return;
+    drag = { y0: e.clientY, h0: panelEl.getBoundingClientRect().height, last: e.clientY, lt: performance.now(), v: 0, moved: false };
+    handleEl.setPointerCapture(e.pointerId); panelEl.classList.add("dragging");
+  });
+  handleEl.addEventListener("pointermove", (e) => {
+    if (!drag) return;
+    const dy = drag.y0 - e.clientY; if (Math.abs(dy) > 6) drag.moved = true;
+    const now = performance.now(), dt = Math.max(1, now - drag.lt); drag.v = 0.6 * drag.v + 0.4 * ((drag.last - e.clientY) / dt); drag.last = e.clientY; drag.lt = now;
+    const h = sheetHeights(); panelEl.style.height = THREE.MathUtils.clamp(drag.h0 + dy, h.peek, h.full) + "px";
+  });
+  const end = (e) => {
+    if (!drag) return; const d = drag; drag = null; panelEl.classList.remove("dragging");
+    const cur = panelEl.getBoundingClientRect().height; panelEl.style.height = "";
+    if (!d.moved) { applySheet({ peek: "half", half: "full", full: "peek" }[sheetState]); return; } // tap: peek → metà → tutto → chiuso
+    const h = sheetHeights(), proj = cur + d.v * 180; // la velocità del gesto conta
+    applySheet(["peek", "half", "full"].reduce((a, b) => (Math.abs(h[b] - proj) < Math.abs(h[a] - proj) ? b : a)));
+  };
+  handleEl.addEventListener("pointerup", end); handleEl.addEventListener("pointercancel", end);
+  handleEl.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); applySheet({ peek: "half", half: "full", full: "peek" }[sheetState]); } });
+  const refit = () => { applySheet(sheetState); };
+  mqMobile.addEventListener("change", refit); window.addEventListener("orientationchange", () => setTimeout(refit, 250));
+  window.addEventListener("resize", () => { if (!drag) applySheet(sheetState); });
+  applySheet("peek");
+}
+
 async function main() {
   addLights(); addStars(); resize();
   earthSample = await loadMask();
@@ -748,7 +842,7 @@ async function main() {
   updateBodyFits();
   const c = focusCam("earth"); controls.target.copy(c.target); camera.position.copy(c.pos); camera.lookAt(c.target); applyLimits(); controls.update();
   window.addEventListener("resize", resize);
-  bindPointer(); bindZoomToBody(); bindUI(); syncToggles();
+  bindPointer(); bindTouchGuard(); bindZoomToBody(); bindUI(); syncToggles(); bindSheet();
   await loadData();
   setFocus("earth"); rebuildMarkers();
   const forced = Q.get("focus") || { moon: "moon", mars: "mars", l2: "l2" }[Q.get("scene")];
@@ -764,3 +858,7 @@ window.__state = () => ({ focus, transitioning, anim: !!camAnim, markers: marker
 window.__zoom = (factor) => { const d = camera.position.clone().sub(controls.target).multiplyScalar(factor); camera.position.copy(controls.target).add(d); }; // per i test
 main().catch((e) => { $("status").textContent = "Errore in Arcadia: " + e.message; console.error(e); });
 window.__screenOf = (b) => { const v = L.P[b].clone().project(camera); return { x: (v.x * 0.5 + 0.5) * W + root.getBoundingClientRect().left, y: (-v.y * 0.5 + 0.5) * H + root.getBoundingClientRect().top, z: v.z }; }; // per i test
+
+window.__markers = () => { const r = renderer.domElement.getBoundingClientRect(); return markers.filter((m) => m.group.visible).map((m) => { m.group.updateWorldMatrix(true, false); const v = new THREE.Vector3(0, m.topH * 0.5, 0).applyMatrix4(m.sg.matrixWorld).project(camera); return { name: m.summaryBody ? "sum:" + m.summaryBody : m.cluster.name, n: m.list.length, x: r.left + (v.x * 0.5 + 0.5) * W, y: r.top + (-v.y * 0.5 + 0.5) * H, z: v.z }; }); }; // per i test
+window.__sheet = () => ({ state: sheetState, h: panelEl.getBoundingClientRect().height, root: root.getBoundingClientRect().height, touchMode });
+window.__cam = () => camera.position.clone().sub(controls.target).toArray().map((v) => +v.toFixed(3));

@@ -51,13 +51,14 @@ const BUILDERS = {
     g.add(dish);
     return g;
   },
-  // Luna e Marte: pianeta low-poly con anello (come nelle schermate di Mars Craft).
+  // Luna, Marte e sonde: piccolo rover low-poly (corpo, 6 ruote, antenna, pannello) — niente che somigli a un pianeta.
   esplorazione() {
     const g = new THREE.Group();
-    g.add(mesh(new THREE.IcosahedronGeometry(0.3, 1), 0xd9824f, [0, 0.45, 0]));
-    const ring = mesh(new THREE.TorusGeometry(0.46, 0.035, 3, 14), 0xf3d9a0, [0, 0.45, 0], [Math.PI / 2 - 0.35, 0.3, 0]);
-    g.add(ring);
-    g.add(mesh(new THREE.IcosahedronGeometry(0.06, 0), WHITE, [0.38, 0.62, 0.1]));
+    g.add(mesh(new THREE.BoxGeometry(0.62, 0.2, 0.36), 0xd9824f, [0, 0.27, 0]));
+    g.add(mesh(new THREE.BoxGeometry(0.34, 0.14, 0.26), WHITE, [-0.04, 0.44, 0]));
+    g.add(mesh(new THREE.CylinderGeometry(0.014, 0.014, 0.34, 4), STEEL, [0.2, 0.55, 0]));
+    g.add(mesh(new THREE.OctahedronGeometry(0.07, 0), GOLD, [0.2, 0.75, 0]));
+    for (const x of [-0.22, 0, 0.22]) for (const z of [-0.22, 0.22]) g.add(mesh(new THREE.CylinderGeometry(0.075, 0.075, 0.06, 6), 0x4b4468, [x, 0.1, z], [Math.PI / 2, 0, 0]));
     return g;
   },
   // Industria e aziende: tre edifici a blocchi con un'antenna.
@@ -215,5 +216,14 @@ export function buildSatelliteModel(id) {
     g.add(mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.2, 8), 0x9a97a8, [0, 0.12, 0], [0, 0, 0], ghost));
     g.add(mesh(new THREE.CylinderGeometry(0.27, 0.27, 0.012, 10), 0x8a8798, [0, 0.0, 0], [0, 0, 0], ghost));
   }
+  return g;
+}
+
+// Segnaposto «a goccia» per le notizie generali di un corpo: cono + testa colorata (mai un pianeta).
+export function buildPinBadge(color = 0xef6b6b) {
+  const g = new THREE.Group();
+  g.add(mesh(new THREE.ConeGeometry(0.2, 0.5, 5), color, [0, 0.25, 0], [Math.PI, 0, 0]));
+  g.add(mesh(new THREE.OctahedronGeometry(0.3, 0), color, [0, 0.66, 0]));
+  g.add(mesh(new THREE.OctahedronGeometry(0.11, 0), WHITE, [0, 0.66, 0]));
   return g;
 }
