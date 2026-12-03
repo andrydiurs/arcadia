@@ -188,3 +188,20 @@ button { font-family: inherit; }
   .card-img { max-height: 130px; object-fit: cover; }
   .scene-note { display: none; }
 }
+
+/* ---- luoghi accesi / spenti ---- */
+.legend { font-size: .7rem; color: var(--muted); margin-top: 6px; }
+.legend .lg { font-size: .85rem; }
+.legend .lg.on { color: #ffd36e; text-shadow: 0 0 8px #ffb347, 0 0 2px #fff; }
+.legend .lg.off { color: #8f89a6; }
+.legend.mini { display: none; margin: 0; padding: 3px 9px; border-radius: 999px; background: rgba(22,18,42,.72); border: 1px solid rgba(255,255,255,.1); width: fit-content; white-space: nowrap; pointer-events: none; }
+.label3d.lit { color: #fff; font-weight: 700; }
+.label3d.off { opacity: .62; font-weight: 500; }
+.label3d.gen.off span { opacity: .9; }
+.pill.off { border: 1px solid rgba(255,255,255,.25); color: #a9a3bd; }
+.meta b.none { color: #cfc8e6; font-weight: 600; }
+@media (max-width: 860px) {
+  .legend.mini { display: block; font-size: .66rem; }
+  .filters .legend { display: none; }
+  .bottomleft { gap: 4px; }
+}

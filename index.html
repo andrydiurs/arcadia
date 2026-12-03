@@ -33,7 +33,7 @@
   </script>
 </head>
 <body>
-  <div id="globe-root"><div id="labels"></div><div class="bottomleft"><nav id="ladder" class="ladder" aria-label="Livello di zoom"></nav><div id="scene-note" class="scene-note"></div></div></div>
+  <div id="globe-root"><div id="labels"></div><div class="bottomleft"><nav id="ladder" class="ladder" aria-label="Livello di zoom"></nav><div id="scene-note" class="scene-note"></div><div class="legend mini"><span class="lg on">●</span> acceso = ci sono notizie · <span class="lg off">○</span> spento = nessuna notizia</div></div></div>
 
   <header class="topbar">
     <div class="brand">
@@ -71,10 +71,12 @@
           <button type="button" id="f-all" class="tog on">Tutte</button>
           <button type="button" id="f-curated" class="tog"><span class="ic"></span>★ Scelte da Andrea</button>
           <button type="button" id="f-sites" class="tog on">Siti fissi</button>
+          <button type="button" id="f-lit" class="tog" title="Nasconde i luoghi senza notizie">Solo con notizie</button>
         </div>
         <div id="srcchips" class="chips srcrow" role="group" aria-label="Fonti"></div>
       </div>
       <div id="chips" class="chips" role="group" aria-label="Categorie"></div>
+      <div class="legend" id="legend"><span class="lg on">●</span> acceso = ci sono notizie · <span class="lg off">○</span> spento = nessuna notizia</div>
       <div class="hint">Clic su una categoria = solo quella; altri clic aggiungono o tolgono.</div>
     </div>
     <div class="status" id="status">Caricamento…</div>

@@ -23,6 +23,14 @@ Poi apri http://127.0.0.1:8765/ . Parametri utili: `?shot=1` ferma la rotazione 
 `?lod=mobile` forza la geometria ridotta per cellulari.
 
 
+## Luoghi accesi / spenti
+
+- **Acceso** = c'è almeno una notizia con i filtri attivi: icona della categoria più frequente, colori vivi con alone luminoso che pulsa piano (~2 s), badge col numero sul marcatore, dimensione minima ~26 px anche da lontano.
+- **Spento** = sito fisso senza notizie: piccolo, grigio, senza alone, semitrasparente ed etichetta attenuata.
+- Il tap risponde sempre: acceso → scheda con le notizie; spento → scheda breve (tipo, stato, «Nessuna notizia recente»); anche sonde e pianeti.
+- Lo stato si aggiorna a ogni cambio di filtro (fonti, categorie, «Scelte da Andrea»). Il pulsante **Solo con notizie** nasconde i luoghi spenti. Legenda: «● acceso = ci sono notizie · ○ spento = nessuna notizia».
+- Nella vista Terra–Luna i quattro telescopi in L2 hanno un'unica etichetta «L2 · 4 telescopi»; il badge sta sul marcatore e le etichette lo evitano.
+
 ## Telefono (touch)
 
 - **Sensibilità ridotta**: sul touch rotazione, zoom e pan sono molto più lenti che col mouse (rotazione ×0,4, zoom ×0,56) e c'è più smorzamento; da vicino la rotazione è ancora più fine.

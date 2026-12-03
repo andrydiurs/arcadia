@@ -73,7 +73,7 @@ const root = $("globe-root"), labelsEl = $("labels");
 let places = [], allPlaces = [], items = [];
 let clustersByBody = {}, placeToCluster = new Map();
 let markers = [], hitMeshes = [];
-const filters = { cats: new Set(CATEGORIES.map((c) => c.id)), onlyCurated: false, showSites: true, sources: new Set(["astrospace", "nasa", "esa", "curated", "sample"]) };
+const filters = { cats: new Set(CATEGORIES.map((c) => c.id)), onlyCurated: false, showSites: true, onlyLit: false, sources: new Set(["astrospace", "nasa", "esa", "curated", "sample"]) };
 let focus = "earth", transitioning = false, pendingOpen = null, focusLockUntil = 0;
 let selectedId = null, selectedCluster = null, hoverMarker = null;
 let earthSample = null, earthAnchors = {}, l2 = null, orbitLines = null;
@@ -322,7 +322,18 @@ const pinsRoot = new THREE.Group(); scene.add(pinsRoot);
 function disposeTree(o) { o.traverse((m) => { m.geometry?.dispose?.(); m.material?.dispose?.(); }); }
 function clearMarkers() {
   for (const m of markers) { if (m.group) { pinsRoot.remove(m.group); disposeTree(m.group); } m.label.remove(); m.badge?.remove(); }
-  markers = []; hitMeshes = [];
+  markers = []; hitMeshes = []; l2Lab?.remove(); l2Lab = null;
+}
+let l2Lab = null;
+function updateL2Label(on, unit) { // «L2 · 4 telescopi»: un'etichetta sola al posto di quattro sovrapposte
+  if (!l2Lab) return;
+  const ms = markers.filter((m) => m.cluster.body === "l2" && !m.summaryBody);
+  if (!on || !ms.length) { l2Lab.style.visibility = "hidden"; return; }
+  _c.set(0, 0, 0); ms.forEach((m) => _c.add(m.baseW)); _c.multiplyScalar(1 / ms.length);
+  _p.copy(_c).project(camera);
+  if (_p.z > 1) { l2Lab.style.visibility = "hidden"; return; }
+  const x = Math.min(Math.max((_p.x * 0.5 + 0.5) * W, l2Lab.offsetWidth / 2 + 6), W - l2Lab.offsetWidth / 2 - 6), y = (-_p.y * 0.5 + 0.5) * H + 4 + unit * H / (2 * camDist() * Math.tan((FOV * Math.PI) / 360)) * 0.9;
+  l2Lab.style.visibility = "visible"; l2Lab.style.transform = `translate(${x}px, ${y}px) translateX(-50%)`;
 }
 function anchorOf(c) {
   const p = c.members[0];
@@ -348,22 +359,43 @@ function summaryList(b, f, vis) { // notizie aggregate di un corpo nelle viste d
     return p.body === b;
   });
 }
+// ---- luoghi accesi / spenti ----
+let glowTex = null;
+function getGlowTex() {
+  if (glowTex) return glowTex;
+  const c = document.createElement("canvas"); c.width = c.height = 64; const g = c.getContext("2d"), gr = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+  [[0, 1], [0.22, 0.6], [0.55, 0.16], [1, 0]].forEach(([o, a]) => gr.addColorStop(o, `rgba(255,255,255,${a})`)); g.fillStyle = gr; g.fillRect(0, 0, 64, 64);
+  glowTex = new THREE.CanvasTexture(c); glowTex.colorSpace = THREE.SRGBColorSpace; return glowTex;
+}
+function topCategory(list) { // categoria più frequente (a parità la più recente)
+  const n = {}; for (const it of list) n[it.category] = (n[it.category] || 0) + 1;
+  let best = list[0].category; for (const it of list) if (n[it.category] > n[best]) best = it.category; return best;
+}
+function lightUp(o) { o.traverse((n) => { if (n.material?.emissive && n.material.color) n.material.emissive.copy(n.material.color).multiplyScalar(0.55); }); } // colori vivi e "accesi"
+function dimDown(o, keep) { // spento: desaturato, scuro, semitrasparente, senza glow
+  o.traverse((n) => { if (!n.material) return; const m = n.material = n.material.clone(), hsl = {}; if (m.color) { m.color.getHSL(hsl); m.color.setHSL(hsl.h, hsl.s * keep, hsl.l * 0.85); } m.transparent = true; m.opacity = 0.72; });
+}
 function makeLabel(text, cls, html) { const el = document.createElement("div"); el.className = "label3d" + (cls ? " " + cls : ""); if (html) el.innerHTML = html; else el.textContent = text; el.style.visibility = "hidden"; labelsEl.appendChild(el); return el; }
-function makeBadge(n) { const el = document.createElement("div"); el.className = "badge3d"; el.textContent = n; el.style.visibility = "hidden"; if (n <= 1) el.style.display = "none"; labelsEl.appendChild(el); return el; }
+function makeBadge(n) { const el = document.createElement("div"); el.className = "badge3d"; el.textContent = n; el.style.visibility = "hidden"; if (n < 1) el.style.display = "none"; labelsEl.appendChild(el); return el; }
 
 function addMarker({ baseW, normal, list, icon, model, newsBase, labelText, cluster, summaryBody, free }) {
-  const top = list[0] || null;
+  const top = list[0] || null, lit = list.length > 0, cat = lit ? topCategory(list) : null;
   const generic = !!summaryBody || cluster?.members?.[0]?.type === "body";
   const group = new THREE.Group(); group.position.copy(baseW); group.quaternion.setFromUnitVectors(UP, normal);
   const sg = new THREE.Group(); group.add(sg);
-  if (icon) { const s = buildSiteIcon(icon.type, icon.status); s.scale.setScalar(0.6); sg.add(s); }
-  if (model) { const s = buildSatelliteModel(model); s.scale.setScalar(1.5); if (!s.children.length) { s.add(buildSiteIcon("custom")); s.scale.setScalar(0.6); } sg.add(s); }
-  let news = null;
+  let base = null;
+  if (icon) { base = buildSiteIcon(icon.type, icon.status); base.scale.setScalar(0.6); sg.add(base); }
+  if (model) { base = buildSatelliteModel(model); base.scale.setScalar(1.5); if (!base.children.length) { base.add(buildSiteIcon("custom")); base.scale.setScalar(0.6); } sg.add(base); }
+  if (base && !lit) dimDown(base, model ? 0.4 : 0.12); // luogo spento: grigio, piccolo, senza glow
+  let news = null, glow = null;
   if (top) {
     const stem = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.018, newsBase, 4), new THREE.MeshLambertMaterial({ color: 0xdfd8f0, flatShading: true }));
     stem.position.y = newsBase / 2; sg.add(stem);
     news = new THREE.Group(); news.position.y = newsBase;
-    news.add(generic ? buildPinBadge(CATEGORY_BY_ID[top.category].color) : buildNewsIcon(top.category)); // notizie generali di un corpo: segnaposto a goccia, mai un pianeta
+    const ic = generic ? buildPinBadge(CATEGORY_BY_ID[cat].color) : buildNewsIcon(cat); // notizie generali di un corpo: segnaposto a goccia, mai un pianeta
+    lightUp(ic); news.add(ic);
+    glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: getGlowTex(), color: CATEGORY_BY_ID[cat].color, blending: THREE.AdditiveBlending, transparent: true, depthWrite: false, opacity: 0.7 }));
+    glow.position.y = 0.4; glow.scale.setScalar(2.7); news.add(glow); // alone additivo che pulsa piano
     if (list.some((x) => x.curated)) news.add(buildCuratedHalo());
     sg.add(news);
   }
@@ -371,10 +403,11 @@ function addMarker({ baseW, normal, list, icon, model, newsBase, labelText, clus
   hit.position.y = top ? newsBase + 0.45 : 0.4; sg.add(hit);
   pinsRoot.add(group);
   const muted = cluster?.status === "dismesso";
-  const label = makeLabel(labelText, (list.some((x) => x.curated) ? "curated" : "") + (muted ? " muted" : "") + (summaryBody ? " summary" : "") + (generic && top ? " gen" : ""),
-    generic && top ? `<i style="color:${CATEGORY_BY_ID[top.category].color}">${CAT_SVG[top.category]}</i><span>${esc(labelText)}</span><b>${list.length}</b>` : null);
+  const label = makeLabel(labelText, (list.some((x) => x.curated) ? "curated" : "") + (muted ? " muted" : "") + (summaryBody ? " summary" : "") + (generic && top ? " gen" : "") + (lit ? " lit" : cluster ? " off" : ""),
+    generic && top ? `<i style="color:${CATEGORY_BY_ID[cat].color}">${CAT_SVG[cat]}</i><span>${esc(labelText)}</span><b>${list.length}</b>` : null);
   const badge = makeBadge(generic ? 0 : list.length); // per le notizie generali il conteggio sta nell'etichetta
-  const m = { cluster: cluster || { isMajor: true, id: "sum-" + summaryBody }, summaryBody, group, sg, news, list, top, label, badge, lw: label.offsetWidth || 90, baseW, normal, free, topH: (top ? newsBase : 0.3) + 1.0, phase: hash(markers.length + 7) * 6 };
+  if (lit) { label.style.borderColor = CATEGORY_BY_ID[cat].color; label.style.boxShadow = `0 0 10px ${CATEGORY_BY_ID[cat].color}66`; }
+  const m = { cluster: cluster || { isMajor: true, id: "sum-" + summaryBody }, summaryBody, group, sg, news, glow, lit, cat, list, top, label, badge, lw: label.offsetWidth || 90, baseW, normal, free, topH: (top ? newsBase : 0.3) + 1.0, phase: hash(markers.length + 7) * 6 };
   hit.userData.marker = m; hitMeshes.push(hit); markers.push(m);
   return m;
 }
@@ -391,11 +424,19 @@ function rebuildMarkers() {
     const showSite = c.hasSite && (filters.showSites || isCraft);
     if (!showSite && !list.length && p0.type !== "body") continue;
     if (p0.type === "body" && !list.length) continue;
+    if (filters.onlyLit && !list.length) continue; // interruttore «Solo con notizie»: nasconde i luoghi spenti
     const baseW = anchorOf(c); if (!baseW) continue;
     const normal = c.free ? UP.clone() : latLonToVec(c.lat, c.lon, 1);
     const icon = showSite && !c.free ? { type: c.siteType, status: c.status } : null;
     const model = isCraft && showSite ? p0.id : null;
     addMarker({ baseW, normal, list, icon, model, newsBase: model ? 0.95 : c.free ? 0.4 : icon ? 0.62 : 0.2, labelText: c.short, cluster: c, free: !!c.free });
+  }
+  if (focus === "terra-luna") {
+    const l2m = markers.filter((m) => m.cluster.body === "l2");
+    if (l2m.length) {
+      const act = l2m.filter((m) => m.cluster.members[0].type === "spacecraft" && m.cluster.status !== "dismesso").length, nn = l2m.reduce((a, m) => a + m.list.length, 0);
+      l2Lab = makeLabel("", "gen" + (nn ? " lit" : " off"), `<span>L2 · ${act} telescopi</span>${nn ? `<b>${nn}</b>` : ""}`);
+    }
   }
   for (const b of plan.summaries) {
     const list = summaryList(b, focus, vis);
@@ -416,6 +457,7 @@ function priority(m) {
   if (hoverMarker === m) return 900;
   if (m.summaryBody) return 650 + (m.list.length ? 50 : 0);
   if (m.list.some((x) => x.curated)) return 500;
+  if (m.list.length) return 450; // acceso
   if (m.cluster.isMajor) return 400;
   if (m.cluster.isLaunch) return 150;
   return 0;
@@ -436,6 +478,8 @@ function updateBodyScales() { // nelle viste d'insieme i pianeti hanno una dimen
 }
 function updateMarkers(t, dist) {
   const F = FOCI[focus], s = 0.034 * dist;
+  const k0 = (0.034 * H) / (2 * Math.tan((FOV * Math.PI) / 360)), litK = Math.max(1.3, 26 / k0), dimK = Math.max(0.72, 14 / k0); // px per unità: i luoghi accesi non scendono sotto ~26 px
+  const l2Group = focus === "terra-luna";
   const occl = F.kind === "body" ? { c: L.P[focus], r: BODY_R[focus] * (bodyScale[focus] || 1) } : null;
   const cand = [];
   for (const m of markers) {
@@ -446,21 +490,26 @@ function updateMarkers(t, dist) {
     m.facing = facing;
     const sel = selectedCluster === m.cluster;
     m.group.visible = facing > 0.04;
-    m.sg.scale.setScalar(s * (sel ? 1.3 : hoverMarker === m ? 1.15 : 1));
+    m.sg.scale.setScalar(s * (m.lit ? litK : dimK) * (sel ? 1.3 : hoverMarker === m ? 1.15 : 1));
+    if (m.glow) { const k = 0.5 + 0.5 * Math.sin(t * Math.PI + m.phase); m.glow.material.opacity = 0.42 + 0.3 * k; m.glow.scale.setScalar(2.55 + 0.35 * k); } // ~2 s, ampiezza discreta
     if (m.news) m.news.position.y = m.topH - 1.0 + Math.sin(t * 2 + m.phase) * 0.05;
     if (facing <= 0.12) { m.label.style.visibility = m.badge.style.visibility = "hidden"; continue; }
     _p.copy(m.baseW).project(camera);
     if (_p.z > 1 || Math.abs(_p.x) > 1.03 || Math.abs(_p.y) > 1.05) { m.label.style.visibility = m.badge.style.visibility = "hidden"; continue; }
     m.sx = (_p.x * 0.5 + 0.5) * W; m.sy = (-_p.y * 0.5 + 0.5) * H;
-    cand.push(m);
-    if (m.list.length > 1) {
-      _p.copy(m.baseW).addScaledVector(m.normal, (m.topH + 0.5) * s).project(camera);
+    const grouped = l2Group && m.cluster.body === "l2"; // vista Terra–Luna: i telescopi in L2 hanno un'unica etichetta di gruppo
+    if (!grouped) cand.push(m); else m.label.style.visibility = "hidden";
+    if (m.list.length >= 1 && !m.summaryBody && !(m.cluster.members?.[0]?.type === "body")) { // badge sul marcatore (angolo dell'icona), non sull'etichetta
+      _p.copy(m.baseW).addScaledVector(m.normal, (m.topH - 0.1) * s * litK).project(camera);
+      m.bx = (_p.x * 0.5 + 0.5) * W + 13 * (litK > 1.3 ? 1.1 : 1); m.by = (-_p.y * 0.5 + 0.5) * H - 4;
       m.badge.style.visibility = "visible";
-      m.badge.style.transform = `translate(${(_p.x * 0.5 + 0.5) * W + 12}px, ${(-_p.y * 0.5 + 0.5) * H - 12}px) translate(-50%,-50%)`;
+      m.badge.style.transform = `translate(${m.bx}px, ${m.by}px) translate(-50%,-50%)`;
     } else m.badge.style.visibility = "hidden";
   }
+  updateL2Label(l2Group, s * litK);
   const ppu = H / (2 * dist * Math.tan((FOV * Math.PI) / 360));
   const placed = [];
+  for (const m of cand) if (m.badge.style.visibility === "visible") placed.push({ x: m.bx - 11, y: m.by - 11, w: 22, h: 22 }); // le etichette evitano i badge
   cand.sort((a, b) => priority(b) - priority(a));
   const level = F.kind !== "body";
   for (const m of cand) {
@@ -472,7 +521,7 @@ function updateMarkers(t, dist) {
     const above = { x: below.x, y: m.sy - 14 - (m.topH + 0.3) * s * ppu, w: below.w, h: 20 };
     const right = { x: m.sx + 12, y: m.sy - 10, w: below.w, h: 20 }, left = { x: m.sx - 12 - below.w, y: m.sy - 10, w: below.w, h: 20 };
     let box = below;
-    if (show && hit(below)) box = (m.summaryBody ? [right, left, above] : [above]).find((b) => !hit(b) && b.x > 2 && b.x + b.w < W - 2) || null;
+    if (show && hit(below)) box = (m.summaryBody ? [right, left, above] : [above, right, left]).find((b) => !hit(b) && b.x > 2 && b.x + b.w < W - 2) || null;
     if (show && pr >= 900) box = box || below;
     if (!box) show = false;
     if (show) { placed.push(box); const lx = box === right || box === left ? box.x + box.w / 2 : cx; m.label.style.transform = `translate(${lx}px, ${box.y}px) translateX(-50%)`; }
@@ -638,7 +687,7 @@ function handleTap(ev) {
   const h = pick(ev); if (!h) return;
   if (h.marker) { const m = h.marker; if (m.summaryBody) { const g = CHILD_TARGET[focus]?.[m.summaryBody] || m.summaryBody; goFocus(g); } else if (m.list.length) openCard(m.list, 0, m.cluster); else openSiteCard(m.cluster); }
   else if (h.goto) goFocus(h.goto);
-  else if (h.body && h.body !== focus) goFocus(CHILD_TARGET[focus]?.[h.body] || h.body);
+  else if (h.body) { if (h.body !== focus) goFocus(CHILD_TARGET[focus]?.[h.body] || h.body); else openBodyCard(h.body); }
 }
 function bindPointer() {
   const el = renderer.domElement;
@@ -704,15 +753,25 @@ function openCard(list, idx, cluster) {
   if (list.length > 1) { $("card-prev").onclick = () => openCard(list, (idx + list.length - 1) % list.length, selectedCluster); $("card-next").onclick = () => openCard(list, (idx + 1) % list.length, selectedCluster); }
   focusCluster(selectedCluster); renderList();
 }
-function openSiteCard(c) {
+function openSiteCard(c) { // luogo spento: scheda breve (nome, tipo, stato, «Nessuna notizia recente»)
   selectedId = null; selectedCluster = c;
+  const p0 = c.members[0], note = (m) => m.stato || m.area || "";
+  const body = c.members.length === 1 ? (note(p0) ? `<p>${esc(note(p0))}</p>` : "") : `<ul class="members">${c.members.map((m) => `<li><b>${esc(m.name)}</b>${note(m) ? ` – ${esc(note(m))}` : ""}</li>`).join("")}</ul>`;
   cardEl.innerHTML = `
-    <div class="card-top"><span class="cat site">${CAT_SVG.site}${esc(SITE_LABEL[c.siteType] || "Sito")}</span>${c.members[0].agency ? `<span class="pill ghost">${esc(c.members[0].agency)}</span>` : ""}<button class="x" id="card-close" aria-label="Chiudi">✕</button></div>
-    <h3>${esc(c.name)}</h3>
-    <ul class="members">${c.members.map((m) => `<li><b>${esc(m.name)}</b>${m.stato ? ` – ${esc(m.stato)}` : ""}</li>`).join("")}</ul>
-    <div class="meta">Nessuna notizia attiva con i filtri attuali.${c.lat != null ? `<br>Coordinate: ${c.lat.toFixed(3)}, ${c.lon.toFixed(3)}` : c.members[0].type === "spacecraft" && c.members[0].body !== "l2" ? "<br>Posizione nella scena: indicativa" : ""}<br><small>Fonte: ${esc(c.members[0].source || "")}</small></div>`;
-  cardEl.classList.add("open"); $("card-close").onclick = closeCard;
+    <div class="card-top"><span class="cat site">${CAT_SVG.site}${esc(SITE_LABEL[c.siteType] || "Sito")}</span>${p0.agency ? `<span class="pill ghost">${esc(p0.agency)}</span>` : ""}<span class="pill off">○ Spento</span><button class="x" id="card-close" aria-label="Chiudi">✕</button></div>
+    <h3>${esc(c.name)}</h3>${body}
+    <div class="meta"><b class="none">Nessuna notizia recente</b>${c.lat != null ? `<br>Coordinate: ${c.lat.toFixed(3)}, ${c.lon.toFixed(3)}` : p0.type === "spacecraft" && p0.body !== "l2" ? "<br>Posizione nella scena: indicativa" : ""}${p0.source ? `<br><small>Fonte: ${esc(p0.source)}</small>` : ""}</div>`;
+  cardEl.classList.add("open"); sheetOnCard(); $("card-close").onclick = closeCard;
   focusCluster(c); renderList();
+}
+function openBodyCard(b) { // tap sul corpo già in primo piano: risposta breve
+  selectedId = null; selectedCluster = null;
+  const gen = allPlaces.find((p) => p.type === "body" && p.body === b), n = items.filter((it) => itemMatchesFilters(it) && placeOf(it)?.body === b).length;
+  cardEl.innerHTML = `
+    <div class="card-top"><span class="cat site">${CAT_SVG.site}Corpo celeste</span><button class="x" id="card-close" aria-label="Chiudi">✕</button></div>
+    <h3>${esc(NAMES[b])}</h3>${gen?.stato ? `<p>${esc(gen.stato)}</p>` : ""}
+    <div class="meta">${n ? `<b>${n} ${n === 1 ? "notizia" : "notizie"}</b> con i filtri attuali: tocca un marcatore acceso o scorri l'elenco.` : `<b class="none">Nessuna notizia recente</b> su questo corpo.`}</div>`;
+  cardEl.classList.add("open"); sheetOnCard(); $("card-close").onclick = closeCard; renderList();
 }
 function closeCard() { cardEl.classList.remove("open"); panelEl.classList.remove("has-card"); selectedId = null; selectedCluster = null; renderList(); }
 
@@ -785,12 +844,13 @@ function toastHide() { clearTimeout(toastT); $("toast").classList.remove("show")
 function bindUI() {
   $("f-all").onclick = () => { filters.cats = new Set(CATEGORIES.map((c) => c.id)); filters.onlyCurated = false; syncToggles(); refresh(); };
   $("f-curated").onclick = () => { filters.onlyCurated = !filters.onlyCurated; syncToggles(); refresh(); };
+  $("f-lit").onclick = () => { filters.onlyLit = !filters.onlyLit; syncToggles(); refresh(); };
   $("f-sites").onclick = () => { filters.showSites = !filters.showSites; syncToggles(); refresh(); };
   $("reset-view").onclick = () => { closeCard(); goFocus(focus); };
   document.querySelectorAll(".bodies button").forEach((b) => (b.onclick = () => goFocus({ earth: "earth", moon: "moon", mars: "mars", l2: "l2", sistema: "interno" }[b.dataset.body])));
   $("goto").onchange = (e) => { if (e.target.value) goFocus(e.target.value); };
 }
-function syncToggles() { $("f-curated").classList.toggle("on", filters.onlyCurated); $("f-sites").classList.toggle("on", filters.showSites); }
+function syncToggles() { $("f-curated").classList.toggle("on", filters.onlyCurated); $("f-sites").classList.toggle("on", filters.showSites); $("f-lit").classList.toggle("on", filters.onlyLit); }
 
 // ======================= avvio =======================
 
