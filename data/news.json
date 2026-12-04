@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:57:30.060Z",
+ "generated": "2026-12-04T22:21:16.405Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,87 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-BlY3RzLW9yaW9uLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Artemis III Crew Inspects Orion",
+   "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window…",
+   "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+   "date": "2026-12-04T17:19:39.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg?w=2048",
+   "tags": [
+    "Andre Douglas",
+    "Artemis 3",
+    "Frank Rubio",
+    "Randolph J. Bresnik"
+   ],
+   "category": "stazioni",
+   "placeId": "moon"
+  },
+  {
+   "id": "nasa-1iYXNlLXBsYW5zLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA, Italy to Provide Update on Moon Base Plans",
+   "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA…",
+   "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+   "date": "2026-12-04T15:22:27.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+   "tags": [
+    "Moon Base",
+    "Missions",
+    "Opportunities For International Participants to Get Involved"
+   ],
+   "category": "esplorazione",
+   "placeId": "moon"
+  },
+  {
+   "id": "astrospace-YW5vLWV1cm9wZW8v",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "A Roma l’ESA chiederà di spostare 260 milioni di euro sul volo umano europeo e sulla Luna",
+   "summary": "Martedì 15 dicembre l’ESA chiederà ai propri Stati membri di spostare 260 milioni di euro di fondi per l’esplorazione su tre nuove iniziative: un sistema europeo per il volo umano…",
+   "url": "https://www.astrospace.it/2026/12/04/esa-260-milioni-volo-umano-europeo/",
+   "date": "2026-12-04T15:06:45.000Z",
+   "image": "https://okapiorbits.space/wp-content/uploads/2018/05/31100433_135902750597095_9112045475225141248_o-e1568207524271.jpg",
+   "tags": [
+    "ESA",
+    "Ariane 6",
+    "Consiglio Ministeriale",
+    "Europa",
+    "iSpace",
+    "Lunar Gateway",
+    "Mars sample return",
+    "Orion"
+   ],
+   "category": "esplorazione",
+   "placeId": "moon"
+  },
+  {
+   "id": "nasa-JlLW1pc3Npb25zLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+   "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer…",
+   "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+   "date": "2026-12-04T15:01:22.000Z",
+   "image": "https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
+   "tags": [
+    "Communicating and Navigating with Missions",
+    "Artemis",
+    "Artemis 2",
+    "Goddard Space Flight Center",
+    "Research and Technology Mission Directorate",
+    "Space Communications Technology"
+   ],
+   "category": "esplorazione",
+   "placeId": "goddard"
+  },
   {
    "id": "nasa-JlcGljb2xvbWJvLw",
    "source": "nasa",
@@ -94,7 +175,7 @@
    "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
    "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
    "date": "2026-12-03T19:27:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=300&h=300&fit=clip",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=300&h=300&fit=clip",
    "tags": [
     "Earth",
     "Landsat",
@@ -118,7 +199,8 @@
     "General",
     "Aeronautics",
     "Aeronautics Research",
-    "Glenn Research Center"
+    "Glenn Research Center",
+    "Subsonic Vehicle Technologies and Tools"
    ],
    "category": "altro",
    "placeId": null
@@ -240,54 +322,6 @@
     "satelliti"
    ],
    "category": "lancio",
-   "placeId": null
-  },
-  {
-   "id": "nasa-ZWF0LXNjaWVuY2Uv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-   "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate…",
-   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
-   "date": "2026-12-03T07:56:43.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05082_opgs_edr_ncam_NLB_848650746EDR_F1270000NCAM00353M_.jpg?w=1024&h=1024&fit=clip",
-   "tags": [
-    "Blogs"
-   ],
-   "category": "esplorazione",
-   "placeId": "gale"
-  },
-  {
-   "id": "nasa-10aGUtbGF5ZXJzLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
-   "summary": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of…",
-   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
-   "date": "2026-12-03T07:12:31.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg?w=672&h=896&fit=clip",
-   "tags": [
-    "Blogs"
-   ],
-   "category": "esplorazione",
-   "placeId": "gale"
-  },
-  {
-   "id": "nasa-RyYWdvbnMtZWdnLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 3 – The Dragon’s Egg",
-   "summary": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
-   "date": "2026-12-03T05:05:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg?w=2048&h=2048&fit=clip",
-   "tags": [
-    "APOD"
-   ],
-   "category": "scienza",
    "placeId": null
   },
   {
@@ -1002,29 +1036,6 @@
     "cielo"
    ],
    "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "astrospace-0ZS1kYWwtcG5yci8",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Il sito cileno del CTAO avrà anche due grandi telescopi LST, finanziati in gran parte dal PNRR",
-   "summary": "Il sito australe del Cherenkov Telescope Array Observatory (CTAO), in costruzione nel deserto di Atacama, in Cile, avrà due telescopi in più rispetto al progetto iniziale. Il Consiglio del CTAO…",
-   "url": "https://www.astrospace.it/2026/11/20/il-sito-cileno-del-ctao-avra-anche-due-grandi-telescopi-lst-finanziati-in-gran-parte-dal-pnrr/",
-   "date": "2026-11-20T09:35:45.000Z",
-   "image": "https://www.ctao.org/wp-content/uploads/53205280258_50081c5c6a_k.jpg",
-   "tags": [
-    "Astronomia e astrofisica",
-    "Scienza",
-    "Spazio Italiano",
-    "CTAO",
-    "inaf",
-    "INFN",
-    "Large Sized Telescope",
-    "LST"
-   ],
-   "category": "scienza",
    "placeId": null
   },
   {
