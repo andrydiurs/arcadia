@@ -182,3 +182,9 @@ Errori (luogo inesistente, `corpo` sbagliato, data non valida) non rompono la pa
 Sito: https://andrydiurs.github.io/arcadia/ · repository: https://github.com/andrydiurs/arcadia
 
 Per attivare l'aggiornamento automatico delle notizie (ogni 30 minuti) togli il commento a `schedule` in `.github/workflows/aggiorna-notizie.yml`.
+
+## Zoom: rotella, pinch e gesture
+
+- La rotella e il pinch del trackpad (ctrl+rotella su Chrome/Firefox, `gesture*` su Safari macOS) non zoomano mai la pagina: `bindZoomGuards()` in `js/app.js` intercetta `wheel` in fase di cattura (non passivo) su tutta la mappa e sugli overlay, anche durante i cambi di scena e ai limiti di zoom. Le liste dei menu scorrono normalmente, ma il ctrl+rotella è bloccato anche lì.
+- Durante un cambio di livello (es. «Sistema completo» → «Sistema interno» → Terra) lo zoom in arrivo viene messo in coda e applicato appena il volo finisce.
+- iPhone: `maximum-scale=1`, `touch-action: none` sul canvas, `pan-x pan-y` sul resto e blocco dei gesti a due dita fuori dai menu.

@@ -10,6 +10,7 @@
 html, body { height: 100%; overflow: hidden; color: var(--white); font-family: var(--font);
   background: radial-gradient(ellipse at 40% 45%, #2b2552 0%, #1a1534 55%, #120e24 100%); }
 button { font-family: inherit; }
+html, body { touch-action: pan-x pan-y; } /* niente pinch-zoom della pagina; il canvas usa touch-action: none, il sheet scorre in verticale */
 
 /* Il globo vive in un riquadro a sé: il pannello non lo copre mai e c'è margine attorno. */
 #globe-root { position: fixed; z-index: 0; top: 72px; left: 0; bottom: 0; right: 0; } /* la mappa occupa tutto lo schermo */

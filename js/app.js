@@ -567,7 +567,7 @@ function tick() {
       for (const [b, g] of Object.entries(bodyObj)) { const r = BODY_R[b] * (bodyScale[b] || 1) * 1.6, dd = camera.position.distanceTo(g.position); if (dd < r) camera.position.sub(g.position).setLength(r).add(g.position); }
     }
     camera.lookAt(controls.target);
-    if (k >= 1) { const done = A.onDone; camAnim = null; controls.enabled = true; done?.(); controls.update(); }
+    if (k >= 1) { const done = A.onDone; camAnim = null; controls.enabled = true; done?.(); controls.update(); applyPendingZoom(); }
   } else {
     controls.autoRotate = baseAutoRotate && focus === "earth" && !hoverMarker && !selectedCluster;
     { const F = FOCI[focus], k = touchMode ? INPUT.touch.rotate : INPUT.mouse.rotate; controls.rotateSpeed = k * (F.kind === "body" ? THREE.MathUtils.clamp(camDist() / F.view, 0.4, 1) : 1); } // più vicino = rotazione più fine
@@ -641,6 +641,34 @@ function bodyUnder(x, y) {
     if (dpx < Math.max(26, pr + 12) && dpx < bestD) { best = map[b]; bestD = dpx; }
   }
   return best;
+}
+// ---- zoom: rotella e pinch non devono MAI arrivare al browser (zoom della pagina) ----
+// Causa del bug: OrbitControls chiama preventDefault solo se è abilitato; durante i cambi di scena (zoom in da «Sistema completo» →
+// interno → Terra…) è disabilitato per ~1 s, quindi il ctrl+rotella del pinch passava al browser. Inoltre gli overlay (barra, etichette)
+// non intercettavano nulla e Safari macOS usa gesturestart/gesturechange invece del ctrl+wheel.
+let pendingZoom = 1;
+const wheelFactor = (e) => { const d = e.deltaY * (e.deltaMode === 1 ? 16 : 1) * (e.ctrlKey ? 10 : 1), s = Math.pow(0.95, controls.zoomSpeed * Math.abs(d) * 0.01); return d < 0 ? 1 / s : s; }; // >1 = ci si allontana (come OrbitControls)
+function dolly(f) { const off = camera.position.clone().sub(controls.target); camera.position.copy(controls.target).add(off.setLength(THREE.MathUtils.clamp(off.length() * f, controls.minDistance, controls.maxDistance))); }
+function applyPendingZoom() { if (pendingZoom === 1) return; const f = THREE.MathUtils.clamp(pendingZoom, 0.25, 4); pendingZoom = 1; dolly(f); controls.update(); }
+function queueOrApplyZoom(f) { // f>1 allontana; durante un cambio di livello lo zoom viene messo in coda e applicato appena finisce (niente scatti persi)
+  if (camAnim) { if (camAnim.type === "lerp") pendingZoom *= f; return; }
+  if (transitioning || controls.enabled === false) return;
+  dolly(f); controls.update();
+}
+function bindZoomGuards() {
+  const canvas = renderer.domElement, inMenu = (t) => !!t?.closest?.(".panel, select");
+  window.addEventListener("wheel", (e) => {
+    if (inMenu(e.target)) { if (e.ctrlKey) e.preventDefault(); return; } // liste e menu scorrono normalmente; il pinch no
+    e.preventDefault(); // mappa e overlay: la pagina non scorre né zooma mai
+    if (e.target !== canvas) { e.stopPropagation(); canvas.dispatchEvent(new WheelEvent("wheel", e)); return; } // overlay (barra, etichette, breadcrumb) → zoom della mappa
+    if (camAnim || controls.enabled === false) { e.stopPropagation(); queueOrApplyZoom(wheelFactor(e)); } // OrbitControls è spento: lo zoom lo gestisco io
+  }, { passive: false, capture: true });
+  // Safari macOS: il pinch del trackpad arriva come gesture*, non come wheel
+  let g0 = 1;
+  document.addEventListener("gesturestart", (e) => { e.preventDefault(); g0 = 1; }, { passive: false });
+  document.addEventListener("gesturechange", (e) => { e.preventDefault(); const s = e.scale || 1, f = g0 / s; g0 = s; if (!touchMode) queueOrApplyZoom(f); }, { passive: false }); // su iPhone il pinch lo gestiscono già i controlli touch
+  document.addEventListener("gestureend", (e) => e.preventDefault(), { passive: false });
+  document.addEventListener("touchmove", (e) => { if (e.touches.length > 1 && !inMenu(e.target)) e.preventDefault(); }, { passive: false }); // niente pinch-zoom della pagina su iOS
 }
 function bindZoomToBody() {
   const el = renderer.domElement;
@@ -931,7 +959,7 @@ async function main() {
   updateBodyFits();
   const c = focusCam("earth"); controls.target.copy(c.target); camera.position.copy(c.pos); camera.lookAt(c.target); applyLimits(); controls.update();
   window.addEventListener("resize", resize);
-  bindPointer(); bindTouchGuard(); bindZoomToBody(); bindUI(); syncToggles(); bindSheet(); bindMenus(); updateFiltersDot();
+  bindPointer(); bindTouchGuard(); bindZoomToBody(); bindZoomGuards(); bindUI(); syncToggles(); bindSheet(); bindMenus(); updateFiltersDot();
   await loadData();
   setFocus("earth"); rebuildMarkers();
   const forced = Q.get("focus") || { moon: "moon", mars: "mars", l2: "l2" }[Q.get("scene")];
