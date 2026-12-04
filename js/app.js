@@ -647,7 +647,7 @@ function bodyUnder(x, y) {
 // interno → Terra…) è disabilitato per ~1 s, quindi il ctrl+rotella del pinch passava al browser. Inoltre gli overlay (barra, etichette)
 // non intercettavano nulla e Safari macOS usa gesturestart/gesturechange invece del ctrl+wheel.
 let pendingZoom = 1;
-const wheelFactor = (e) => { const d = e.deltaY * (e.deltaMode === 1 ? 16 : 1) * (e.ctrlKey ? 10 : 1), s = Math.pow(0.95, controls.zoomSpeed * Math.abs(d) * 0.01); return d < 0 ? 1 / s : s; }; // >1 = ci si allontana (come OrbitControls)
+const wheelFactor = (e) => { const d = e.deltaY * (e.deltaMode === 1 ? 16 : 1) * (e.ctrlKey ? 10 : 1), s = Math.pow(0.95, controls.zoomSpeed * Math.abs(d) * 0.01); return d < 0 ? s : 1 / s; }; // >1 = ci si allontana (come OrbitControls: deltaY<0 avvicina)
 function dolly(f) { const off = camera.position.clone().sub(controls.target); camera.position.copy(controls.target).add(off.setLength(THREE.MathUtils.clamp(off.length() * f, controls.minDistance, controls.maxDistance))); }
 function applyPendingZoom() { if (pendingZoom === 1) return; const f = THREE.MathUtils.clamp(pendingZoom, 0.25, 4); pendingZoom = 1; dolly(f); controls.update(); }
 function queueOrApplyZoom(f) { // f>1 allontana; durante un cambio di livello lo zoom viene messo in coda e applicato appena finisce (niente scatti persi)
