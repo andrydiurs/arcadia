@@ -2,12 +2,12 @@ import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { CATEGORIES, CATEGORY_BY_ID, categorize } from "./categories.js";
 import { locate, angularDistance } from "./geolocate.js";
-import { buildNewsIcon, buildSiteIcon, buildCuratedHalo, buildSatelliteModel, buildPinBadge } from "./icons3d.js";
+import { buildSiteIcon, buildSatelliteModel } from "./icons3d.js";
 import { CAT_SVG } from "./ui-icons.js";
 import { latLonToVec, vecToLatLon, hash } from "./geo.js";
 import { buildSphereTerrain, buildMoon, buildMars } from "./bodies.js";
 import { layout, buildPlanets, buildOrbits, buildBelt, buildL2Halo, BODY_R } from "./solar.js";
-import { LOGO_COLOR, LOGO_ALT, logoKey, logoImg, buildLogoSprite } from "./logos.js";
+import { LOGO_COLOR, LOGO_ALT, logoKey, logoImg } from "./logos.js";
 
 // ======================= impostazioni =======================
 const Q = new URLSearchParams(location.search);
@@ -322,7 +322,7 @@ function bodyCount(list, b) { return list.filter((it) => { const p = placeOf(it)
 const pinsRoot = new THREE.Group(); scene.add(pinsRoot);
 function disposeTree(o) { o.traverse((m) => { m.geometry?.dispose?.(); m.material?.dispose?.(); }); }
 function clearMarkers() {
-  for (const m of markers) { if (m.group) { pinsRoot.remove(m.group); disposeTree(m.group); } m.label.remove(); m.badge?.remove(); }
+  for (const m of markers) { if (m.group) { pinsRoot.remove(m.group); disposeTree(m.group); } m.label.remove(); }
   markers = []; hitMeshes = []; l2Lab?.remove(); l2Lab = null;
 }
 let l2Lab = null;
@@ -372,47 +372,61 @@ function topCategory(list) { // categoria più frequente (a parità la più rece
   const n = {}; for (const it of list) n[it.category] = (n[it.category] || 0) + 1;
   let best = list[0].category; for (const it of list) if (n[it.category] > n[best]) best = it.category; return best;
 }
-function lightUp(o) { o.traverse((n) => { if (n.material?.emissive && n.material.color) n.material.emissive.copy(n.material.color).multiplyScalar(0.55); }); } // colori vivi e "accesi"
-function dimDown(o, keep) { // spento: desaturato, scuro, semitrasparente, senza glow
-  o.traverse((n) => { if (!n.material) return; const m = n.material = n.material.clone(), hsl = {}; if (m.color) { m.color.getHSL(hsl); m.color.setHSL(hsl.h, hsl.s * keep, hsl.l * 0.85); } m.transparent = true; m.opacity = 0.72; });
+let ringTex = null;
+function getRingTex() { // anello morbido attorno a un corpo celeste (picco a ~0.7 del raggio dello sprite)
+  if (ringTex) return ringTex;
+  const c = document.createElement("canvas"); c.width = c.height = 128; const g = c.getContext("2d"), gr = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+  [[0, 0], [0.6, 0], [0.7, 0.85], [0.78, 0.35], [1, 0]].forEach(([o, a]) => gr.addColorStop(o, `rgba(255,255,255,${a})`)); g.fillStyle = gr; g.fillRect(0, 0, 128, 128);
+  ringTex = new THREE.CanvasTexture(c); ringTex.colorSpace = THREE.SRGBColorSpace; return ringTex;
+}
+// luogo ACCESO: il modellino si colora e si illumina (emissivo) nel colore della fonte; luogo SPENTO: grigio scuro opaco
+function lightModel(o, col, mats) {
+  o.traverse((n) => { const m = n.material; if (!m?.emissive) return; m.color.lerp(col, 0.42); m.emissive.copy(col).multiplyScalar(0.5); mats.push(m); });
+}
+function dimModel(o, keep) {
+  o.traverse((n) => { if (!n.material) return; const m = n.material = n.material.clone(), hsl = {}; if (m.color) { m.color.getHSL(hsl); m.color.setHSL(hsl.h, hsl.s * keep * 0.4, Math.min(0.42, Math.max(0.27, hsl.l * 0.5))); } if (m.emissive) m.emissive.setScalar(0); });
+}
+const additive = (o) => ({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, ...o });
+function makeBeam(col) { // fascio verticale leggero che sfuma verso l'alto
+  const geo = new THREE.CylinderGeometry(0.02, 0.085, 1.7, 8, 1, true); geo.translate(0, 0.85, 0);
+  const pos = geo.attributes.position, cols = new Float32Array(pos.count * 3);
+  for (let i = 0; i < pos.count; i++) { const k = 1 - pos.getY(i) / 1.7; cols[i * 3] = col.r * k; cols[i * 3 + 1] = col.g * k; cols[i * 3 + 2] = col.b * k; }
+  geo.setAttribute("color", new THREE.BufferAttribute(cols, 3));
+  const b = new THREE.Mesh(geo, new THREE.MeshBasicMaterial(additive({ vertexColors: true, side: THREE.DoubleSide, opacity: 0.4 }))); b.renderOrder = 2; return b;
 }
 function makeLabel(text, cls, html) { const el = document.createElement("div"); el.className = "label3d" + (cls ? " " + cls : ""); if (html) el.innerHTML = html; else el.textContent = text; el.style.visibility = "hidden"; labelsEl.appendChild(el); return el; }
-function makeBadge(n) { const el = document.createElement("div"); el.className = "badge3d"; el.textContent = n; el.style.visibility = "hidden"; if (n < 1) el.style.display = "none"; labelsEl.appendChild(el); return el; }
 
-function addMarker({ baseW, normal, list, icon, model, newsBase, labelText, cluster, summaryBody, free }) {
+function addMarker({ baseW, normal, list, icon, model, labelText, cluster, summaryBody, free }) {
   const top = list.length ? list.reduce((a, b) => (b.date > a.date ? b : a)) : null, lit = list.length > 0, cat = lit ? topCategory(list) : null; // top = la notizia più recente
-  const lk = top ? logoKey(top) : null, glowCol = lk ? LOGO_COLOR[lk] : cat ? CATEGORY_BY_ID[cat].color : "#ffffff";
+  const lk = top ? logoKey(top) : null, glowCol = lk ? LOGO_COLOR[lk] : cat ? CATEGORY_BY_ID[cat].color : "#ffffff", col = new THREE.Color(glowCol);
   const generic = !!summaryBody || cluster?.members?.[0]?.type === "body";
   const group = new THREE.Group(); group.position.copy(baseW); group.quaternion.setFromUnitVectors(UP, normal);
   const sg = new THREE.Group(); group.add(sg);
-  let base = null;
-  if (icon) { base = buildSiteIcon(icon.type, icon.status); base.scale.setScalar(0.6); sg.add(base); }
-  if (model) { base = buildSatelliteModel(model); base.scale.setScalar(1.5); if (!base.children.length) { base.add(buildSiteIcon("custom")); base.scale.setScalar(0.6); } sg.add(base); }
-  if (base && !lit) dimDown(base, model ? 0.4 : 0.12); // luogo spento: grigio, piccolo, senza glow
-  let news = null, glow = null;
-  if (top) {
-    const stem = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.018, newsBase, 4), new THREE.MeshLambertMaterial({ color: 0xdfd8f0, flatShading: true }));
-    stem.position.y = newsBase / 2; sg.add(stem);
-    news = new THREE.Group(); news.position.y = newsBase;
-    if (lk) { // segnalino acceso = logo della fonte della notizia più recente (disco chiaro); gli altri loghi presenti, in piccolo sotto
-      const disc = buildLogoSprite(lk, 1.0); disc.position.y = 0.65; news.add(disc);
-      const cnt = {}; for (const it of list) { const k = logoKey(it); if (k && k !== lk) cnt[k] = (cnt[k] || 0) + 1; }
-      const spots = [[0.42, -0.3], [-0.42, -0.3], [0, -0.5]];
-      Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]).slice(0, 3).forEach((k, i) => { const s = buildLogoSprite(k, 0.42); s.position.set(spots[i][0], 0.65 + spots[i][1], 0.01); s.renderOrder = 5; news.add(s); });
-    } else { const ic = buildNewsIcon(cat); lightUp(ic); news.add(ic); } // senza fonte nota: icona di categoria
-    glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: getGlowTex(), color: glowCol, blending: THREE.AdditiveBlending, transparent: true, depthWrite: false, opacity: 0.7 }));
-    glow.position.y = 0.65; glow.scale.setScalar(2.4); glow.renderOrder = 3; news.add(glow); // alone additivo che pulsa piano
-    sg.add(news);
+  let base = null; const fx = { mats: [], ground: null, beam: null, halo: null, ring: null };
+  if (icon) { base = buildSiteIcon(icon.type, icon.status); base.scale.setScalar(lit ? 0.95 : 0.6); sg.add(base); }
+  if (model) { base = buildSatelliteModel(model); base.scale.setScalar(lit ? 1.8 : 1.5); if (!base.children.length) { base.add(buildSiteIcon("custom")); base.scale.setScalar(0.6); } sg.add(base); }
+  if (base) { if (lit) lightModel(base, col, fx.mats); else dimModel(base, model ? 1.5 : 0.5); }
+  if (lit) {
+    const surface = !!icon && !model; // sito a terra: luce sul terreno + fascio; sonde/telescopi e corpi: solo alone
+    if (surface) {
+      const gd = new THREE.Mesh(new THREE.CircleGeometry(1.1, 20), new THREE.MeshBasicMaterial(additive({ map: getGlowTex(), color: col, side: THREE.DoubleSide, opacity: 0.7 })));
+      gd.rotation.x = -Math.PI / 2; gd.position.y = 0.05; gd.renderOrder = 2; sg.add(gd); fx.ground = gd;
+      fx.beam = makeBeam(col); sg.add(fx.beam);
+    }
+    const halo = new THREE.Sprite(new THREE.SpriteMaterial(additive({ map: summaryBody ? getRingTex() : getGlowTex(), color: col, opacity: 0.6 })));
+    halo.renderOrder = 3;
+    if (summaryBody) group.add(halo); else { halo.position.y = base ? (model ? 0.25 : 0.4) : 0.3; halo.scale.setScalar(model ? 2.2 : base ? 1.6 : 2.2); sg.add(halo); }
+    fx.halo = halo;
   }
-  const hit = new THREE.Mesh(new THREE.SphereGeometry(top ? 0.85 : 0.6, 8, 6), new THREE.MeshBasicMaterial({ visible: false }));
-  hit.position.y = top ? newsBase + 0.6 : 0.4; sg.add(hit);
+  const hit = new THREE.Mesh(new THREE.SphereGeometry(0.9, 8, 6), new THREE.MeshBasicMaterial({ visible: false }));
+  hit.position.y = 0.5; sg.add(hit);
   pinsRoot.add(group);
   const muted = cluster?.status === "dismesso";
+  const n = list.length;
   const label = makeLabel(labelText, (list.some((x) => x.curated) ? "curated" : "") + (muted ? " muted" : "") + (summaryBody ? " summary" : "") + (generic && top ? " gen" : "") + (lit ? " lit" : cluster ? " off" : ""),
-    generic && top ? `${lk ? logoImg(lk, "slogo") : `<i style="color:${CATEGORY_BY_ID[cat].color}">${CAT_SVG[cat]}</i>`}<span>${esc(labelText)}</span><b>${list.length}</b>` : null);
-  const badge = makeBadge(generic ? 0 : list.length); // per le notizie generali il conteggio sta nell'etichetta
-  if (lit) { label.style.borderColor = glowCol; label.style.boxShadow = `0 0 10px ${glowCol}66`; }
-  const m = { cluster: cluster || { isMajor: true, id: "sum-" + summaryBody }, summaryBody, group, sg, news, glow, lit, cat, list, top, label, badge, lw: label.offsetWidth || 90, baseW, normal, free, topH: (top ? newsBase : 0.3) + 1.0, phase: hash(markers.length + 7) * 6 };
+    lit ? `${generic && lk ? logoImg(lk, "slogo") : ""}<span>${esc(labelText)}</span><b class="n">${n}</b>` : null);
+  if (lit) { label.style.borderColor = glowCol; label.style.boxShadow = `0 0 12px ${glowCol}77`; }
+  const m = { cluster: cluster || { isMajor: true, id: "sum-" + summaryBody }, summaryBody, group, sg, fx, lit, cat, list, top, label, lw: label.offsetWidth || 90, baseW, normal, free, topH: model ? 1.3 : 1.0, phase: hash(markers.length + 7) * 6 };
   hit.userData.marker = m; hitMeshes.push(hit); markers.push(m);
   return m;
 }
@@ -432,9 +446,9 @@ function rebuildMarkers() {
     if (filters.onlyLit && !list.length) continue; // interruttore «Solo con notizie»: nasconde i luoghi spenti
     const baseW = anchorOf(c); if (!baseW) continue;
     const normal = c.free ? UP.clone() : latLonToVec(c.lat, c.lon, 1);
-    const icon = showSite && !c.free ? { type: c.siteType, status: c.status } : null;
+    const icon = (showSite || list.length) && !c.free && p0.type !== "body" ? { type: c.siteType, status: c.status } : null; // anche i punti «liberi» con notizie hanno il loro tassello low-poly
     const model = isCraft && showSite ? p0.id : null;
-    addMarker({ baseW, normal, list, icon, model, newsBase: model ? 0.95 : c.free ? 0.4 : icon ? 0.62 : 0.2, labelText: c.short, cluster: c, free: !!c.free });
+    addMarker({ baseW, normal, list, icon, model, labelText: c.short, cluster: c, free: !!c.free });
   }
   if (focus === "terra-luna") {
     const l2m = markers.filter((m) => m.cluster.body === "l2");
@@ -445,7 +459,7 @@ function rebuildMarkers() {
   }
   for (const b of plan.summaries) {
     const list = summaryList(b, focus, vis);
-    const m = addMarker({ baseW: L.P[b].clone().add(V3(0, BODY_R[b] * 1.08, 0)), normal: UP.clone(), list, newsBase: 0.35, labelText: NAMES[b], summaryBody: b, free: true });
+    const m = addMarker({ baseW: L.P[b].clone().add(V3(0, BODY_R[b] * 1.08, 0)), normal: UP.clone(), list, labelText: NAMES[b], summaryBody: b, free: true });
     m.cluster.isMajor = true;
   }
   document.documentElement.dataset.markers = String(markers.length);
@@ -483,7 +497,7 @@ function updateBodyScales() { // nelle viste d'insieme i pianeti hanno una dimen
 }
 function updateMarkers(t, dist) {
   const F = FOCI[focus], s = 0.034 * dist;
-  const k0 = (0.034 * H) / (2 * Math.tan((FOV * Math.PI) / 360)), litK = Math.max(1.15, 30 / k0), dimK = Math.max(0.72, 14 / k0); // px per unità: i luoghi accesi non scendono sotto ~26 px
+  const k0 = (0.034 * H) / (2 * Math.tan((FOV * Math.PI) / 360)), litK = Math.max(1.15, 30 / k0), dimK = Math.max(0.9, 18 / k0); // px per unità: i luoghi accesi non scendono sotto ~26 px
   const l2Group = focus === "terra-luna";
   const occl = F.kind === "body" ? { c: L.P[focus], r: BODY_R[focus] * (bodyScale[focus] || 1) } : null;
   const cand = [];
@@ -496,26 +510,26 @@ function updateMarkers(t, dist) {
     const sel = selectedCluster === m.cluster;
     m.group.visible = facing > 0.04;
     m.sg.scale.setScalar(s * (m.lit ? litK : dimK) * (sel ? 1.3 : hoverMarker === m ? 1.15 : 1));
-    if (m.glow) { const k = 0.5 + 0.5 * Math.sin(t * Math.PI + m.phase); m.glow.material.opacity = 0.42 + 0.3 * k; m.glow.scale.setScalar(2.25 + 0.3 * k); } // ~2 s, ampiezza discreta
-    if (m.news) m.news.position.y = m.topH - 1.0 + Math.sin(t * 2 + m.phase) * 0.05;
-    if (facing <= 0.12) { m.label.style.visibility = m.badge.style.visibility = "hidden"; continue; }
+    if (m.lit) { // luce che pulsa piano (~2 s)
+      const k = 0.5 + 0.5 * Math.sin(t * Math.PI + m.phase), fx = m.fx;
+      for (const mt of fx.mats) mt.emissiveIntensity = 0.75 + 0.5 * k;
+      if (fx.ground) fx.ground.material.opacity = 0.45 + 0.3 * k;
+      if (fx.beam) fx.beam.material.opacity = 0.22 + 0.24 * k;
+      if (fx.halo) {
+        fx.halo.material.opacity = (m.summaryBody ? 0.6 : 0.34) + 0.28 * k;
+        if (m.summaryBody) { const Rb = BODY_R[m.summaryBody] * (bodyScale[m.summaryBody] || 1); fx.halo.position.y = -Rb * 1.08; fx.halo.scale.setScalar(Rb * (2.9 + 0.2 * k)); }
+      }
+    }
+    if (facing <= 0.12) { m.label.style.visibility = "hidden"; continue; }
     _p.copy(m.baseW).project(camera);
-    if (_p.z > 1 || Math.abs(_p.x) > 1.03 || Math.abs(_p.y) > 1.05) { m.label.style.visibility = m.badge.style.visibility = "hidden"; continue; }
+    if (_p.z > 1 || Math.abs(_p.x) > 1.03 || Math.abs(_p.y) > 1.05) { m.label.style.visibility = "hidden"; continue; }
     m.sx = (_p.x * 0.5 + 0.5) * W; m.sy = (-_p.y * 0.5 + 0.5) * H;
     const grouped = l2Group && m.cluster.body === "l2"; // vista Terra–Luna: i telescopi in L2 hanno un'unica etichetta di gruppo
     if (!grouped) cand.push(m); else m.label.style.visibility = "hidden";
-    if (m.list.length >= 1 && !m.summaryBody && !(m.cluster.members?.[0]?.type === "body")) { // badge sul marcatore (angolo dell'icona), non sull'etichetta
-      _p.copy(m.baseW).addScaledVector(m.normal, (m.topH - 0.35) * s * litK).project(camera); // centro del disco
-      const rpx = 0.5 * litK * k0 * (sel ? 1.3 : 1) * 0.8; // angolo in alto a destra del disco
-      m.bx = (_p.x * 0.5 + 0.5) * W + rpx; m.by = (-_p.y * 0.5 + 0.5) * H - rpx;
-      m.badge.style.visibility = "visible";
-      m.badge.style.transform = `translate(${m.bx}px, ${m.by}px) translate(-50%,-50%)`;
-    } else m.badge.style.visibility = "hidden";
   }
   updateL2Label(l2Group, s * litK);
   const ppu = H / (2 * dist * Math.tan((FOV * Math.PI) / 360));
   const placed = [];
-  for (const m of cand) if (m.badge.style.visibility === "visible") placed.push({ x: m.bx - 11, y: m.by - 11, w: 22, h: 22 }); // le etichette evitano i badge
   cand.sort((a, b) => priority(b) - priority(a));
   const level = F.kind !== "body";
   for (const m of cand) {

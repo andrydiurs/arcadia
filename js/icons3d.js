@@ -211,6 +211,19 @@ export function buildSatelliteModel(id) {
     g.add(mesh(new THREE.CylinderGeometry(0.1, 0.02, 0.05, 8), WHITE, [0, 0.23, 0]));
     if (id === "lucy") for (const s of [-1, 1]) g.add(mesh(new THREE.CylinderGeometry(0.17, 0.17, 0.012, 10), 0x4f86e8, [s * 0.28, 0.12, 0]));
     else for (const s of [-1, 1]) g.add(mesh(new THREE.BoxGeometry(big ? 0.5 : 0.28, 0.012, big ? 0.16 : 0.12), 0x4f86e8, [s * (big ? 0.34 : 0.23), 0.12, 0]));
+  } else if (id === "iss") { // traliccio, moduli e quattro pannelli solari
+    g.add(mesh(new THREE.BoxGeometry(0.62, 0.03, 0.03), STEEL, [0, 0.14, 0]));
+    g.add(mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.3, 6), WHITE, [0, 0.14, 0], [Math.PI / 2, 0, 0]));
+    for (const s of [-1, 1]) for (const z of [-0.12, 0.12]) g.add(mesh(new THREE.BoxGeometry(0.2, 0.012, 0.1), 0x4f86e8, [s * 0.38, 0.14, z]));
+    g.add(mesh(new THREE.BoxGeometry(0.1, 0.1, 0.1), GOLD, [0, 0.2, 0.15]));
+  } else if (id === "tiangong") { // modulo centrale + due moduli laterali a T con pannelli
+    g.add(mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.4, 6), WHITE, [0, 0.14, 0], [0, 0, Math.PI / 2]));
+    g.add(mesh(new THREE.CylinderGeometry(0.045, 0.045, 0.28, 6), STEEL, [0, 0.14, 0], [Math.PI / 2, 0, 0]));
+    for (const s of [-1, 1]) g.add(mesh(new THREE.BoxGeometry(0.3, 0.012, 0.12), 0x4f86e8, [s * 0.33, 0.14, 0.06]));
+  } else if (id === "hubble") { // tubo con portello e due pannelli
+    g.add(mesh(new THREE.CylinderGeometry(0.075, 0.075, 0.34, 8), STEEL, [0, 0.17, 0], [0, 0, Math.PI / 2]));
+    g.add(mesh(new THREE.CylinderGeometry(0.085, 0.085, 0.05, 8), 0x2a2d3a, [0.19, 0.17, 0], [0, 0, Math.PI / 2]));
+    for (const z of [-1, 1]) g.add(mesh(new THREE.BoxGeometry(0.16, 0.012, 0.28), 0x4f86e8, [-0.02, 0.17, z * 0.22]));
   } else if (id === "gaia") { // fantasma grigio: dismesso
     const ghost = { transparent: true, opacity: 0.5 };
     g.add(mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.2, 8), 0x9a97a8, [0, 0.12, 0], [0, 0, 0], ghost));

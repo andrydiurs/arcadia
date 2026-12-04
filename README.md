@@ -25,20 +25,18 @@ Poi apri http://127.0.0.1:8765/ . Parametri utili: `?shot=1` ferma la rotazione 
 
 ## Loghi delle fonti
 
-- I marcatori **accesi** mostrano il logo della fonte della notizia **più recente** del luogo, su un disco chiaro con anello del colore della fonte (Astrospace arancio, NASA blu, ESA azzurro); le notizie scelte da Andrea usano il segno di Arcadia (stella dorata su disco viola). Il numero di notizie resta nel badge.
-- Se un luogo ha notizie da **più fonti**: disco grande = fonte della più recente; fino a 3 dischi piccoli sotto = le altre fonti presenti (in ordine di numero di notizie).
-- Alone luminoso pulsante dello stesso colore della fonte; i luoghi **spenti** restano grigi con la loro icona. Le icone di categoria restano nei filtri, nella legenda e nelle etichette.
-- Il piccolo logo compare anche accanto a ogni notizia (lista e scheda) e nei filtri delle fonti.
-- File in `assets/logos/` (niente hotlink): `astrospace.png` (icona del sito astrospace.it), `nasa.png` (da Wikimedia Commons «NASA logo.svg», sorgente `nasa-source.svg`), `esa.png` (simbolo ESA ritagliato da Wikimedia Commons «European Space Agency logo.svg», sorgente `esa-source.svg`), `arcadia.svg` (originale). Il codice è in `js/logos.js`.
+- Niente più segnalini sopra i luoghi: lo stato acceso/spento sta **sul modellino low-poly del luogo** (vedi sotto). I loghi delle fonti restano **accanto a ogni notizia** (lista e scheda) e nei filtri delle fonti; il colore della fonte più recente è il colore della luce del luogo (Astrospace arancio, NASA blu, ESA azzurro, Arcadia/curate oro).
+- File in `assets/logos/` (niente hotlink): `astrospace.png` (icona del sito astrospace.it), `nasa.png` (da Wikimedia Commons «NASA logo.svg», sorgente `nasa-source.svg`), `esa.png` (simbolo ESA ritagliato da Wikimedia Commons, sorgente `esa-source.svg`), `arcadia.svg` (originale). Codice in `js/logos.js`.
 - **Marchi**: NASA, ESA e Astrospace sono marchi dei rispettivi titolari, usati qui solo per indicare la fonte delle notizie; Arcadia è un'anteprima non ufficiale e non affiliata. Per un uso pubblico stabile conviene verificare le linee guida d'uso dei loghi (NASA: nasa.gov/nasa-brand-center; ESA: esa.int, condizioni d'uso).
 
 ## Luoghi accesi / spenti
 
-- **Acceso** = c'è almeno una notizia con i filtri attivi: icona della categoria più frequente, colori vivi con alone luminoso che pulsa piano (~2 s), badge col numero sul marcatore, dimensione minima ~26 px anche da lontano.
-- **Spento** = sito fisso senza notizie: piccolo, grigio, senza alone, semitrasparente ed etichetta attenuata.
+- **Acceso** = c'è almeno una notizia con i filtri attivi: il modellino del luogo (torretta di lancio, edificio, cupola, bandierina, sonda/telescopio/stazione…) si colora e si illumina nel colore della fonte più recente (materiale emissivo), con luce sul terreno e un fascio verticale leggero che pulsano piano (~2 s); sonde e corpi hanno un alone al posto di terreno/fascio. L'etichetta è più luminosa e porta una piccola cifra con il numero di notizie.
+- **Spento** = senza notizie: modellino grigio scuro opaco, nessuna luce, un po' più piccolo, etichetta attenuata.
+- I pianeti con notizie hanno un anello di luce attorno al corpo (viste d'insieme); area di tocco invisibile ≥ 52 px attorno a ogni luogo.
 - Il tap risponde sempre: acceso → scheda con le notizie; spento → scheda breve (tipo, stato, «Nessuna notizia recente»); anche sonde e pianeti.
 - Lo stato si aggiorna a ogni cambio di filtro (fonti, categorie, «Scelte da Andrea»). Il pulsante **Solo con notizie** nasconde i luoghi spenti. Legenda: «● acceso = ci sono notizie · ○ spento = nessuna notizia».
-- Nella vista Terra–Luna i quattro telescopi in L2 hanno un'unica etichetta «L2 · 4 telescopi»; il badge sta sul marcatore e le etichette lo evitano.
+- Nella vista Terra–Luna i quattro telescopi in L2 hanno un'unica etichetta «L2 · 4 telescopi».
 
 ## Telefono (touch)
 

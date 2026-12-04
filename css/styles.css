@@ -212,3 +212,9 @@ button { font-family: inherit; }
 .meta .slogo { width: 14px; height: 14px; vertical-align: -2px; }
 .pill .slogo { width: 14px; height: 14px; margin-right: 4px; margin-left: -3px; vertical-align: -2px; }
 .label3d.gen .slogo { width: 15px; height: 15px; margin: 0 4px 0 0; vertical-align: middle; }
+
+/* ---- luci sui luoghi (niente più pin/badge) ---- */
+.badge3d { display: none !important; }
+.label3d b.n { margin-left: 5px; font-size: .68rem; font-weight: 700; opacity: .85; padding: 0 5px; border-radius: 999px; background: rgba(255,255,255,.14); }
+.label3d.lit { text-shadow: 0 0 6px rgba(255,255,255,.35); }
+.label3d.off { opacity: .55; }
