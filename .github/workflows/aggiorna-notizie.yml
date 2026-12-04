@@ -2,14 +2,14 @@
 # I feed di Astrospace ed ESA non hanno CORS: il browser non può leggerli da GitHub Pages,
 # quindi li legge questa Action e pubblica un file statico.
 #
-# NON ATTIVA: per ora parte solo a mano (Actions → "Aggiorna notizie" → Run workflow).
-# Per attivarla ogni 30 minuti togli il commento alle due righe di "schedule".
+# ATTIVA: parte ogni 30 minuti e si può lanciare anche a mano (Actions → "Aggiorna notizie" → Run workflow).
+# Per spegnerla rimetti il commento alle due righe di "schedule".
 name: Aggiorna notizie
 
 on:
   workflow_dispatch:
-  # schedule:
-  #   - cron: "*/30 * * * *"   # ogni 30 minuti (orario UTC; GitHub può ritardare qualche minuto)
+  schedule:
+    - cron: "*/30 * * * *"   # ogni 30 minuti (orario UTC; GitHub può ritardare qualche minuto)
 
 permissions:
   contents: write
