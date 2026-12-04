@@ -23,6 +23,15 @@ Poi apri http://127.0.0.1:8765/ . Parametri utili: `?shot=1` ferma la rotazione 
 `?lod=mobile` forza la geometria ridotta per cellulari.
 
 
+## Loghi delle fonti
+
+- I marcatori **accesi** mostrano il logo della fonte della notizia **più recente** del luogo, su un disco chiaro con anello del colore della fonte (Astrospace arancio, NASA blu, ESA azzurro); le notizie scelte da Andrea usano il segno di Arcadia (stella dorata su disco viola). Il numero di notizie resta nel badge.
+- Se un luogo ha notizie da **più fonti**: disco grande = fonte della più recente; fino a 3 dischi piccoli sotto = le altre fonti presenti (in ordine di numero di notizie).
+- Alone luminoso pulsante dello stesso colore della fonte; i luoghi **spenti** restano grigi con la loro icona. Le icone di categoria restano nei filtri, nella legenda e nelle etichette.
+- Il piccolo logo compare anche accanto a ogni notizia (lista e scheda) e nei filtri delle fonti.
+- File in `assets/logos/` (niente hotlink): `astrospace.png` (icona del sito astrospace.it), `nasa.png` (da Wikimedia Commons «NASA logo.svg», sorgente `nasa-source.svg`), `esa.png` (simbolo ESA ritagliato da Wikimedia Commons «European Space Agency logo.svg», sorgente `esa-source.svg`), `arcadia.svg` (originale). Il codice è in `js/logos.js`.
+- **Marchi**: NASA, ESA e Astrospace sono marchi dei rispettivi titolari, usati qui solo per indicare la fonte delle notizie; Arcadia è un'anteprima non ufficiale e non affiliata. Per un uso pubblico stabile conviene verificare le linee guida d'uso dei loghi (NASA: nasa.gov/nasa-brand-center; ESA: esa.int, condizioni d'uso).
+
 ## Luoghi accesi / spenti
 
 - **Acceso** = c'è almeno una notizia con i filtri attivi: icona della categoria più frequente, colori vivi con alone luminoso che pulsa piano (~2 s), badge col numero sul marcatore, dimensione minima ~26 px anche da lontano.

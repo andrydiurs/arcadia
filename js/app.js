@@ -7,6 +7,7 @@ import { CAT_SVG } from "./ui-icons.js";
 import { latLonToVec, vecToLatLon, hash } from "./geo.js";
 import { buildSphereTerrain, buildMoon, buildMars } from "./bodies.js";
 import { layout, buildPlanets, buildOrbits, buildBelt, buildL2Halo, BODY_R } from "./solar.js";
+import { LOGO_COLOR, LOGO_ALT, logoKey, logoImg, buildLogoSprite } from "./logos.js";
 
 // ======================= impostazioni =======================
 const Q = new URLSearchParams(location.search);
@@ -379,7 +380,8 @@ function makeLabel(text, cls, html) { const el = document.createElement("div"); 
 function makeBadge(n) { const el = document.createElement("div"); el.className = "badge3d"; el.textContent = n; el.style.visibility = "hidden"; if (n < 1) el.style.display = "none"; labelsEl.appendChild(el); return el; }
 
 function addMarker({ baseW, normal, list, icon, model, newsBase, labelText, cluster, summaryBody, free }) {
-  const top = list[0] || null, lit = list.length > 0, cat = lit ? topCategory(list) : null;
+  const top = list.length ? list.reduce((a, b) => (b.date > a.date ? b : a)) : null, lit = list.length > 0, cat = lit ? topCategory(list) : null; // top = la notizia più recente
+  const lk = top ? logoKey(top) : null, glowCol = lk ? LOGO_COLOR[lk] : cat ? CATEGORY_BY_ID[cat].color : "#ffffff";
   const generic = !!summaryBody || cluster?.members?.[0]?.type === "body";
   const group = new THREE.Group(); group.position.copy(baseW); group.quaternion.setFromUnitVectors(UP, normal);
   const sg = new THREE.Group(); group.add(sg);
@@ -392,21 +394,24 @@ function addMarker({ baseW, normal, list, icon, model, newsBase, labelText, clus
     const stem = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.018, newsBase, 4), new THREE.MeshLambertMaterial({ color: 0xdfd8f0, flatShading: true }));
     stem.position.y = newsBase / 2; sg.add(stem);
     news = new THREE.Group(); news.position.y = newsBase;
-    const ic = generic ? buildPinBadge(CATEGORY_BY_ID[cat].color) : buildNewsIcon(cat); // notizie generali di un corpo: segnaposto a goccia, mai un pianeta
-    lightUp(ic); news.add(ic);
-    glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: getGlowTex(), color: CATEGORY_BY_ID[cat].color, blending: THREE.AdditiveBlending, transparent: true, depthWrite: false, opacity: 0.7 }));
-    glow.position.y = 0.4; glow.scale.setScalar(2.7); news.add(glow); // alone additivo che pulsa piano
-    if (list.some((x) => x.curated)) news.add(buildCuratedHalo());
+    if (lk) { // segnalino acceso = logo della fonte della notizia più recente (disco chiaro); gli altri loghi presenti, in piccolo sotto
+      const disc = buildLogoSprite(lk, 1.0); disc.position.y = 0.65; news.add(disc);
+      const cnt = {}; for (const it of list) { const k = logoKey(it); if (k && k !== lk) cnt[k] = (cnt[k] || 0) + 1; }
+      const spots = [[0.42, -0.3], [-0.42, -0.3], [0, -0.5]];
+      Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]).slice(0, 3).forEach((k, i) => { const s = buildLogoSprite(k, 0.42); s.position.set(spots[i][0], 0.65 + spots[i][1], 0.01); s.renderOrder = 5; news.add(s); });
+    } else { const ic = buildNewsIcon(cat); lightUp(ic); news.add(ic); } // senza fonte nota: icona di categoria
+    glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: getGlowTex(), color: glowCol, blending: THREE.AdditiveBlending, transparent: true, depthWrite: false, opacity: 0.7 }));
+    glow.position.y = 0.65; glow.scale.setScalar(2.4); glow.renderOrder = 3; news.add(glow); // alone additivo che pulsa piano
     sg.add(news);
   }
   const hit = new THREE.Mesh(new THREE.SphereGeometry(top ? 0.85 : 0.6, 8, 6), new THREE.MeshBasicMaterial({ visible: false }));
-  hit.position.y = top ? newsBase + 0.45 : 0.4; sg.add(hit);
+  hit.position.y = top ? newsBase + 0.6 : 0.4; sg.add(hit);
   pinsRoot.add(group);
   const muted = cluster?.status === "dismesso";
   const label = makeLabel(labelText, (list.some((x) => x.curated) ? "curated" : "") + (muted ? " muted" : "") + (summaryBody ? " summary" : "") + (generic && top ? " gen" : "") + (lit ? " lit" : cluster ? " off" : ""),
-    generic && top ? `<i style="color:${CATEGORY_BY_ID[cat].color}">${CAT_SVG[cat]}</i><span>${esc(labelText)}</span><b>${list.length}</b>` : null);
+    generic && top ? `${lk ? logoImg(lk, "slogo") : `<i style="color:${CATEGORY_BY_ID[cat].color}">${CAT_SVG[cat]}</i>`}<span>${esc(labelText)}</span><b>${list.length}</b>` : null);
   const badge = makeBadge(generic ? 0 : list.length); // per le notizie generali il conteggio sta nell'etichetta
-  if (lit) { label.style.borderColor = CATEGORY_BY_ID[cat].color; label.style.boxShadow = `0 0 10px ${CATEGORY_BY_ID[cat].color}66`; }
+  if (lit) { label.style.borderColor = glowCol; label.style.boxShadow = `0 0 10px ${glowCol}66`; }
   const m = { cluster: cluster || { isMajor: true, id: "sum-" + summaryBody }, summaryBody, group, sg, news, glow, lit, cat, list, top, label, badge, lw: label.offsetWidth || 90, baseW, normal, free, topH: (top ? newsBase : 0.3) + 1.0, phase: hash(markers.length + 7) * 6 };
   hit.userData.marker = m; hitMeshes.push(hit); markers.push(m);
   return m;
@@ -478,7 +483,7 @@ function updateBodyScales() { // nelle viste d'insieme i pianeti hanno una dimen
 }
 function updateMarkers(t, dist) {
   const F = FOCI[focus], s = 0.034 * dist;
-  const k0 = (0.034 * H) / (2 * Math.tan((FOV * Math.PI) / 360)), litK = Math.max(1.3, 26 / k0), dimK = Math.max(0.72, 14 / k0); // px per unità: i luoghi accesi non scendono sotto ~26 px
+  const k0 = (0.034 * H) / (2 * Math.tan((FOV * Math.PI) / 360)), litK = Math.max(1.15, 30 / k0), dimK = Math.max(0.72, 14 / k0); // px per unità: i luoghi accesi non scendono sotto ~26 px
   const l2Group = focus === "terra-luna";
   const occl = F.kind === "body" ? { c: L.P[focus], r: BODY_R[focus] * (bodyScale[focus] || 1) } : null;
   const cand = [];
@@ -491,7 +496,7 @@ function updateMarkers(t, dist) {
     const sel = selectedCluster === m.cluster;
     m.group.visible = facing > 0.04;
     m.sg.scale.setScalar(s * (m.lit ? litK : dimK) * (sel ? 1.3 : hoverMarker === m ? 1.15 : 1));
-    if (m.glow) { const k = 0.5 + 0.5 * Math.sin(t * Math.PI + m.phase); m.glow.material.opacity = 0.42 + 0.3 * k; m.glow.scale.setScalar(2.55 + 0.35 * k); } // ~2 s, ampiezza discreta
+    if (m.glow) { const k = 0.5 + 0.5 * Math.sin(t * Math.PI + m.phase); m.glow.material.opacity = 0.42 + 0.3 * k; m.glow.scale.setScalar(2.25 + 0.3 * k); } // ~2 s, ampiezza discreta
     if (m.news) m.news.position.y = m.topH - 1.0 + Math.sin(t * 2 + m.phase) * 0.05;
     if (facing <= 0.12) { m.label.style.visibility = m.badge.style.visibility = "hidden"; continue; }
     _p.copy(m.baseW).project(camera);
@@ -500,8 +505,9 @@ function updateMarkers(t, dist) {
     const grouped = l2Group && m.cluster.body === "l2"; // vista Terra–Luna: i telescopi in L2 hanno un'unica etichetta di gruppo
     if (!grouped) cand.push(m); else m.label.style.visibility = "hidden";
     if (m.list.length >= 1 && !m.summaryBody && !(m.cluster.members?.[0]?.type === "body")) { // badge sul marcatore (angolo dell'icona), non sull'etichetta
-      _p.copy(m.baseW).addScaledVector(m.normal, (m.topH - 0.1) * s * litK).project(camera);
-      m.bx = (_p.x * 0.5 + 0.5) * W + 13 * (litK > 1.3 ? 1.1 : 1); m.by = (-_p.y * 0.5 + 0.5) * H - 4;
+      _p.copy(m.baseW).addScaledVector(m.normal, (m.topH - 0.35) * s * litK).project(camera); // centro del disco
+      const rpx = 0.5 * litK * k0 * (sel ? 1.3 : 1) * 0.8; // angolo in alto a destra del disco
+      m.bx = (_p.x * 0.5 + 0.5) * W + rpx; m.by = (-_p.y * 0.5 + 0.5) * H - rpx;
       m.badge.style.visibility = "visible";
       m.badge.style.transform = `translate(${m.bx}px, ${m.by}px) translate(-50%,-50%)`;
     } else m.badge.style.visibility = "hidden";
@@ -724,8 +730,8 @@ function bindTouchGuard() {
 
 // ======================= scheda, pannello =======================
 const cardEl = $("card");
-const srcPill = (it) => { const s = SOURCES[it.source] || { label: it.source, cls: "" }; return it.curated ? "" : `<span class="pill src ${s.cls}">${esc(s.label)}</span>`; };
-const badges = (it) => srcPill(it) + (it.curated ? `<span class="pill gold">${CAT_SVG.star}Scelta da Andrea</span>` : "") + (it.example ? `<span class="pill ghost">Esempio</span>` : "");
+const srcPill = (it) => { const s = SOURCES[it.source] || { label: it.source, cls: "" }; return it.curated ? "" : `<span class="pill src ${s.cls}">${logoImg(logoKey(it))}${esc(s.label)}</span>`; };
+const badges = (it) => srcPill(it) + (it.curated ? `<span class="pill gold">${logoImg("curated")}Scelta da Andrea</span>` : "") + (it.example ? `<span class="pill ghost">Esempio</span>` : "");
 const focusOfItem = (it) => { const p = placeOf(it); if (!p) return null; if (p.body === "orbit") return "earth"; if (p.body === "space") return NEAR_EARTH.has(p.id) ? "terra-luna" : "interno"; return p.body; };
 function focusCluster(c) {
   if (!c || transitioning) return;
@@ -743,7 +749,7 @@ function openCard(list, idx, cluster) {
     ${it.image ? `<img class="card-img" src="${esc(it.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
     <h3>${esc(it.title)}</h3>
     ${it.summary ? `<p>${esc(it.summary)}</p>` : ""}
-    <div class="meta">${it.curated ? "Scelta da Andrea" : "Fonte: " + esc(SOURCES[it.source]?.label || it.source)}${it.date ? " · " + esc(fmt(dtLong, it.date)) + " (ora di Roma)" : ""}<br>📍 ${esc(where)}${p?.stato && p.type !== "body" ? `<br><small>${esc(p.stato)}</small>` : ""}</div>
+    <div class="meta">${logoImg(logoKey(it), "slogo")}${it.curated ? "Scelta da Andrea" : "Fonte: " + esc(SOURCES[it.source]?.label || it.source)}${it.date ? " · " + esc(fmt(dtLong, it.date)) + " (ora di Roma)" : ""}<br>📍 ${esc(where)}${p?.stato && p.type !== "body" ? `<br><small>${esc(p.stato)}</small>` : ""}</div>
     <div class="card-actions">
       ${it.url ? `<a class="btn" href="${esc(it.url)}" target="_blank" rel="noopener">Leggi su ${esc(SOURCES[it.source]?.label || "il sito")}</a>` : ""}
       ${list.length > 1 ? `<span class="pager"><button id="card-prev" aria-label="Precedente">‹</button>${idx + 1} / ${list.length}<button id="card-next" aria-label="Successiva">›</button></span>` : ""}
@@ -799,7 +805,7 @@ function renderChips() {
     refresh();
   }));
   const sc = {}; items.forEach((i) => (sc[i.source] = (sc[i.source] || 0) + 1));
-  $("srcchips").innerHTML = ["astrospace", "nasa", "esa"].map((s) => `<button type="button" class="chip src ${SOURCES[s].cls}${filters.sources.has(s) ? " on" : ""}" data-src="${s}"><span>${SOURCES[s].label}</span><i>${sc[s] || 0}</i></button>`).join("");
+  $("srcchips").innerHTML = ["astrospace", "nasa", "esa"].map((s) => `<button type="button" class="chip src ${SOURCES[s].cls}${filters.sources.has(s) ? " on" : ""}" data-src="${s}">${logoImg(s)}<span>${SOURCES[s].label}</span><i>${sc[s] || 0}</i></button>`).join("");
   $("srcchips").querySelectorAll(".chip").forEach((b) => (b.onclick = () => { const s = b.dataset.src; filters.sources.has(s) ? filters.sources.delete(s) : filters.sources.add(s); if (!["astrospace", "nasa", "esa"].some((x) => filters.sources.has(x))) ["astrospace", "nasa", "esa"].forEach((x) => filters.sources.add(x)); refresh(); }));
   $("f-all").classList.toggle("on", filters.cats.size === CATEGORIES.length && !filters.onlyCurated);
 }

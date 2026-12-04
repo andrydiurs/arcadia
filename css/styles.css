@@ -205,3 +205,10 @@ button { font-family: inherit; }
   .filters .legend { display: none; }
   .bottomleft { gap: 4px; }
 }
+
+/* ---- loghi delle fonti ---- */
+.slogo { width: 16px; height: 16px; border-radius: 50%; background: #f7f5ff; object-fit: contain; vertical-align: -3px; margin-right: 5px; flex: none; box-shadow: 0 0 0 1px rgba(255,255,255,.25); }
+.chip .slogo { width: 15px; height: 15px; margin-right: 4px; vertical-align: -3px; }
+.meta .slogo { width: 14px; height: 14px; vertical-align: -2px; }
+.pill .slogo { width: 14px; height: 14px; margin-right: 4px; margin-left: -3px; vertical-align: -2px; }
+.label3d.gen .slogo { width: 15px; height: 15px; margin: 0 4px 0 0; vertical-align: middle; }
