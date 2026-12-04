@@ -23,6 +23,13 @@ Poi apri http://127.0.0.1:8765/ . Parametri utili: `?shot=1` ferma la rotazione 
 `?lod=mobile` forza la geometria ridotta per cellulari.
 
 
+## Interfaccia a menu (desktop e telefono)
+
+- Nessun pannello fisso: la mappa occupa tutto lo schermo. In alto a destra, accanto a «⟲ Vista», due pulsanti: **Filtri** (con un indicatore giallo col numero di filtri attivi) e **Notizie** (con il contatore).
+- **Filtri** apre un menu a tendina con vista, fonti, categorie, «Solo con notizie», legenda acceso/spento e info sull'aggiornamento. **Notizie** apre la lista. Entrambi sono chiusi di default e si chiudono con clic fuori, Esc o ✕.
+- Clic/tap su un luogo: compare **solo la sua scheda** (notizie o «Nessuna notizia recente»), con ✕; un clic sul vuoto la chiude. Il clic su una notizia della lista porta al luogo e apre la scheda.
+- Telefono: lo stesso contenitore è un bottom sheet (chiuso di default, maniglia per trascinare/chiudere); «Filtri» e «Notizie» sono una barra fissa in basso.
+
 ## Loghi delle fonti
 
 - Niente più segnalini sopra i luoghi: lo stato acceso/spento sta **sul modellino low-poly del luogo** (vedi sotto). I loghi delle fonti restano **accanto a ogni notizia** (lista e scheda) e nei filtri delle fonti; il colore della fonte più recente è il colore della luce del luogo (Astrospace arancio, NASA blu, ESA azzurro, Arcadia/curate oro).

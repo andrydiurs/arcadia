@@ -704,10 +704,10 @@ function showTip(h, ev) {
   tip.style.left = Math.min(ev.clientX + 14, innerWidth - 300) + "px"; tip.style.top = Math.min(ev.clientY + 14, innerHeight - 120) + "px";
 }
 function handleTap(ev) {
-  const h = pick(ev); if (!h) return;
+  const h = pick(ev); if (!h) { if (mode !== "closed") setMode("closed"); return; } // tocco sul vuoto: chiude menu e scheda
   if (h.marker) { const m = h.marker; if (m.summaryBody) { const g = CHILD_TARGET[focus]?.[m.summaryBody] || m.summaryBody; goFocus(g); } else if (m.list.length) openCard(m.list, 0, m.cluster); else openSiteCard(m.cluster); }
   else if (h.goto) goFocus(h.goto);
-  else if (h.body) { if (h.body !== focus) goFocus(CHILD_TARGET[focus]?.[h.body] || h.body); else openBodyCard(h.body); }
+  else if (h.body) { if (h.body !== focus) goFocus(CHILD_TARGET[focus]?.[h.body] || h.body); else if (mode !== "closed") setMode("closed"); }
 }
 function bindPointer() {
   const el = renderer.domElement;
@@ -768,7 +768,7 @@ function openCard(list, idx, cluster) {
       ${it.url ? `<a class="btn" href="${esc(it.url)}" target="_blank" rel="noopener">Leggi su ${esc(SOURCES[it.source]?.label || "il sito")}</a>` : ""}
       ${list.length > 1 ? `<span class="pager"><button id="card-prev" aria-label="Precedente">‹</button>${idx + 1} / ${list.length}<button id="card-next" aria-label="Successiva">›</button></span>` : ""}
     </div>`;
-  cardEl.classList.add("open"); sheetOnCard();
+  cardEl.classList.add("open"); setMode("card");
   $("card-close").onclick = closeCard;
   if (list.length > 1) { $("card-prev").onclick = () => openCard(list, (idx + list.length - 1) % list.length, selectedCluster); $("card-next").onclick = () => openCard(list, (idx + 1) % list.length, selectedCluster); }
   focusCluster(selectedCluster); renderList();
@@ -781,19 +781,10 @@ function openSiteCard(c) { // luogo spento: scheda breve (nome, tipo, stato, «N
     <div class="card-top"><span class="cat site">${CAT_SVG.site}${esc(SITE_LABEL[c.siteType] || "Sito")}</span>${p0.agency ? `<span class="pill ghost">${esc(p0.agency)}</span>` : ""}<span class="pill off">○ Spento</span><button class="x" id="card-close" aria-label="Chiudi">✕</button></div>
     <h3>${esc(c.name)}</h3>${body}
     <div class="meta"><b class="none">Nessuna notizia recente</b>${c.lat != null ? `<br>Coordinate: ${c.lat.toFixed(3)}, ${c.lon.toFixed(3)}` : p0.type === "spacecraft" && p0.body !== "l2" ? "<br>Posizione nella scena: indicativa" : ""}${p0.source ? `<br><small>Fonte: ${esc(p0.source)}</small>` : ""}</div>`;
-  cardEl.classList.add("open"); sheetOnCard(); $("card-close").onclick = closeCard;
+  cardEl.classList.add("open"); setMode("card"); $("card-close").onclick = closeCard;
   focusCluster(c); renderList();
 }
-function openBodyCard(b) { // tap sul corpo già in primo piano: risposta breve
-  selectedId = null; selectedCluster = null;
-  const gen = allPlaces.find((p) => p.type === "body" && p.body === b), n = items.filter((it) => itemMatchesFilters(it) && placeOf(it)?.body === b).length;
-  cardEl.innerHTML = `
-    <div class="card-top"><span class="cat site">${CAT_SVG.site}Corpo celeste</span><button class="x" id="card-close" aria-label="Chiudi">✕</button></div>
-    <h3>${esc(NAMES[b])}</h3>${gen?.stato ? `<p>${esc(gen.stato)}</p>` : ""}
-    <div class="meta">${n ? `<b>${n} ${n === 1 ? "notizia" : "notizie"}</b> con i filtri attuali: tocca un marcatore acceso o scorri l'elenco.` : `<b class="none">Nessuna notizia recente</b> su questo corpo.`}</div>`;
-  cardEl.classList.add("open"); sheetOnCard(); $("card-close").onclick = closeCard; renderList();
-}
-function closeCard() { cardEl.classList.remove("open"); panelEl.classList.remove("has-card"); selectedId = null; selectedCluster = null; renderList(); }
+function closeCard() { setMode("closed"); renderList(); }
 
 function renderTabs() {
   const vis = items.filter(itemMatchesFilters), cnt = groupCounts(vis);
@@ -825,7 +816,7 @@ function renderChips() {
 }
 function renderList() {
   const all = visibleItems(), list = all.slice(0, 90), el = $("news-list");
-  $("sheet-title").textContent = `Notizie · ${all.length}`;
+  $("news-count").textContent = all.length;
   $("list-title").textContent = `${focus === "completo" ? "Tutte le notizie" : FOCI[focus].label}${focus === "earth" ? " e non geolocalizzate" : ""} · ${all.length}`;
   const mis = missionsBox();
   if (!list.length) { el.innerHTML = mis + `<div class="empty">Nessuna notizia con questi filtri qui.</div>`; bindMissions(el); return; }
@@ -857,7 +848,7 @@ function bindMissions(el) {
   el.querySelectorAll(".mission").forEach((b) => (b.onclick = () => { const c = placeToCluster.get(b.dataset.pid); if (c) { openSiteCard(c); focusCluster(c); } }));
 }
 function refreshPanel() { renderTabs(); renderChips(); renderList(); }
-function refresh() { refreshPanel(); rebuildMarkers(); }
+function refresh() { refreshPanel(); rebuildMarkers(); updateFiltersDot(); }
 let toastT;
 function toast(msg) { const t = $("toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("show"), 3600); }
 function toastHide() { clearTimeout(toastT); $("toast").classList.remove("show"); }
@@ -875,18 +866,35 @@ function syncToggles() { $("f-curated").classList.toggle("on", filters.onlyCurat
 // ======================= avvio =======================
 
 // ======================= bottom sheet (telefono) =======================
-const panelEl = document.querySelector(".panel"), handleEl = $("sheet-handle"), mqMobile = matchMedia("(max-width: 860px)");
-let sheetState = "peek";
+const panelEl = $("panel"), handleEl = $("sheet-handle"), mqMobile = matchMedia("(max-width: 860px)");
+let sheetState = "closed", mode = "closed"; // mode: closed | filters | news | card
 const probe = Object.assign(document.createElement("div"), {}); probe.style.cssText = "position:fixed;left:0;top:0;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)"; document.body.appendChild(probe);
-function sheetHeights() { const cs = getComputedStyle(probe), top = parseFloat(cs.paddingTop) || 0, bot = parseFloat(cs.paddingBottom) || 0, vh = window.innerHeight; return { peek: 60 + bot, half: Math.round(vh * 0.5), full: Math.round(vh - top - 56) }; }
+const DOCK = 62; // altezza della barra Filtri/Notizie in basso su telefono
+function sheetHeights() { const cs = getComputedStyle(probe), top = parseFloat(cs.paddingTop) || 0, bot = parseFloat(cs.paddingBottom) || 0, vh = window.innerHeight; return { closed: 0, half: Math.round(vh * 0.5), full: Math.round(vh - top - 56), dock: DOCK + bot }; }
 function applySheet(state) {
   sheetState = state; panelEl.dataset.sheet = state;
   const h = sheetHeights(), st = document.documentElement.style;
-  st.setProperty("--sheet-h", h[state] + "px"); st.setProperty("--root-bottom", (state === "peek" ? h.peek : h.half) + "px");
-  handleEl.setAttribute("aria-expanded", String(state !== "peek"));
+  st.setProperty("--sheet-h", h[state] + "px"); st.setProperty("--root-bottom", (state === "closed" ? h.dock : h.half) + "px");
   resize();
 }
-function sheetOnCard() { panelEl.classList.add("has-card"); if (mqMobile.matches && sheetState !== "half") applySheet("half"); } // la scheda apre il sheet a metà: si vede anche il globo
+// Menu a tendina (desktop) / bottom sheet (telefono): un solo contenitore con tre contenuti: filtri, elenco notizie, scheda di un luogo.
+function setMode(m) {
+  if (m !== "card") { cardEl.classList.remove("open"); selectedId = null; selectedCluster = null; }
+  mode = m; panelEl.dataset.mode = m; if (m !== "closed") tip.style.display = "none";
+  $("panel-title").textContent = m === "filters" ? "Filtri e legenda" : "Ultime notizie";
+  for (const [id, k] of [["btn-filters", "filters"], ["btn-news", "news"]]) { $(id).classList.toggle("active", m === k); $(id).setAttribute("aria-expanded", String(m === k)); }
+  if (mqMobile.matches) applySheet(m === "closed" ? "closed" : m === "card" ? "half" : sheetState === "closed" ? "half" : sheetState);
+  if (m === "news") renderList();
+}
+function filtersActive() { const f = filters, src = ["astrospace", "nasa", "esa"]; return (f.cats.size < CATEGORIES.length ? 1 : 0) + (f.onlyCurated ? 1 : 0) + (f.showSites ? 0 : 1) + (f.onlyLit ? 1 : 0) + (src.some((s) => !f.sources.has(s)) ? 1 : 0); }
+function updateFiltersDot() { const n = filtersActive(), d = $("filters-dot"); d.textContent = n || ""; $("btn-filters").classList.toggle("has-filters", n > 0); }
+function bindMenus() {
+  $("btn-filters").onclick = () => setMode(mode === "filters" ? "closed" : "filters");
+  $("btn-news").onclick = () => setMode(mode === "news" ? "closed" : "news");
+  $("panel-close").onclick = () => setMode("closed");
+  document.addEventListener("pointerdown", (e) => { if ((mode === "filters" || mode === "news") && !panelEl.contains(e.target) && !$("tools").contains(e.target)) setMode("closed"); }, true); // clic fuori = chiude
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && mode !== "closed") setMode("closed"); });
+}
 function bindSheet() {
   let drag = null;
   handleEl.addEventListener("pointerdown", (e) => {
@@ -898,21 +906,22 @@ function bindSheet() {
     if (!drag) return;
     const dy = drag.y0 - e.clientY; if (Math.abs(dy) > 6) drag.moved = true;
     const now = performance.now(), dt = Math.max(1, now - drag.lt); drag.v = 0.6 * drag.v + 0.4 * ((drag.last - e.clientY) / dt); drag.last = e.clientY; drag.lt = now;
-    const h = sheetHeights(); panelEl.style.height = THREE.MathUtils.clamp(drag.h0 + dy, h.peek, h.full) + "px";
+    const h = sheetHeights(); panelEl.style.height = THREE.MathUtils.clamp(drag.h0 + dy, 0, h.full) + "px";
   });
+  const settle = (st) => (st === "closed" ? setMode("closed") : applySheet(st));
   const end = (e) => {
     if (!drag) return; const d = drag; drag = null; panelEl.classList.remove("dragging");
     const cur = panelEl.getBoundingClientRect().height; panelEl.style.height = "";
-    if (!d.moved) { applySheet({ peek: "half", half: "full", full: "peek" }[sheetState]); return; } // tap: peek → metà → tutto → chiuso
+    if (!d.moved) { applySheet(sheetState === "full" ? "half" : "full"); return; } // tap sulla maniglia: metà ↔ tutto
     const h = sheetHeights(), proj = cur + d.v * 180; // la velocità del gesto conta
-    applySheet(["peek", "half", "full"].reduce((a, b) => (Math.abs(h[b] - proj) < Math.abs(h[a] - proj) ? b : a)));
+    settle(["closed", "half", "full"].reduce((a, b) => (Math.abs(h[b] - proj) < Math.abs(h[a] - proj) ? b : a)));
   };
   handleEl.addEventListener("pointerup", end); handleEl.addEventListener("pointercancel", end);
-  handleEl.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); applySheet({ peek: "half", half: "full", full: "peek" }[sheetState]); } });
+  handleEl.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); applySheet(sheetState === "full" ? "half" : "full"); } });
   const refit = () => { applySheet(sheetState); };
   mqMobile.addEventListener("change", refit); window.addEventListener("orientationchange", () => setTimeout(refit, 250));
   window.addEventListener("resize", () => { if (!drag) applySheet(sheetState); });
-  applySheet("peek");
+  applySheet("closed");
 }
 
 async function main() {
@@ -922,7 +931,7 @@ async function main() {
   updateBodyFits();
   const c = focusCam("earth"); controls.target.copy(c.target); camera.position.copy(c.pos); camera.lookAt(c.target); applyLimits(); controls.update();
   window.addEventListener("resize", resize);
-  bindPointer(); bindTouchGuard(); bindZoomToBody(); bindUI(); syncToggles(); bindSheet();
+  bindPointer(); bindTouchGuard(); bindZoomToBody(); bindUI(); syncToggles(); bindSheet(); bindMenus(); updateFiltersDot();
   await loadData();
   setFocus("earth"); rebuildMarkers();
   const forced = Q.get("focus") || { moon: "moon", mars: "mars", l2: "l2" }[Q.get("scene")];

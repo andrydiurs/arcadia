@@ -33,7 +33,7 @@
   </script>
 </head>
 <body>
-  <div id="globe-root"><div id="labels"></div><div class="bottomleft"><nav id="ladder" class="ladder" aria-label="Livello di zoom"></nav><div id="scene-note" class="scene-note"></div><div class="legend mini"><span class="lg on">●</span> acceso = ci sono notizie · <span class="lg off">○</span> spento = nessuna notizia</div></div></div>
+  <div id="globe-root"><div id="labels"></div><div class="bottomleft"><nav id="ladder" class="ladder" aria-label="Livello di zoom"></nav><div id="scene-note" class="scene-note"></div></div></div>
 
   <header class="topbar">
     <div class="brand">
@@ -53,36 +53,39 @@
       </nav>
       <select id="goto" class="goto" aria-label="Vai a un altro corpo o livello"></select>
       <button type="button" id="reset-view" class="ghostbtn" title="Torna alla vista iniziale del corpo o livello attuale">⟲ Vista</button>
+      <div class="tools" id="tools">
+        <button type="button" id="btn-filters" class="toolbtn" aria-haspopup="true" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>Filtri</span><i class="dot" id="filters-dot"></i></button>
+        <button type="button" id="btn-news" class="toolbtn" aria-haspopup="true" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v14H5zM8.5 9h7M8.5 12.5h7M8.5 16h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Notizie</span><b class="n" id="news-count">0</b></button>
+      </div>
     </div>
   </header>
 
-  <aside class="panel" data-sheet="peek">
-    <div id="sheet-handle" class="sheet-handle" role="button" tabindex="0" aria-expanded="false" aria-label="Apri o chiudi l'elenco delle notizie">
-      <span class="grip"></span>
-      <span class="sheet-row"><b id="sheet-title">Notizie</b><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-    </div>
-    <header>
-      <h2>Ultime notizie</h2>
-      <p>Fonti: Astrospace, comunicati NASA ed ESA · orari in ora di Roma · titoli nella lingua originale</p>
-    </header>
-    <div class="filters">
-      <div class="frow">
-        <div class="toggles">
-          <button type="button" id="f-all" class="tog on">Tutte</button>
-          <button type="button" id="f-curated" class="tog"><span class="ic"></span>★ Scelte da Andrea</button>
-          <button type="button" id="f-sites" class="tog on">Siti fissi</button>
-          <button type="button" id="f-lit" class="tog" title="Nasconde i luoghi senza notizie">Solo con notizie</button>
+  <aside class="panel" id="panel" data-mode="closed" data-sheet="closed" aria-label="Filtri e notizie">
+    <div id="sheet-handle" class="sheet-handle" role="button" tabindex="0" aria-label="Trascina per ridimensionare o chiudere"><span class="grip"></span></div>
+    <div class="panel-head"><h2 id="panel-title">Filtri e legenda</h2><button type="button" class="x" id="panel-close" aria-label="Chiudi">✕</button></div>
+    <section class="sec sec-filters">
+      <div class="filters">
+        <div class="frow">
+          <div class="toggles">
+            <button type="button" id="f-all" class="tog on">Tutte</button>
+            <button type="button" id="f-curated" class="tog"><span class="ic"></span>★ Scelte da Andrea</button>
+            <button type="button" id="f-sites" class="tog on">Siti fissi</button>
+            <button type="button" id="f-lit" class="tog" title="Nasconde i luoghi senza notizie">Solo con notizie</button>
+          </div>
+          <div id="srcchips" class="chips srcrow" role="group" aria-label="Fonti"></div>
         </div>
-        <div id="srcchips" class="chips srcrow" role="group" aria-label="Fonti"></div>
+        <div id="chips" class="chips" role="group" aria-label="Categorie"></div>
+        <div class="legend" id="legend"><span class="lg on">●</span> acceso = ci sono notizie · <span class="lg off">○</span> spento = nessuna notizia</div>
+        <div class="hint">Clic su una categoria = solo quella; altri clic aggiungono o tolgono.</div>
       </div>
-      <div id="chips" class="chips" role="group" aria-label="Categorie"></div>
-      <div class="legend" id="legend"><span class="lg on">●</span> acceso = ci sono notizie · <span class="lg off">○</span> spento = nessuna notizia</div>
-      <div class="hint">Clic su una categoria = solo quella; altri clic aggiungono o tolgono.</div>
-    </div>
-    <div class="status" id="status">Caricamento…</div>
+      <div class="status" id="status">Caricamento…</div>
+      <p class="subnote">Fonti: Astrospace, comunicati NASA ed ESA · orari in ora di Roma · titoli nella lingua originale</p>
+    </section>
+    <section class="sec sec-news">
+      <div class="list-title" id="list-title"></div>
+      <div class="news-list" id="news-list"></div>
+    </section>
     <article class="card" id="card"></article>
-    <div class="list-title" id="list-title"></div>
-    <div class="news-list" id="news-list"></div>
   </aside>
 
   <div id="tip" class="tip"></div>
