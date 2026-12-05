@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T22:21:16.405Z",
+ "generated": "2026-12-05T03:43:40.160Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,22 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-tdGhhdC1jb3VsZC8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Sols 5091-5096: The Little Camera That Could",
+   "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was…",
+   "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+   "date": "2026-12-05T00:20:06.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1648&h=1200&fit=clip",
+   "tags": [
+    "Blogs"
+   ],
+   "category": "esplorazione",
+   "placeId": "gale"
+  },
   {
    "id": "nasa-BlY3RzLW9yaW9uLw",
    "source": "nasa",
@@ -113,6 +129,20 @@
    ],
    "category": "esplorazione",
    "placeId": "goddard"
+  },
+  {
+   "id": "esa-LTEwLWRlY2VtYmVy",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "BepiColombo orbiters to separate on 9–10 December",
+   "summary": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration…",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+   "date": "2026-12-04T08:05:56.000Z",
+   "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
+   "tags": [],
+   "category": "esplorazione",
+   "placeId": "bepicolombo"
   },
   {
    "id": "nasa-JlcGljb2xvbWJvLw",
@@ -247,22 +277,6 @@
    ],
    "category": "esplorazione",
    "placeId": "jsc"
-  },
-  {
-   "id": "nasa-dGFsbHMtaXJvc2Ev",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Astronaut Installs IROSA",
-   "summary": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available…",
-   "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
-   "date": "2026-12-03T15:40:36.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg?w=2048",
-   "tags": [
-    "International Space Station (ISS)"
-   ],
-   "category": "stazioni",
-   "placeId": "iss"
   },
   {
    "id": "esa-1kaW1vcnBob3MtMg",
@@ -1093,20 +1107,6 @@
    "tags": [],
    "category": "altro",
    "placeId": null
-  },
-  {
-   "id": "esa-jYW5pYy1naWFudHM",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "In the shadow of volcanic giants",
-   "summary": "Even Mars’s more modest volcanoes demand attention. This month’s snapshot from ESA’s Mars Express spotlights Tharsis Tholus, a fascinating peak with an eventful past.",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/mars-express/in-the-shadow-of-volcanic-giants",
-   "date": "2026-11-18T10:00:00.000Z",
-   "image": "https://media.esa.int/global/public/common/misc/2026/11/402636/image-thumb__402636__fit_large/s331-col.e505cd3f.webp",
-   "tags": [],
-   "category": "altro",
-   "placeId": "mars"
   }
  ]
 }
