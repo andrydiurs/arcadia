@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T12:49:39.983Z",
+ "generated": "2026-12-05T21:03:45.193Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,29 @@
   }
  ],
  "items": [
+  {
+   "id": "astrospace-RpLXN0YXJzaGlwLw",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Verso il primo lancio dalla Florida. I progressi di Starship",
+   "summary": "Il 14 novembre abbiamo assistito, per la prima volta, alla spettacolare cattura al volo della Ship 42. Dopo 15 voli di test, SpaceX è riuscita finalmente a dimostrare che recuperare…",
+   "url": "https://www.astrospace.it/2026/12/05/verso-il-primo-lancio-dalla-florida-i-progressi-di-starship/",
+   "date": "2026-12-05T16:06:39.000Z",
+   "image": null,
+   "tags": [
+    "I progressi di Starship",
+    "Rubriche",
+    "SpaceX",
+    "cattura",
+    "Florida",
+    "Starbase",
+    "Starship",
+    "volo 16"
+   ],
+   "category": "lancio",
+   "placeId": "starbase"
+  },
   {
    "id": "astrospace-LWthbW9vYWxld2Ev",
    "source": "astrospace",
@@ -1022,29 +1045,6 @@
    ],
    "category": "esplorazione",
    "placeId": "bepicolombo"
-  },
-  {
-   "id": "astrospace-sZS1taXNzaW9uaS8",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Problemi tecnici per Perseverance e Mars Odyssey: sospese le attività scientifiche di entrambe le missioni",
-   "summary": "La NASA ha sospeso temporaneamente le attività scientifiche di due delle sue missioni su Marte, il rover Perseverance e l’orbiter Mars Odyssey, per due problemi tecnici diversi e indipendenti tra…",
-   "url": "https://www.astrospace.it/2026/11/21/problemi-tecnici-per-perseverance-e-mars-odyssey-sospese-le-attivita-scientifiche-di-entrambe-le-missioni/",
-   "date": "2026-11-21T10:19:19.000Z",
-   "image": "https://www.astrospace.it/wp-content/uploads/2023/05/I-fianchi-di-Ascraeus-Mons-scaled.jpg",
-   "tags": [
-    "Esplorazione spaziale",
-    "NASA",
-    "Scienza",
-    "Sistema solare",
-    "Mars Odyssey",
-    "Marte",
-    "Nasa",
-    "Perseverance"
-   ],
-   "category": "esplorazione",
-   "placeId": "jezero"
   },
   {
    "id": "esa-FsLXN1bnNoYWRlcw",
