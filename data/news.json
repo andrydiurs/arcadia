@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T21:03:45.193Z",
+ "generated": "2026-12-06T19:26:22.820Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,22 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-tc29sYXItd2luZC8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+   "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+   "date": "2026-12-06T05:05:00.000Z",
+   "image": null,
+   "tags": [
+    "APOD"
+   ],
+   "category": "scienza",
+   "placeId": "parker"
+  },
   {
    "id": "astrospace-RpLXN0YXJzaGlwLw",
    "source": "astrospace",
@@ -275,26 +291,6 @@
     "Water on Earth"
    ],
    "category": "scienza",
-   "placeId": null
-  },
-  {
-   "id": "nasa-pbmUtcHJvamVjdC8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-   "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to…",
-   "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-   "date": "2026-12-03T18:00:00.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-06242.jpg?w=2048",
-   "tags": [
-    "General",
-    "Aeronautics",
-    "Aeronautics Research",
-    "Glenn Research Center",
-    "Subsonic Vehicle Technologies and Tools"
-   ],
-   "category": "altro",
    "placeId": null
   },
   {
