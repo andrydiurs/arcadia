@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T10:07:39.661Z",
+ "generated": "2026-12-07T23:55:52.830Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -34,54 +34,234 @@
  ],
  "items": [
   {
-   "id": "nasa-cC1hbmRyb21lZGEv",
+   "id": "nasa-VzLXJldmVhbGVkLw",
    "source": "nasa",
    "sourceName": "NASA",
    "lang": "en",
-   "title": "APOD: 2026 December 7 – Deep Andromeda",
-   "summary": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
-   "date": "2026-12-07T05:05:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1824&h=1227&fit=clip",
+   "title": "NASA’s Roman Space Telescope First Images Revealed",
+   "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can…",
+   "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+   "date": "2026-12-07T23:12:16.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg?w=2048",
    "tags": [
-    "APOD"
+    "Nancy Grace Roman Space Telescope"
    ],
    "category": "scienza",
-   "placeId": null
+   "placeId": "roman"
   },
   {
-   "id": "nasa-lci1hbmF0YWhhbi8",
+   "id": "astrospace-BlLXNwaWVnYXRlLw",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Ecco le prime, straordinarie immagini del Nancy Grace Roman Space Telescope, spiegate!",
+   "summary": "La NASA ha presentato le prime sette immagini del Nancy Grace Roman Space Telescope, il nuovo grande telescopio spaziale dell’agenzia. Sono state mostrate lunedì 7 dicembre alle 21:30 italiane, durante…",
+   "url": "https://www.astrospace.it/2026/12/07/ecco-le-prime-straordinarie-immagini-del-nancy-grace-roman-space-telescope-spiegate/",
+   "date": "2026-12-07T22:05:04.000Z",
+   "image": "https://assets.science.nasa.gov/content/dam/science/missions/rst/releases/2026/12/STScI-01M9127D0NP9VQR3GVYXKY7AYM.jpg",
+   "tags": [
+    "Astronomia e astrofisica",
+    "NASA",
+    "Scienza",
+    "immagini",
+    "Nancy Grace Roman Space Telescope",
+    "Nasa",
+    "Roman",
+    "Telescopio spaziale"
+   ],
+   "category": "scienza",
+   "placeId": "roman"
+  },
+  {
+   "id": "nasa-UtdGVsZXNjb3BlLw",
    "source": "nasa",
    "sourceName": "NASA",
    "lang": "en",
-   "title": "A Greener Anatahan",
-   "summary": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
-   "date": "2026-12-07T05:00:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940.jpg?w=2048&h=1439&fit=clip",
+   "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+   "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first…",
+   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+   "date": "2026-12-07T20:37:09.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg?w=2048",
    "tags": [
-    "Earth Observatory",
-    "Land Cover",
-    "Volcanoes"
+    "Nancy Grace Roman Space Telescope",
+    "Goddard Space Flight Center",
+    "Jet Propulsion Laboratory",
+    "Science Mission Directorate"
    ],
+   "category": "scienza",
+   "placeId": "roman"
+  },
+  {
+   "id": "nasa-tc3Rhci1iaXJ0aC8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+   "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+   "date": "2026-12-07T20:36:30.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=1224&h=1280&fit=clip",
+   "tags": [
+    "Astrophysics",
+    "Astrophysics Division",
+    "Emission Nebulae",
+    "Goddard Space Flight Center",
+    "Nancy Grace Roman Space Telescope",
+    "Nebulae",
+    "Protostars",
+    "Stars"
+   ],
+   "category": "scienza",
+   "placeId": "goddard"
+  },
+  {
+   "id": "nasa-tYmxhY2staG9sZS8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+   "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a…",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+   "date": "2026-12-07T20:36:13.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=1536&h=1536&fit=clip",
+   "tags": [
+    "Astrophysics",
+    "Astrophysics Division",
+    "Galaxies",
+    "Goddard Space Flight Center",
+    "Nancy Grace Roman Space Telescope",
+    "Nebulae",
+    "Stars",
+    "The Milky Way"
+   ],
+   "category": "scienza",
+   "placeId": "goddard"
+  },
+  {
+   "id": "nasa-heHktY2x1c3Rlci8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+   "summary": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+   "date": "2026-12-07T20:34:40.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8YEM6DKGDVYNZAXYC0F3DBX.jpg?w=1280&h=867&fit=clip",
+   "tags": [
+    "Astrophysics",
+    "Astrophysics Division",
+    "Dark Energy",
+    "Dark Matter",
+    "Galaxies",
+    "Galaxy clusters",
+    "Goddard Space Flight Center",
+    "Gravitational Lensing"
+   ],
+   "category": "scienza",
+   "placeId": "goddard"
+  },
+  {
+   "id": "nasa-F4eS1pbi1mbHV4Lw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+   "summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+   "date": "2026-12-07T20:32:40.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8W9PMW9TZHR30WK044XPPQ3.jpg?w=1536&h=1080&fit=clip",
+   "tags": [
+    "Astrophysics",
+    "Astrophysics Division",
+    "Galaxies",
+    "Goddard Space Flight Center",
+    "Nancy Grace Roman Space Telescope",
+    "Sensing the Universe & Multimessenger Astronomy"
+   ],
+   "category": "scienza",
+   "placeId": "goddard"
+  },
+  {
+   "id": "nasa-V0YS1jYXJpbmFlLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+   "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+   "date": "2026-12-07T20:31:28.000Z",
+   "image": "https://assets.science.nasa.gov/content/dam/science/missions/rst/science/first-images/beta-carinae/4932fa03-92ec-4e1f-89ed-a48a3c7ceb8e.gif",
+   "tags": [
+    "Astrophysics",
+    "Astrophysics Division",
+    "Exoplanets",
+    "Goddard Space Flight Center",
+    "Jet Propulsion Laboratory",
+    "Nancy Grace Roman Space Telescope",
+    "The Universe"
+   ],
+   "category": "scienza",
+   "placeId": "goddard"
+  },
+  {
+   "id": "nasa-bGFuaWMtY2xvdWQv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+   "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars…",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+   "date": "2026-12-07T20:31:11.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M9156ZBWMDGWC0AP3K21FE14.jpg?w=1536&h=1080&fit=clip",
+   "tags": [
+    "Astrophysics",
+    "Astrophysics Division",
+    "Galaxies",
+    "Goddard Space Flight Center",
+    "Magellanic Clouds",
+    "Nancy Grace Roman Space Telescope",
+    "Sensing the Universe & Multimessenger Astronomy",
+    "Star Clusters"
+   ],
+   "category": "scienza",
+   "placeId": "goddard"
+  },
+  {
+   "id": "nasa-VsYS1jb21wbGV4Lw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+   "summary": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+   "date": "2026-12-07T20:30:27.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8QASRQ19V6D7AZ4B0ME18WQ.jpg?w=1536&h=1080&fit=clip",
+   "tags": [
+    "Astrophysics",
+    "Astrophysics Division",
+    "Goddard Space Flight Center",
+    "Nancy Grace Roman Space Telescope",
+    "Nebulae",
+    "Protostars",
+    "Stars",
+    "The Universe"
+   ],
+   "category": "scienza",
+   "placeId": "goddard"
+  },
+  {
+   "id": "nasa-aGVybW9zcGhlcmUv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Satellites in the Thermosphere",
+   "summary": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal…",
+   "url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
+   "date": "2026-12-07T17:00:00.000Z",
+   "image": "/wp-content/plugins/nasa-blocks/assets/images/spacex-orbit.jpg",
+   "tags": [],
    "category": "altro",
    "placeId": null
-  },
-  {
-   "id": "nasa-tc29sYXItd2luZC8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-   "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-   "date": "2026-12-06T05:05:00.000Z",
-   "image": null,
-   "tags": [
-    "APOD"
-   ],
-   "category": "scienza",
-   "placeId": "parker"
   },
   {
    "id": "astrospace-RpLXN0YXJzaGlwLw",
@@ -130,75 +310,6 @@
    "placeId": "tianwen2"
   },
   {
-   "id": "nasa-ZpcnN0LWRheS0yLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-   "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-   "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-   "date": "2026-12-05T05:05:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
-   "tags": [
-    "APOD"
-   ],
-   "category": "scienza",
-   "placeId": null
-  },
-  {
-   "id": "nasa-tdGhhdC1jb3VsZC8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Sols 5091-5096: The Little Camera That Could",
-   "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was…",
-   "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-   "date": "2026-12-05T00:20:06.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1648&h=1200&fit=clip",
-   "tags": [
-    "Blogs"
-   ],
-   "category": "esplorazione",
-   "placeId": "gale"
-  },
-  {
-   "id": "nasa-BlY3RzLW9yaW9uLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Artemis III Crew Inspects Orion",
-   "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window…",
-   "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-   "date": "2026-12-04T17:19:39.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg?w=2048",
-   "tags": [
-    "Andre Douglas",
-    "Artemis 3",
-    "Frank Rubio",
-    "Randolph J. Bresnik"
-   ],
-   "category": "stazioni",
-   "placeId": "moon"
-  },
-  {
-   "id": "nasa-1iYXNlLXBsYW5zLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA, Italy to Provide Update on Moon Base Plans",
-   "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA…",
-   "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-   "date": "2026-12-04T15:22:27.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
-   "tags": [
-    "Moon Base",
-    "Missions",
-    "Opportunities For International Participants to Get Involved"
-   ],
-   "category": "esplorazione",
-   "placeId": "moon"
-  },
-  {
    "id": "astrospace-YW5vLWV1cm9wZW8v",
    "source": "astrospace",
    "sourceName": "Astrospace",
@@ -222,27 +333,6 @@
    "placeId": "moon"
   },
   {
-   "id": "nasa-JlLW1pc3Npb25zLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-   "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer…",
-   "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-   "date": "2026-12-04T15:01:22.000Z",
-   "image": "https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
-   "tags": [
-    "Communicating and Navigating with Missions",
-    "Artemis",
-    "Artemis 2",
-    "Goddard Space Flight Center",
-    "Research and Technology Mission Directorate",
-    "Space Communications Technology"
-   ],
-   "category": "esplorazione",
-   "placeId": "goddard"
-  },
-  {
    "id": "esa-LTEwLWRlY2VtYmVy",
    "source": "esa",
    "sourceName": "ESA",
@@ -255,40 +345,6 @@
    "tags": [],
    "category": "esplorazione",
    "placeId": "bepicolombo"
-  },
-  {
-   "id": "nasa-JlcGljb2xvbWJvLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-   "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-   "date": "2026-12-04T05:05:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=1280&h=1280&fit=clip",
-   "tags": [
-    "APOD"
-   ],
-   "category": "esplorazione",
-   "placeId": "bepicolombo"
-  },
-  {
-   "id": "nasa-LWNhbGlmb3JuaWEv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Major Storm Soaks Southern California",
-   "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-   "date": "2026-12-04T05:01:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg?fit=clip&w=300&h=200",
-   "tags": [
-    "Earth Observatory",
-    "Earth's Atmosphere",
-    "Extreme Weather Events"
-   ],
-   "category": "altro",
-   "placeId": null
   },
   {
    "id": "astrospace-pLXNhdGVsbGl0aS8",
@@ -1015,29 +1071,6 @@
    "tags": [],
    "category": "esplorazione",
    "placeId": "hera"
-  },
-  {
-   "id": "astrospace-tYS1tZXJjdXJpby8",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "La missione BepiColombo è in orbita attorno a Mercurio!",
-   "summary": "Dopo quasi otto anni di viaggio, la missione europea/giapponese BepiColombo è entrata in orbita attorno a Mercurio. La manovra di inserimento è iniziata alle 19:24 italiane di sabato 21 novembre…",
-   "url": "https://www.astrospace.it/2026/11/22/la-missione-bepicolombo-e-in-orbita-attorno-a-mercurio/",
-   "date": "2026-11-22T07:44:02.000Z",
-   "image": "https://mio.isas.jaxa.jp/stories/images/03/photo-02.jpg",
-   "tags": [
-    "ESA",
-    "Esplorazione spaziale",
-    "Scienza",
-    "Sistema solare",
-    "BepiColombo",
-    "inserimento orbitale",
-    "Jaxa",
-    "Mercurio"
-   ],
-   "category": "esplorazione",
-   "placeId": "bepicolombo"
   },
   {
    "id": "esa-FsLXN1bnNoYWRlcw",
