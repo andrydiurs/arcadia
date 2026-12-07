@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:26:22.820Z",
+ "generated": "2026-12-07T10:07:39.661Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,40 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-cC1hbmRyb21lZGEv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 7 – Deep Andromeda",
+   "summary": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+   "date": "2026-12-07T05:05:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1824&h=1227&fit=clip",
+   "tags": [
+    "APOD"
+   ],
+   "category": "scienza",
+   "placeId": null
+  },
+  {
+   "id": "nasa-lci1hbmF0YWhhbi8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "A Greener Anatahan",
+   "summary": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+   "date": "2026-12-07T05:00:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940.jpg?w=2048&h=1439&fit=clip",
+   "tags": [
+    "Earth Observatory",
+    "Land Cover",
+    "Volcanoes"
+   ],
+   "category": "altro",
+   "placeId": null
+  },
   {
    "id": "nasa-tc29sYXItd2luZC8",
    "source": "nasa",
@@ -254,43 +288,6 @@
     "Extreme Weather Events"
    ],
    "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "nasa-lci0xOS15ZWFycy8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-   "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight…",
-   "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-   "date": "2026-12-03T21:14:28.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png?w=1122",
-   "tags": [
-    "NASA Directorates",
-    "Leadership",
-    "People of NASA"
-   ],
-   "category": "altro",
-   "placeId": "nasa-hq"
-  },
-  {
-   "id": "nasa-pdGgtbGFuZHNhdC8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-   "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
-   "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
-   "date": "2026-12-03T19:27:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=300&h=300&fit=clip",
-   "tags": [
-    "Earth",
-    "Landsat",
-    "Video Series",
-    "Water on Earth"
-   ],
-   "category": "scienza",
    "placeId": null
   },
   {
