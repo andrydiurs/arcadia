@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T09:25:11.430Z",
+ "generated": "2026-12-08T21:29:18.859Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -34,20 +34,210 @@
  ],
  "items": [
   {
-   "id": "nasa-UtdGVsZXNjb3BlLw",
+   "id": "nasa-bnN0ZWxsYXRpb24v",
    "source": "nasa",
    "sourceName": "NASA",
    "lang": "en",
-   "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
-   "summary": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-   "date": "2026-12-08T08:16:43.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=1280&h=796&fit=clip",
+   "title": "NASA Selects First Vendors for Space Weather Constellation",
+   "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it…",
+   "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+   "date": "2026-12-08T21:00:31.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
    "tags": [
-    "APOD"
+    "Missions",
+    "Geospace Dynamics Constellation (GDC)",
+    "Goddard Space Flight Center",
+    "Heliophysics Division",
+    "Living With a Star Program",
+    "Science Mission Directorate"
    ],
-   "category": "scienza",
-   "placeId": "roman"
+   "category": "industria",
+   "placeId": "goddard"
+  },
+  {
+   "id": "nasa-Z2luZy1jYW55b24v",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+   "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled…",
+   "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+   "date": "2026-12-08T18:04:11.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26835/PIA26835.png?w=1536&h=1536&fit=clip",
+   "tags": [
+    "Mars 2020",
+    "Perseverance (Rover)",
+    "Photojournal"
+   ],
+   "category": "esplorazione",
+   "placeId": "jezero"
+  },
+  {
+   "id": "nasa-eXN0ZW1zLWVkZ2Uv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+   "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar…",
+   "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+   "date": "2026-12-08T18:00:51.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=1920&h=1080&fit=clip",
+   "tags": [
+    "Heliophysics",
+    "Heliophysics Division",
+    "Heliosphere",
+    "IMAP (Interstellar Mapping and Acceleration Probe)",
+    "The Sun"
+   ],
+   "category": "altro",
+   "placeId": null
+  },
+  {
+   "id": "nasa-R1YmktcmVnaW9uLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+   "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the…",
+   "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+   "date": "2026-12-08T17:50:34.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26834/PIA26834.png?w=1280&h=238&fit=clip",
+   "tags": [
+    "Mars 2020",
+    "Perseverance (Rover)",
+    "Photojournal"
+   ],
+   "category": "esplorazione",
+   "placeId": "jezero"
+  },
+  {
+   "id": "nasa-YWN0LWJyZWNjaWEv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+   "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and…",
+   "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
+   "date": "2026-12-08T17:49:50.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26832/PIA26832.jpg?w=1536&h=1221&fit=clip",
+   "tags": [
+    "Mars 2020",
+    "Perseverance (Rover)",
+    "Photojournal"
+   ],
+   "category": "esplorazione",
+   "placeId": "jezero"
+  },
+  {
+   "id": "nasa-FzaW9uLXBhdGNoLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
+   "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for…",
+   "url": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
+   "date": "2026-12-08T17:49:08.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26831/PIA26831.png?w=1536&h=1221&fit=clip",
+   "tags": [
+    "Mars 2020",
+    "Perseverance (Rover)",
+    "Photojournal"
+   ],
+   "category": "esplorazione",
+   "placeId": "jezero"
+  },
+  {
+   "id": "nasa-Vyc2V2ZXJhbmNlLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
+   "summary": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and…",
+   "url": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
+   "date": "2026-12-08T17:48:26.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26820/PIA26820.jpg?w=1536&h=1536&fit=clip",
+   "tags": [
+    "Mars 2020",
+    "Perseverance (Rover)",
+    "Photojournal"
+   ],
+   "category": "esplorazione",
+   "placeId": "jezero"
+  },
+  {
+   "id": "nasa-YWtpbmctZHJpdmUv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Perseverance Captures a Record-Breaking Drive",
+   "summary": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the…",
+   "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
+   "date": "2026-12-08T17:47:41.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26810/PIA26810.png?w=1536&h=901&fit=clip",
+   "tags": [
+    "Mars 2020",
+    "Perseverance (Rover)",
+    "Photojournal"
+   ],
+   "category": "esplorazione",
+   "placeId": "jezero"
+  },
+  {
+   "id": "nasa-1kcmlsbC1ob2xlLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
+   "summary": "Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target, nicknamed “Nazca,” was captured Nov. 7, 2026, the 5,065th Martian day, or sol, of the mission. The…",
+   "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
+   "date": "2026-12-08T17:46:49.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26809/PIA26809.jpg?w=1536&h=1195&fit=clip",
+   "tags": [
+    "Curiosity (Rover)",
+    "Mars Science Laboratory (MSL)",
+    "Photojournal"
+   ],
+   "category": "esplorazione",
+   "placeId": "gale"
+  },
+  {
+   "id": "nasa-bXMtb24tbmF6Y2Ev",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Curiosity’s Close-up of Crystal Forms on ‘Nazca’",
+   "summary": "Description NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov. 7, 2026, the 5,067th Martian day, or sol, of the mission. These crystal forms are not like the sparkling gemstones one sees…",
+   "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/",
+   "date": "2026-12-08T17:46:07.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26808/PIA26808.jpg?w=1536&h=1536&fit=clip",
+   "tags": [
+    "Curiosity (Rover)",
+    "Mars Science Laboratory (MSL)",
+    "Photojournal"
+   ],
+   "category": "esplorazione",
+   "placeId": "gale"
+  },
+  {
+   "id": "astrospace-Y2NlZGVyYS1vcmEv",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "SpaceX inizia il trasporto di Super Heavy in Florida. Ecco cosa succederà ora",
+   "summary": "L’8 dicembre è iniziato il viaggio del primo Super Heavy diretto in Florida. Si tratta del Booster 24 che, insieme alla Ship 44, formerà la prima Starship a partire dal…",
+   "url": "https://www.astrospace.it/2026/12/08/spacex-inizia-il-trasporto-di-super-heavy-in-florida-ecco-cosa-succedera-ora/",
+   "date": "2026-12-08T09:49:30.000Z",
+   "image": "https://www.astrospace.it/wp-content/uploads/2024/11/Sombrero-galaxy-James-Webb.png",
+   "tags": [
+    "Space economy",
+    "SpaceX",
+    "39a",
+    "Florida",
+    "Starship",
+    "Super Heavy"
+   ],
+   "category": "starship",
+   "placeId": null
   },
   {
    "id": "esa-vcGUtdW52ZWlsZWQ",
@@ -60,22 +250,6 @@
    "date": "2026-12-08T08:00:00.000Z",
    "image": "https://media.esa.int/global/public/on-demand/image/2026/12/402970/image-thumb__402970__fit_large/carina-4k.12690276.webp",
    "tags": [],
-   "category": "scienza",
-   "placeId": "roman"
-  },
-  {
-   "id": "nasa-VzLXJldmVhbGVkLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA’s Roman Space Telescope First Images Revealed",
-   "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can…",
-   "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-   "date": "2026-12-07T23:12:16.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg?w=2048",
-   "tags": [
-    "Nancy Grace Roman Space Telescope"
-   ],
    "category": "scienza",
    "placeId": "roman"
   },
@@ -101,183 +275,6 @@
    ],
    "category": "scienza",
    "placeId": "roman"
-  },
-  {
-   "id": "nasa-UtdGVsZXNjb3BlLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-   "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first…",
-   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-   "date": "2026-12-07T20:37:09.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg?w=2048",
-   "tags": [
-    "Nancy Grace Roman Space Telescope",
-    "Goddard Space Flight Center",
-    "Jet Propulsion Laboratory",
-    "Science Mission Directorate"
-   ],
-   "category": "scienza",
-   "placeId": "roman"
-  },
-  {
-   "id": "nasa-tc3Rhci1iaXJ0aC8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-   "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-   "date": "2026-12-07T20:36:30.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=1224&h=1280&fit=clip",
-   "tags": [
-    "Astrophysics",
-    "Astrophysics Division",
-    "Emission Nebulae",
-    "Goddard Space Flight Center",
-    "Nancy Grace Roman Space Telescope",
-    "Nebulae",
-    "Protostars",
-    "Stars"
-   ],
-   "category": "scienza",
-   "placeId": "goddard"
-  },
-  {
-   "id": "nasa-tYmxhY2staG9sZS8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-   "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a…",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-   "date": "2026-12-07T20:36:13.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=1536&h=1536&fit=clip",
-   "tags": [
-    "Astrophysics",
-    "Astrophysics Division",
-    "Galaxies",
-    "Goddard Space Flight Center",
-    "Nancy Grace Roman Space Telescope",
-    "Nebulae",
-    "Stars",
-    "The Milky Way"
-   ],
-   "category": "scienza",
-   "placeId": "goddard"
-  },
-  {
-   "id": "nasa-heHktY2x1c3Rlci8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
-   "summary": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
-   "date": "2026-12-07T20:34:40.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8YEM6DKGDVYNZAXYC0F3DBX.jpg?w=1280&h=867&fit=clip",
-   "tags": [
-    "Astrophysics",
-    "Astrophysics Division",
-    "Dark Energy",
-    "Dark Matter",
-    "Galaxies",
-    "Galaxy clusters",
-    "Goddard Space Flight Center",
-    "Gravitational Lensing"
-   ],
-   "category": "scienza",
-   "placeId": "goddard"
-  },
-  {
-   "id": "nasa-F4eS1pbi1mbHV4Lw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
-   "summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
-   "date": "2026-12-07T20:32:40.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8W9PMW9TZHR30WK044XPPQ3.jpg?w=1536&h=1080&fit=clip",
-   "tags": [
-    "Astrophysics",
-    "Astrophysics Division",
-    "Galaxies",
-    "Goddard Space Flight Center",
-    "Nancy Grace Roman Space Telescope",
-    "Sensing the Universe & Multimessenger Astronomy"
-   ],
-   "category": "scienza",
-   "placeId": "goddard"
-  },
-  {
-   "id": "nasa-V0YS1jYXJpbmFlLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
-   "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
-   "date": "2026-12-07T20:31:28.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/science/first-images/beta-carinae/Roman-Coronagraph-YT-Thumb-1080.jpg?w=150&h=150&fit=clip",
-   "tags": [
-    "Astrophysics",
-    "Astrophysics Division",
-    "Exoplanets",
-    "Goddard Space Flight Center",
-    "Jet Propulsion Laboratory",
-    "Nancy Grace Roman Space Telescope",
-    "The Universe"
-   ],
-   "category": "scienza",
-   "placeId": "goddard"
-  },
-  {
-   "id": "nasa-bGFuaWMtY2xvdWQv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
-   "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars…",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
-   "date": "2026-12-07T20:31:11.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M9156ZBWMDGWC0AP3K21FE14.jpg?w=1536&h=1080&fit=clip",
-   "tags": [
-    "Astrophysics",
-    "Astrophysics Division",
-    "Galaxies",
-    "Goddard Space Flight Center",
-    "Magellanic Clouds",
-    "Nancy Grace Roman Space Telescope",
-    "Sensing the Universe & Multimessenger Astronomy",
-    "Star Clusters"
-   ],
-   "category": "scienza",
-   "placeId": "goddard"
-  },
-  {
-   "id": "nasa-VsYS1jb21wbGV4Lw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
-   "summary": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
-   "date": "2026-12-07T20:30:27.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8QASRQ19V6D7AZ4B0ME18WQ.jpg?w=1536&h=1080&fit=clip",
-   "tags": [
-    "Astrophysics",
-    "Astrophysics Division",
-    "Goddard Space Flight Center",
-    "Nancy Grace Roman Space Telescope",
-    "Nebulae",
-    "Protostars",
-    "Stars",
-    "The Universe"
-   ],
-   "category": "scienza",
-   "placeId": "goddard"
   },
   {
    "id": "astrospace-RpLXN0YXJzaGlwLw",
@@ -1036,29 +1033,6 @@
    "tags": [],
    "category": "scienza",
    "placeId": "euclid"
-  },
-  {
-   "id": "astrospace-bGVhcmUtcnVzc28v",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Un satellite nucleare russo potrebbe partire già a dicembre per lo spazio?",
-   "summary": "Secondo i servizi di intelligence tedeschi, la Russia potrebbe lanciare entro la fine dell’anno Sputnik-S, un satellite armato con una testata nucleare. La notizia è emersa lunedì 23 novembre da…",
-   "url": "https://www.astrospace.it/2026/11/23/sputnik-s-satellite-nucleare-russo/",
-   "date": "2026-11-23T21:28:49.000Z",
-   "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solar_System_true_color.jpg",
-   "tags": [
-    "Satelliti",
-    "Space economy",
-    "Spazio militare",
-    "Armi antisatellite",
-    "ASAT",
-    "Cosmos 2553",
-    "Esplosione nucleare",
-    "Germania"
-   ],
-   "category": "altro",
-   "placeId": null
   },
   {
    "id": "esa-ZWQtY2hhbGxlbmdl",
