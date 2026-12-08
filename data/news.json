@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T23:55:52.830Z",
+ "generated": "2026-12-08T09:25:11.430Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,36 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-UtdGVsZXNjb3BlLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+   "summary": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+   "date": "2026-12-08T08:16:43.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=1280&h=796&fit=clip",
+   "tags": [
+    "APOD"
+   ],
+   "category": "scienza",
+   "placeId": "roman"
+  },
+  {
+   "id": "esa-vcGUtdW52ZWlsZWQ",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "First images from Roman space telescope unveiled",
+   "summary": "Seven new views from the Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System.",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+   "date": "2026-12-08T08:00:00.000Z",
+   "image": "https://media.esa.int/global/public/on-demand/image/2026/12/402970/image-thumb__402970__fit_large/carina-4k.12690276.webp",
+   "tags": [],
+   "category": "scienza",
+   "placeId": "roman"
+  },
   {
    "id": "nasa-VzLXJldmVhbGVkLw",
    "source": "nasa",
@@ -190,7 +220,7 @@
    "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
    "date": "2026-12-07T20:31:28.000Z",
-   "image": "https://assets.science.nasa.gov/content/dam/science/missions/rst/science/first-images/beta-carinae/4932fa03-92ec-4e1f-89ed-a48a3c7ceb8e.gif",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/science/first-images/beta-carinae/Roman-Coronagraph-YT-Thumb-1080.jpg?w=150&h=150&fit=clip",
    "tags": [
     "Astrophysics",
     "Astrophysics Division",
@@ -248,20 +278,6 @@
    ],
    "category": "scienza",
    "placeId": "goddard"
-  },
-  {
-   "id": "nasa-aGVybW9zcGhlcmUv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Satellites in the Thermosphere",
-   "summary": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal…",
-   "url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
-   "date": "2026-12-07T17:00:00.000Z",
-   "image": "/wp-content/plugins/nasa-blocks/assets/images/spacex-orbit.jpg",
-   "tags": [],
-   "category": "altro",
-   "placeId": null
   },
   {
    "id": "astrospace-RpLXN0YXJzaGlwLw",
@@ -1112,20 +1128,6 @@
    "image": "https://media.esa.int/global/public/common/image/2026/11/402687/image-thumb__402687__fit_large/magnetospheric-system.ab6b8163.webp",
    "tags": [],
    "category": "scienza",
-   "placeId": null
-  },
-  {
-   "id": "esa-Yy1yYWRpb21ldGVy",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "First thermal images from Sentinel-3C radiometer",
-   "summary": "These are the first images showing land- and sea-surface temperatures from the third satellite of the Copernicus Sentinel-3 mission, Sentinel-3C.",
-   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-3/first-thermal-images-from-sentinel-3c-radiometer",
-   "date": "2026-11-18T11:00:00.000Z",
-   "image": "https://media.esa.int/global/public/common/image/2026/11/402637/image-thumb__402637__fit_large/sentinel-3c-slstr-nir-wes-aus-20261104.dcbce052.webp",
-   "tags": [],
-   "category": "altro",
    "placeId": null
   }
  ]
