@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T21:29:18.859Z",
+ "generated": "2026-12-09T06:01:00.659Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,58 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-oaW5rLXplYnJhcy8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+   "summary": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its…",
+   "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+   "date": "2026-12-09T02:03:37.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_sample_Montrose-Pass_Sol-1804_natural-colors.jpg?w=1920&h=1947&fit=clip",
+   "tags": [
+    "Blogs"
+   ],
+   "category": "esplorazione",
+   "placeId": "jezero"
+  },
+  {
+   "id": "nasa-YXNlLWhhYml0YXQv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+   "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared…",
+   "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+   "date": "2026-12-08T22:09:10.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-italy-moon-base-signing-dec-8.jpg?w=2048",
+   "tags": [
+    "Leadership",
+    "Artemis",
+    "Missions",
+    "Moon Base"
+   ],
+   "category": "esplorazione",
+   "placeId": "moon"
+  },
+  {
+   "id": "nasa-aXRlLXB1enpsZXIv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "December 2026 Satellite Puzzler",
+   "summary": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+   "date": "2026-12-08T22:08:54.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/satellite-puzzler/2026_decemberpuzzler.jpg?w=1439&h=1500&fit=clip",
+   "tags": [
+    "Earth",
+    "Earth Observatory"
+   ],
+   "category": "altro",
+   "placeId": null
+  },
   {
    "id": "nasa-bnN0ZWxsYXRpb24v",
    "source": "nasa",
@@ -163,60 +215,6 @@
    ],
    "category": "esplorazione",
    "placeId": "jezero"
-  },
-  {
-   "id": "nasa-YWtpbmctZHJpdmUv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Perseverance Captures a Record-Breaking Drive",
-   "summary": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the…",
-   "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
-   "date": "2026-12-08T17:47:41.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26810/PIA26810.png?w=1536&h=901&fit=clip",
-   "tags": [
-    "Mars 2020",
-    "Perseverance (Rover)",
-    "Photojournal"
-   ],
-   "category": "esplorazione",
-   "placeId": "jezero"
-  },
-  {
-   "id": "nasa-1kcmlsbC1ob2xlLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
-   "summary": "Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target, nicknamed “Nazca,” was captured Nov. 7, 2026, the 5,065th Martian day, or sol, of the mission. The…",
-   "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
-   "date": "2026-12-08T17:46:49.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26809/PIA26809.jpg?w=1536&h=1195&fit=clip",
-   "tags": [
-    "Curiosity (Rover)",
-    "Mars Science Laboratory (MSL)",
-    "Photojournal"
-   ],
-   "category": "esplorazione",
-   "placeId": "gale"
-  },
-  {
-   "id": "nasa-bXMtb24tbmF6Y2Ev",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Curiosity’s Close-up of Crystal Forms on ‘Nazca’",
-   "summary": "Description NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov. 7, 2026, the 5,067th Martian day, or sol, of the mission. These crystal forms are not like the sparkling gemstones one sees…",
-   "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/",
-   "date": "2026-12-08T17:46:07.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26808/PIA26808.jpg?w=1536&h=1536&fit=clip",
-   "tags": [
-    "Curiosity (Rover)",
-    "Mars Science Laboratory (MSL)",
-    "Photojournal"
-   ],
-   "category": "esplorazione",
-   "placeId": "gale"
   },
   {
    "id": "astrospace-Y2NlZGVyYS1vcmEv",
