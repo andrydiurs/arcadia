@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T09:53:27.255Z",
+ "generated": "2026-12-11T02:58:41.597Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,179 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-pZmljLXBhcGVycy8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+   "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first…",
+   "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
+   "date": "2026-12-10T22:55:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_collage.jpg?w=2048&h=1152&fit=clip",
+   "tags": [
+    "Citizen Science",
+    "Science & Research",
+    "Uncategorized"
+   ],
+   "category": "scienza",
+   "placeId": null
+  },
+  {
+   "id": "nasa-Jhc3RydWN0dXJlLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+   "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology…",
+   "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+   "date": "2026-12-10T16:30:00.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss-demo-tesserae-tiles-trimmed-1.mp4",
+   "tags": [
+    "ISS Research",
+    "International Space Station (ISS)"
+   ],
+   "category": "esplorazione",
+   "placeId": "moon"
+  },
+  {
+   "id": "astrospace-1hbWF6b24tbGVvLw",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Amazon ha acquistato 28 lanci del razzo Terran R di Relativity Space per Amazon Leo",
+   "summary": "Amazon ha annunciato il 10 dicembre di aver firmato un nuovo accordo con Relativity Space per 28 lanci del razzo Terran R, destinati al trasporto della costellazione di satelliti Amazon…",
+   "url": "https://www.astrospace.it/2026/12/10/amazon-ha-acquistato-28-lanci-del-razzo-terran-r-di-relativity-space-per-amazon-leo/",
+   "date": "2026-12-10T16:18:21.000Z",
+   "image": "https://images.squarespace-cdn.com/content/v1/59a8fb50d2b8575fad311abb/1687302779606-6BR2BFFOLWNNDICEKC9H/GLHF_0033.JPG?format=1000w",
+   "tags": [
+    "Satelliti",
+    "Amazon",
+    "amazon leo",
+    "lanci",
+    "Relativity Space",
+    "satelliti",
+    "Terran R"
+   ],
+   "category": "lancio",
+   "placeId": null
+  },
+  {
+   "id": "nasa-N5LW9mLWl0YWx5Lw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Replica Spacesuit at Embassy of Italy",
+   "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the…",
+   "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+   "date": "2026-12-10T16:12:40.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg?w=2048",
+   "tags": [],
+   "category": "altro",
+   "placeId": null
+  },
+  {
+   "id": "astrospace-pZm9ybmltZW50by8",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "L’SLS di Artemis III sarà portato sulla rampa a fine dicembre per un primo test di rifornimento",
+   "summary": "La NASA porterà l’SLS di Artemis III sulla rampa di lancio non prima di lunedì 28 dicembre. Il lanciatore lascerà il Vehicle Assembly Building (VAB) del Kennedy Space Center, in…",
+   "url": "https://www.astrospace.it/2026/12/10/sls-artemis-iii-rampa-test-rifornimento/",
+   "date": "2026-12-10T16:09:50.000Z",
+   "image": "https://okapiorbits.space/wp-content/uploads/2018/05/31100433_135902750597095_9112045475225141248_o-e1568207524271.jpg",
+   "tags": [
+    "Esplorazione spaziale",
+    "Luna",
+    "NASA",
+    "Speciale Artemis",
+    "Artemis",
+    "Artemis III",
+    "Luca Parmitano",
+    "Nasa"
+   ],
+   "category": "lancio",
+   "placeId": "lc39a"
+  },
+  {
+   "id": "nasa-ZWNobm9sb2dpZXMv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+   "summary": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and…",
+   "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+   "date": "2026-12-10T14:40:16.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/november-2026-group-photo.jpg?w=1800",
+   "tags": [
+    "Langley Research Center",
+    "Aeronautics Research Mission Directorate",
+    "Hi-Rate Composite Aircraft Manufacturing",
+    "Research and Technology Mission Directorate"
+   ],
+   "category": "industria",
+   "placeId": null
+  },
+  {
+   "id": "astrospace-ZlcnNvLWdpb3ZlLw",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Ecco le immagini della Terra scattate da Europa Clipper durante il sorvolo che l’ha spinta verso Giove",
+   "summary": "La NASA ha pubblicato le immagini della Terra raccolte dalla missione Europa Clipper durante il sorvolo del 3 dicembre. Il passaggio vicino al nostro pianeta, avvenuto con successo, è servito…",
+   "url": "https://www.astrospace.it/2026/12/10/ecco-le-immagini-della-terra-scattate-da-europa-clipper-durante-il-sorvolo-che-lha-spinta-verso-giove/",
+   "date": "2026-12-10T11:39:53.000Z",
+   "image": "https://www.astrospace.it/wp-content/uploads/2026/12/1-PIA26821_Clipper_ETHEMIS-1024x576.jpg",
+   "tags": [
+    "Esplorazione spaziale",
+    "NASA",
+    "Scienza",
+    "Sistema solare",
+    "Europa Clipper",
+    "flyby",
+    "Giove",
+    "Nasa"
+   ],
+   "category": "esplorazione",
+   "placeId": "europa-clipper"
+  },
+  {
+   "id": "astrospace-b24tc3VjY2Vzc28v",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "I due orbiter scientifici della missione BepiColombo si sono separati con successo",
+   "summary": "I due orbiter scientifici della missione BepiColombo si sono separati con successo in orbita attorno a Mercurio. Sono il Mercury Planetary Orbiter (MPO) dell’ESA e il Mercury Magnetospheric Orbiter (Mio)…",
+   "url": "https://www.astrospace.it/2026/12/10/i-due-orbiter-scientifici-della-missione-bepicolombo-si-sono-separati-con-successo/",
+   "date": "2026-12-10T09:53:41.000Z",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f64c.png",
+   "tags": [
+    "ESA",
+    "Esplorazione spaziale",
+    "Scienza",
+    "Sistema solare",
+    "BepiColombo",
+    "Mercurio",
+    "Mio",
+    "MPO"
+   ],
+   "category": "esplorazione",
+   "placeId": "bepicolombo"
+  },
+  {
+   "id": "esa-bi1hdC1tZXJjdXJ5",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+   "summary": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury…",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+   "date": "2026-12-10T09:40:00.000Z",
+   "image": "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__fit_large/bepicolombo-mpo-simbio-sys-first-mercury-image-2026-10-18.ded0b972.webp",
+   "tags": [],
+   "category": "esplorazione",
+   "placeId": "bepicolombo"
+  },
   {
    "id": "nasa-LXdpdGgtcm9tYW4v",
    "source": "nasa",
@@ -138,84 +311,6 @@
    ],
    "category": "esplorazione",
    "placeId": "moon"
-  },
-  {
-   "id": "nasa-staG9sZS1wYWlyLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-   "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years…",
-   "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-   "date": "2026-12-09T19:46:11.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn.jpg?w=2048&h=2048&fit=clip",
-   "tags": [
-    "Astrophysics",
-    "Black Holes",
-    "Chandra X-Ray Observatory",
-    "Galaxies, Stars, & Black Holes",
-    "Marshall Astrophysics",
-    "Marshall Space Flight Center",
-    "Supermassive Black Holes",
-    "The Universe"
-   ],
-   "category": "scienza",
-   "placeId": "marshall"
-  },
-  {
-   "id": "nasa-FzYS1qb2huc29uLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
-   "summary": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human…",
-   "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
-   "date": "2026-12-09T19:26:45.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg?w=1536",
-   "tags": [
-    "Johnson Space Center",
-    "General",
-    "Moon Base"
-   ],
-   "category": "altro",
-   "placeId": "jsc"
-  },
-  {
-   "id": "nasa-FjZS1zdGF0aW9uLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "A Colorful View from the International Space Station",
-   "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet…",
-   "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
-   "date": "2026-12-09T18:50:48.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg?w=2048",
-   "tags": [],
-   "category": "stazioni",
-   "placeId": "iss"
-  },
-  {
-   "id": "nasa-VjaG5vbG9naWVzLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-   "summary": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact…",
-   "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
-   "date": "2026-12-09T18:14:54.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-fy25-eir-brochure-cb3-cover-12-9-26.jpg?w=2048",
-   "tags": [
-    "Budget & Annual Reports",
-    "Ames Research Center",
-    "Armstrong Flight Research Center",
-    "General",
-    "Glenn Research Center",
-    "Goddard Institute for Space Studies",
-    "Goddard Space Flight Center",
-    "Jet Propulsion Laboratory"
-   ],
-   "category": "altro",
-   "placeId": "marshall"
   },
   {
    "id": "astrospace-VzdC1mYWxsaXRvLw",
@@ -922,51 +1017,6 @@
    "placeId": "hera"
   },
   {
-   "id": "astrospace-VvaS1jbGllbnRpLw",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "EnduroSat ha acquistato due lanci dedicati del New Glenn per i satelliti dei suoi clienti",
-   "summary": "L’azienda bulgara EnduroSat ha firmato un accordo con Blue Origin per due lanci dedicati del razzo New Glenn, riservati ai satelliti che costruisce per i suoi clienti. Entrambi i lanci…",
-   "url": "https://www.astrospace.it/2026/11/25/endurosat-ha-acquistato-due-lanci-dedicati-del-new-glenn-per-i-satelliti-dei-suoi-clienti/",
-   "date": "2026-11-25T12:37:40.000Z",
-   "image": "https://www.astrospace.it/wp-content/uploads/2026/09/EnduroSat-Post.jpeg",
-   "tags": [
-    "Blue Origin",
-    "Satelliti",
-    "Space economy",
-    "Costellazione",
-    "Endurosat",
-    "New Glenn",
-    "satelliti"
-   ],
-   "category": "lancio",
-   "placeId": null
-  },
-  {
-   "id": "astrospace-Fubm8tdGl0YW5vLw",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Installate su Dragonfly le sette fotocamere scientifiche che osserveranno Titano",
-   "summary": "Gli strumenti scientifici di Dragonfly, il drone della NASA che esplorerà Titano, hanno iniziato ad arrivare al Johns Hopkins Applied Physics Laboratory (APL) di Laurel, in Maryland, dove il veicolo…",
-   "url": "https://www.astrospace.it/2026/11/25/installate-su-dragonfly-le-sette-fotocamere-scientifiche-che-osserveranno-titano/",
-   "date": "2026-11-25T11:47:39.000Z",
-   "image": "https://assets.science.nasa.gov/content/dam/science/missions/dragonfly/DragonCam_30MB.gif",
-   "tags": [
-    "Esplorazione spaziale",
-    "NASA",
-    "Scienza",
-    "Sistema solare",
-    "dragonfly",
-    "integrazione",
-    "Nasa",
-    "Titano"
-   ],
-   "category": "altro",
-   "placeId": "saturn"
-  },
-  {
    "id": "esa-NyYWZ0LWltcGFjdA",
    "source": "esa",
    "sourceName": "ESA",
@@ -979,52 +1029,6 @@
    "tags": [],
    "category": "esplorazione",
    "placeId": "hera"
-  },
-  {
-   "id": "astrospace-ci0xLWZyZWVkb20v",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "La NASA ha fissato i punti principali dell’architettura della missione SR-1 Freedom",
-   "summary": "La NASA ha preso alcune nuove decisioni per il progetto di SR-1 Freedom, la missione che dovrebbe dimostrare per la prima volta la propulsione elettrica nucleare nello spazio profondo. Le…",
-   "url": "https://www.astrospace.it/2026/11/25/la-nasa-ha-fissato-i-punti-principali-dellarchitettura-della-missione-sr-1-freedom/",
-   "date": "2026-11-25T07:19:37.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/sr-1-infographic-11-6-26.jpg?resize=1536,1003",
-   "tags": [
-    "Esplorazione spaziale",
-    "NASA",
-    "Scienza",
-    "Sistema solare",
-    "Marte",
-    "Nasa",
-    "Pianeta rosso",
-    "PPE"
-   ],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "astrospace-tYW1hem9uLWxlby8",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Un Ariane 64 ha portato in orbita altri 36 satelliti Amazon Leo",
-   "summary": "Un razzo Ariane 6 ha portato in orbita altri 36 satelliti della costellazione Amazon Leo. La missione VA271, chiamata anche LE-04 (Leo Europe 4), è partita martedì 24 novembre alle…",
-   "url": "https://www.astrospace.it/2026/11/24/un-ariane-64-ha-portato-in-orbita-altri-36-satelliti-amazon-leo/",
-   "date": "2026-11-24T13:41:28.000Z",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f680.png",
-   "tags": [
-    "ESA",
-    "Satelliti",
-    "Amazon",
-    "amazon leo",
-    "Ariane 6",
-    "Arianespace",
-    "Costellazioni",
-    "Lancio"
-   ],
-   "category": "lancio",
-   "placeId": "kourou"
   },
   {
    "id": "esa-aWxsaW9uLXllYXJz",
@@ -1081,20 +1085,6 @@
    "tags": [],
    "category": "altro",
    "placeId": null
-  },
-  {
-   "id": "esa-aWQtZGltb3JwaG9z",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Watch live: Hera’s first images of post-impact asteroid Dimorphos",
-   "summary": "A little more than four years ago, humans moved an asteroid, as NASA’s DART spacecraft impacted a body called Dimorphos. Now the European Space Agency’s Hera spacecraft has arrived at that same asteroid to find out what happened next. Join the Hera team on…",
-   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/watch-live-hera-s-first-images-of-post-impact-asteroid-dimorphos",
-   "date": "2026-11-19T10:10:00.000Z",
-   "image": "https://media.esa.int/global/public/common/misc/2026/11/hera-arrives-2024-march20241-ezgif-com-optimize-1795023961.gif",
-   "tags": [],
-   "category": "esplorazione",
-   "placeId": "hera"
   }
  ]
 }
