@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T10:13:16.073Z",
+ "generated": "2026-12-13T16:21:36.021Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,89 @@
   }
  ],
  "items": [
+  {
+   "id": "astrospace-YW5lLTYtaXJpczIv",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "La Commissione europea acquisterà 22 lanci di Ariane 6 per la costellazione IRIS²",
+   "summary": "La Commissione europea sta negoziando con Arianespace l’acquisto di 22 lanci di Ariane 6 per costruire IRIS², la nuova costellazione dell’Unione Europea per le comunicazioni satellitari sicure. La campagna di…",
+   "url": "https://www.astrospace.it/2026/12/13/commissione-europea-22-lanci-ariane-6-iris2/",
+   "date": "2026-12-13T11:05:10.000Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solar_System_true_color.jpg",
+   "tags": [
+    "ESA",
+    "Satelliti",
+    "Space economy",
+    "Ariane 6",
+    "Arianegroup",
+    "Arianespace",
+    "Commissione Europea",
+    "Francia"
+   ],
+   "category": "lancio",
+   "placeId": "kourou"
+  },
+  {
+   "id": "astrospace-1bmFyZS1iYXNzYS8",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "La NASA ha approvato lo sviluppo di un terzo stadio per SLS costruito da Northrop Grumman",
+   "summary": "La NASA ha annunciato di essere al lavoro con Northrop Grumman per sviluppare un kick stage, cioè uno stadio propulsivo aggiuntivo, che darebbe alla capsula Orion la spinta per entrare…",
+   "url": "https://www.astrospace.it/2026/12/13/orion-kick-stage-orbita-lunare-bassa/",
+   "date": "2026-12-13T09:40:03.000Z",
+   "image": "https://www.astrospace.it/wp-content/uploads/2026/12/castor-30b-northrop-grumman.jpg",
+   "tags": [
+    "Esplorazione spaziale",
+    "Luna",
+    "NASA",
+    "Speciale Artemis",
+    "Artemis",
+    "Artemis IV",
+    "CASTOR 30B",
+    "Nasa"
+   ],
+   "category": "lancio",
+   "placeId": null
+  },
+  {
+   "id": "astrospace-1wYS1mbG9yaWRhLw",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Relativity Space costruirà in Florida una seconda rampa, una fabbrica e un sito di test per il Terran R",
+   "summary": "Relativity Space ha annunciato il 10 dicembre un piano di espansione delle proprie infrastrutture in Florida per il Terran R. Il piano comprende una seconda rampa di lancio a Cape…",
+   "url": "https://www.astrospace.it/2026/12/13/relativity-space-terran-r-seconda-rampa-florida/",
+   "date": "2026-12-13T09:17:41.000Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solar_System_true_color.jpg",
+   "tags": [
+    "Space economy",
+    "Cape Canaveral",
+    "Kennedy space center",
+    "lanci",
+    "Relativity Space",
+    "Terran R"
+   ],
+   "category": "lancio",
+   "placeId": "lc39a"
+  },
+  {
+   "id": "nasa-LXRlbGVzY29wZXMv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+   "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+   "date": "2026-12-13T05:05:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg?w=1242&h=1280&fit=clip",
+   "tags": [
+    "APOD"
+   ],
+   "category": "scienza",
+   "placeId": null
+  },
   {
    "id": "nasa-0aG9ucy1icm9vZC8",
    "source": "nasa",
@@ -177,23 +260,6 @@
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
    "date": "2026-12-11T17:02:03.000Z",
    "image": "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg?w=2048",
-   "tags": [
-    "Beginners Guide to Aeronautics",
-    "Aeronautics STEM"
-   ],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "nasa-Z2EvZnVzZWxhZ2Uv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Fuselage",
-   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The…",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
-   "date": "2026-12-11T17:01:46.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/02/airplane-parts-fuselage.jpg?w=2048",
    "tags": [
     "Beginners Guide to Aeronautics",
     "Aeronautics STEM"
@@ -930,70 +996,6 @@
    ],
    "category": "lancio",
    "placeId": "kourou"
-  },
-  {
-   "id": "astrospace-FyaWNvLXV0aWxlLw",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Isar Aerospace ha presentato il razzo riutilizzabile Spectrum Super Heavy con 50 tonnellate di carico utile",
-   "summary": "L’azienda tedesca Isar Aerospace ha inaugurato oggi, 30 novembre, la sua nuova sede vicino a Monaco di Baviera, dove verrà prodotto in serie il razzo Spectrum. Durante l’evento ha anche…",
-   "url": "https://www.astrospace.it/2026/11/30/isar-aerospace-ha-presentato-il-razzo-riutilizzabile-spectrum-super-heavy-con-50-tonnellate-di-carico-utile/",
-   "date": "2026-11-30T12:41:44.000Z",
-   "image": "https://okapiorbits.space/wp-content/uploads/2018/05/31100433_135902750597095_9112045475225141248_o-e1568207524271.jpg",
-   "tags": [
-    "Nuove imprese",
-    "Space economy",
-    "ISAR Aerospace",
-    "lanciatori europei",
-    "Spazio Europeo",
-    "Spectrum",
-    "Spectrum Super Heavy"
-   ],
-   "category": "lancio",
-   "placeId": null
-  },
-  {
-   "id": "astrospace-lcnNvLWxhLWlzcy8",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "SpaceX torna a lanciare dalla Florida. Partita la Cygnus XL della missione CRS-25 verso la ISS",
-   "summary": "Il 29 novembre SpaceX è tornata a lanciare dalla Florida, dopo 40 giorni di pausa. Un Falcon 9 è partito alle 16:47 italiane dallo Space Launch Complex 40 di Cape…",
-   "url": "https://www.astrospace.it/2026/11/29/spacex-torna-a-lanciare-dalla-florida-partita-la-cygnus-xl-della-missione-crs-25-verso-la-iss/",
-   "date": "2026-11-29T16:35:50.000Z",
-   "image": "https://okapiorbits.space/wp-content/uploads/2018/05/31100433_135902750597095_9112045475225141248_o-e1568207524271.jpg",
-   "tags": [
-    "ISS",
-    "SpaceX",
-    "Cargo",
-    "CRS-25",
-    "Cygnus XL",
-    "Falcon 9",
-    "Nasa"
-   ],
-   "category": "lancio",
-   "placeId": "iss"
-  },
-  {
-   "id": "astrospace-xvLWF1c3RyYWxlLw",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Lo strumento 4MOST ha iniziato le osservazioni: raccoglierà oltre 50 milioni di spettri di oggetti nel cielo australe",
-   "summary": "Lo strumento 4MOST ha iniziato il suo programma scientifico sul telescopio VISTA dell’European Southern Observatory (ESO), all’Osservatorio del Paranal in Cile. Nei prossimi cinque anni raccoglierà gli spettri di oltre…",
-   "url": "https://www.astrospace.it/2026/11/27/lo-strumento-4most-ha-iniziato-le-osservazioni-raccogliera-oltre-50-milioni-di-spettri-di-oggetti-nel-cielo-australe/",
-   "date": "2026-11-27T10:48:06.000Z",
-   "image": "https://www.media.inaf.it/wp-content/uploads/2026/11/vista-telescope-scaled.jpg",
-   "tags": [
-    "Astronomia e astrofisica",
-    "Scienza",
-    "4MOST",
-    "inaf",
-    "VISTA"
-   ],
-   "category": "scienza",
-   "placeId": "eso-paranal"
   },
   {
    "id": "esa-0LWluLWRlY2FkZXM",
