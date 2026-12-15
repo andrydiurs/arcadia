@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T06:36:46.678Z",
+ "generated": "2026-12-15T03:02:10.648Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -34,6 +34,135 @@
  ],
  "items": [
   {
+   "id": "nasa-aW5lci1sYXVuY2gv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA Invites Media to Boeing’s Starliner Launch",
+   "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called…",
+   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+   "date": "2026-12-14T21:57:22.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/starliner-media-accreditation-advisory-dec-12.jpg?w=2048",
+   "tags": [
+    "International Space Station (ISS)",
+    "Kennedy Space Center",
+    "Missions"
+   ],
+   "category": "lancio",
+   "placeId": "iss"
+  },
+  {
+   "id": "astrospace-RpLXN0YXJzaGlwLw",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "SpaceX ha annunciato le possibili date per il volo 16 di Starship",
+   "summary": "SpaceX ha annunciato le possibili date per il volo 16 di Starship. La prima data utile è il 20 dicembre, con un backup il 21 e il 22 dicembre. Il…",
+   "url": "https://www.astrospace.it/2026/12/14/spacex-ha-annunciato-le-possibili-date-per-il-volo-16-di-starship/",
+   "date": "2026-12-14T19:53:47.000Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solar_System_true_color.jpg",
+   "tags": [
+    "SpaceX",
+    "booster 23",
+    "ship 43",
+    "Starbase",
+    "Starship",
+    "volo 16"
+   ],
+   "category": "starship",
+   "placeId": "starbase"
+  },
+  {
+   "id": "nasa-1kaXJlY3Rpb25zLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Cyclones Spinning in Opposite Directions",
+   "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned…",
+   "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+   "date": "2026-12-14T19:08:48.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg?w=2048",
+   "tags": [
+    "Earth",
+    "Extreme Weather Events"
+   ],
+   "category": "altro",
+   "placeId": null
+  },
+  {
+   "id": "nasa-ktY2hhbGxlbmdlLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA Data to Discovery Challenge",
+   "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+   "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+   "date": "2026-12-14T14:44:48.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2022/12/iss066e084304_advanced-plant-habitat.jpg?w=2048",
+   "tags": [
+    "Prizes, Challenges, and Crowdsourcing Program",
+    "Center of Excellence for Collaborative Innovation (CoECI)",
+    "CoECI News",
+    "Get Involved",
+    "Open Science Data Repository (OSDR)",
+    "Opportunities to Contribute to NASA Missions & Get Involved",
+    "Prizes, Challenges, & Crowdsourcing News"
+   ],
+   "category": "scienza",
+   "placeId": null
+  },
+  {
+   "id": "esa-ZHltb3MtcGFyZW50",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Dimorphos asteroid casts shade on its Didymos parent",
+   "summary": "Its wide spacecraft-impacted crater clearly visible, the Dimorphos moonlet casts shade onto its Didymos parent asteroid as it orbits around it in this animated sequence of images from the European Space Agency’s Hera mission for planetary defence.",
+   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent",
+   "date": "2026-12-14T14:13:53.000Z",
+   "image": "https://media.esa.int/global/public/common/misc/2026/12/shadowdimorphos.gif",
+   "tags": [],
+   "category": "esplorazione",
+   "placeId": "hera"
+  },
+  {
+   "id": "esa-1vbi1hcmlhbmUtNg",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+   "summary": "Watch the MetOp-SG-B1 launch live on 18 December, with coverage beginning at 01:10 CET.",
+   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+   "date": "2026-12-14T09:45:00.000Z",
+   "image": "https://media.esa.int/global/public/on-demand/image/2026/12/403081/image-thumb__403081__fit_large/metop-sg-b1-a6-fairing-1797000407.6bc3ac40.webp",
+   "tags": [],
+   "category": "lancio",
+   "placeId": "kourou"
+  },
+  {
+   "id": "astrospace-cmRpLWFydGVtaXMv",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Il Kazakistan è il 79esimo Paese a firmare gli Accordi Artemis",
+   "summary": "Il Kazakistan ha aderito agli Accordi Artemis, diventando il 79esimo Paese firmatario. La firma è avvenuta domenica 13 dicembre a Miami Beach, in Florida, a margine del G20 che si…",
+   "url": "https://www.astrospace.it/2026/12/14/kazakistan-79esimo-paese-accordi-artemis/",
+   "date": "2026-12-14T06:59:28.000Z",
+   "image": "https://www.astrospace.it/wp-content/uploads/2023/08/photo_2023-08-14-11.29.57.jpeg",
+   "tags": [
+    "Esplorazione spaziale",
+    "Luna",
+    "NASA",
+    "Speciale Artemis",
+    "Accordi Artemis",
+    "Artemis",
+    "Baikonur",
+    "Esplorazione Lunare"
+   ],
+   "category": "esplorazione",
+   "placeId": "moon"
+  },
+  {
    "id": "astrospace-hLXByb2dyYW1tYS8",
    "source": "astrospace",
    "sourceName": "Astrospace",
@@ -48,10 +177,10 @@
     "Ariane 6",
     "Consiglio Ministeriale",
     "Europa",
+    "IMM2026",
+    "IMM26",
     "iSpace",
-    "Josef Aschbacher",
-    "Lunar Gateway",
-    "Mars sample return"
+    "Josef Aschbacher"
    ],
    "category": "altro",
    "placeId": "kourou"
@@ -232,57 +361,6 @@
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
    "date": "2026-12-11T17:05:34.000Z",
    "image": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg?w=701",
-   "tags": [
-    "Beginners Guide to Aeronautics",
-    "Aeronautics STEM"
-   ],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "nasa-bGluZy1vYmplY3Qv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Motion of Free Falling Object",
-   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of…",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-   "date": "2026-12-11T17:04:57.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg?w=600",
-   "tags": [
-    "Beginners Guide to Aeronautics",
-    "Aeronautics STEM"
-   ],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "nasa-LXJlc2lzdGFuY2Uv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Free Fall without Air Resistance",
-   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the…",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-   "date": "2026-12-11T17:04:40.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg?w=600",
-   "tags": [
-    "Beginners Guide to Aeronautics",
-    "Aeronautics STEM"
-   ],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "nasa-tcmVzaXN0YW5jZS8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Falling Object with Air Resistance",
-   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second…",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-   "date": "2026-12-11T17:04:24.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg?w=600",
    "tags": [
     "Beginners Guide to Aeronautics",
     "Aeronautics STEM"
@@ -927,26 +1005,6 @@
    "placeId": "gaia"
   },
   {
-   "id": "astrospace-aS1zaWN1cmV6emEv",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "SpaceX farà rientrare in atmosfera circa 1000 satelliti Starlink, per nuove regole di sicurezza",
-   "summary": "SpaceX ha avviato il rientro controllato in atmosfera di circa 1000 satelliti Starlink. L’azienda lo ha annunciato l’1 dicembre su X, spiegando di aver introdotto un nuovo criterio di sicurezza…",
-   "url": "https://www.astrospace.it/2026/12/02/spacex-fara-rientrare-in-atmosfera-circa-1000-satelliti-starlink-per-nuove-regole-di-sicurezza/",
-   "date": "2026-12-02T09:02:52.000Z",
-   "image": "https://okapiorbits.space/wp-content/uploads/2018/05/31100433_135902750597095_9112045475225141248_o-e1568207524271.jpg",
-   "tags": [
-    "Satelliti",
-    "SpaceX",
-    "rientro atmosferico",
-    "satelliti",
-    "starlink"
-   ],
-   "category": "altro",
-   "placeId": null
-  },
-  {
    "id": "esa-5LWFuZC1iZXlvbmQ",
    "source": "esa",
    "sourceName": "ESA",
@@ -973,29 +1031,6 @@
    "tags": [],
    "category": "esplorazione",
    "placeId": "hera"
-  },
-  {
-   "id": "astrospace-ZG8tbGEtY2F1c2Ev",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Voyager 1 non invia più dati a Terra dal 14 novembre. La NASA sta cercando la causa",
-   "summary": "Dal 14 novembre la sonda Voyager 1 non trasmette più dati scientifici né ingegneristici, ma continua a inviare un segnale verso la Terra. Il team della missione al Jet Propulsion…",
-   "url": "https://www.astrospace.it/2026/11/30/voyager-1-non-invia-piu-dati-a-terra-dal-14-novembre-la-nasa-sta-cercando-la-causa/",
-   "date": "2026-11-30T18:40:32.000Z",
-   "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solar_System_true_color.jpg",
-   "tags": [
-    "Esplorazione spaziale",
-    "NASA",
-    "Scienza",
-    "Sistema solare",
-    "interruzione",
-    "Nasa",
-    "Voyager",
-    "Voyager 1"
-   ],
-   "category": "altro",
-   "placeId": null
   },
   {
    "id": "esa-0LWluLWRlY2FkZXM",
@@ -1052,34 +1087,6 @@
    "tags": [],
    "category": "scienza",
    "placeId": "euclid"
-  },
-  {
-   "id": "esa-ZWQtY2hhbGxlbmdl",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "BepiColombo safely in Mercury orbit despite unexpected challenge",
-   "summary": "On 21 November, starting at 18:24 UTC, BepiColombo achieved Mercury orbit insertion (MOI), the second major milestone of its planetary arrival phase. As soon as the signal from the spacecraft was re-established after a scheduled loss of contact, the Mission…",
-   "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
-   "date": "2026-11-23T18:00:00.000Z",
-   "image": "https://media.esa.int/global/public/common/image/2026/11/402726/image-thumb__402726__fit_large/bepicolombo-mercury-orbit-insertion-020.c69a2c76.webp",
-   "tags": [],
-   "category": "esplorazione",
-   "placeId": "bepicolombo"
-  },
-  {
-   "id": "esa-ZC1pbi1lY2xpcHNl",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Hera’s Didymos asteroid in eclipse",
-   "summary": "A solar eclipse in deep space, shown in this early view of the Didymos binary asteroids from the European Space Agency’s Hera mission for planetary defence. The smaller Dimorphos moonlet is seen casting its shadow across part of its Didymos parent body, to…",
-   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-didymos-asteroid-in-eclipse",
-   "date": "2026-11-23T14:10:46.000Z",
-   "image": "https://media.esa.int/global/public/common/misc/2026/11/402718/image-thumb__402718__fit_large/9af921b0-62dc-45f0-8de7-2615a6beddc4-4-5005-c-2-crop.5aad3c61.webp",
-   "tags": [],
-   "category": "esplorazione",
-   "placeId": "hera"
   }
  ]
 }
