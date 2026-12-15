@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T03:02:10.648Z",
+ "generated": "2026-12-15T23:34:50.069Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,181 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-1yZWxvY2F0aW9uLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+   "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different…",
+   "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+   "date": "2026-12-15T18:21:41.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg?w=1280",
+   "tags": [
+    "Humans in Space",
+    "International Space Station (ISS)"
+   ],
+   "category": "stazioni",
+   "placeId": "iss"
+  },
+  {
+   "id": "astrospace-12b2xvLXVtYW5vLw",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Approvate le risoluzioni dell’ESA: iniziano i lavori per un mezzo europeo per astronauti",
+   "summary": "Martedì 15 dicembre, a Roma, i ministri degli Stati membri dell’ESA hanno adottato la risoluzione Boosting European Space Exploration. Con questo testo l’Agenzia riceve il mandato di preparare un sistema…",
+   "url": "https://www.astrospace.it/2026/12/15/esa-ministeriale-roma-risoluzione-volo-umano/",
+   "date": "2026-12-15T16:42:41.000Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solar_System_true_color.jpg",
+   "tags": [
+    "ESA",
+    "Ariane 6",
+    "Consiglio Ministeriale",
+    "Europa",
+    "Josef Aschbacher",
+    "Lunar Gateway",
+    "Orion",
+    "Spazio Europeo"
+   ],
+   "category": "stazioni",
+   "placeId": "kourou"
+  },
+  {
+   "id": "nasa-YXNhLWtlbm5lZHkv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Great Egret at NASA Kennedy",
+   "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of…",
+   "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+   "date": "2026-12-15T16:32:13.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg?w=2048",
+   "tags": [
+    "Earth",
+    "Kennedy Space Center"
+   ],
+   "category": "altro",
+   "placeId": "lc39a"
+  },
+  {
+   "id": "nasa-lzdGVtcy1lZGdlLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+   "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system…",
+   "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+   "date": "2026-12-15T14:49:30.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=150&h=150&fit=clip",
+   "tags": [],
+   "category": "altro",
+   "placeId": null
+  },
+  {
+   "id": "nasa-ci1mb3JtYXRpb24v",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Hubble Reveals the Darker Side of Star Formation",
+   "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
+   "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+   "date": "2026-12-15T13:25:33.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/nebulae/absorption/Hubble_NorthernCoalsack_potm2612a.jpg?w=2048&h=2048&fit=clip",
+   "tags": [
+    "Absorption / Dark Nebulae",
+    "Astrophysics",
+    "Astrophysics Division",
+    "Goddard Space Flight Center",
+    "Hubble Space Telescope",
+    "Nebulae",
+    "The Universe"
+   ],
+   "category": "scienza",
+   "placeId": "hubble"
+  },
+  {
+   "id": "astrospace-yYWRhci1pcmlkZS8",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Fissato per il 23 dicembre il lancio dei satelliti Nimbus SAR della costellazione IRIDE",
+   "summary": "Avio ha fissato la data del lancio dei primi sei satelliti radar della costellazione italiana IRIDE. Partiranno mercoledì 23 dicembre alle 10:44 (ora italiana) con un razzo Vega-C dallo spazioporto…",
+   "url": "https://www.astrospace.it/2026/12/15/vega-c-vv31-satelliti-radar-iride/",
+   "date": "2026-12-15T10:02:25.000Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solar_System_true_color.jpg",
+   "tags": [
+    "ASI",
+    "ESA",
+    "Prossimo lancio",
+    "Satelliti",
+    "Spazio Italiano",
+    "Asi",
+    "Avio",
+    "IRIDE"
+   ],
+   "category": "lancio",
+   "placeId": "kourou"
+  },
+  {
+   "id": "astrospace-pdGUtZXF1YXR5cy8",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Rocket Lab costruirà 160 bus satellitari Flatellite per la costellazione direct-to-device di Equatys",
+   "summary": "Rocket Lab ha ricevuto da Viasat un contratto da 591 milioni di dollari per progettare e costruire 160 bus satellitari per la costellazione di Equatys, la società fondata da Viasat…",
+   "url": "https://www.astrospace.it/2026/12/15/rocket-lab-160-flatellite-equatys/",
+   "date": "2026-12-15T08:39:29.000Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solar_System_true_color.jpg",
+   "tags": [
+    "Rocket Lab",
+    "Satelliti",
+    "Space economy",
+    "Costellazione",
+    "Direct To Device",
+    "Equatys",
+    "Flatellite",
+    "satelliti"
+   ],
+   "category": "lancio",
+   "placeId": null
+  },
+  {
+   "id": "nasa-90YXRpbmctc3VuLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+   "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+   "date": "2026-12-15T05:05:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg?w=2048&h=2048&fit=clip",
+   "tags": [
+    "APOD"
+   ],
+   "category": "scienza",
+   "placeId": "sun"
+  },
+  {
+   "id": "nasa-xha2UtbWFnYWRpLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Many Shades of Lake Magadi",
+   "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+   "date": "2026-12-15T05:01:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli_20261119.jpg",
+   "tags": [
+    "Earth Observatory",
+    "Landsat 8 / LDCM (Landsat Data Continuity Mission)",
+    "Landsat 9",
+    "Surface Water",
+    "Water Blooms"
+   ],
+   "category": "altro",
+   "placeId": null
+  },
   {
    "id": "nasa-aW5lci1sYXVuY2gv",
    "source": "nasa",
@@ -202,41 +377,6 @@
    "placeId": null
   },
   {
-   "id": "nasa-N0YWwtd2F0ZXJzLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Record Heat in California’s Coastal Waters",
-   "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-   "date": "2026-12-14T05:01:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california’s-coastal-waters/marineheatwave_mur_20261209.jpg?w=1439&h=1730&fit=clip",
-   "tags": [
-    "Earth Observatory",
-    "El Niño - Southern Oscillation",
-    "Ocean Temperature"
-   ],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "nasa-lnbmluZy15ZWFyLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-   "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of…",
-   "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-   "date": "2026-12-13T16:59:26.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg?w=2048",
-   "tags": [
-    "Artemis Accords",
-    "Office of International and Interagency Relations (OIIR)"
-   ],
-   "category": "esplorazione",
-   "placeId": null
-  },
-  {
    "id": "astrospace-YW5lLTYtaXJpczIv",
    "source": "astrospace",
    "sourceName": "Astrospace",
@@ -302,71 +442,6 @@
    ],
    "category": "lancio",
    "placeId": "lc39a"
-  },
-  {
-   "id": "nasa-LXRlbGVzY29wZXMv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-   "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-   "date": "2026-12-13T05:05:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg?w=1242&h=1280&fit=clip",
-   "tags": [
-    "APOD"
-   ],
-   "category": "scienza",
-   "placeId": null
-  },
-  {
-   "id": "nasa-0aG9ucy1icm9vZC8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-   "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-   "date": "2026-12-12T05:05:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590&h=1077&fit=clip",
-   "tags": [
-    "APOD"
-   ],
-   "category": "scienza",
-   "placeId": null
-  },
-  {
-   "id": "nasa-5lbC1nYWxsZXJ5Lw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Historical Wind Tunnel Gallery",
-   "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel…",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-   "date": "2026-12-11T19:22:28.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg?w=1440",
-   "tags": [
-    "Beginners Guide to Aeronautics"
-   ],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "nasa-qZWN0LW1vdGlvbi8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Basic Object Motion",
-   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to…",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-   "date": "2026-12-11T17:05:34.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg?w=701",
-   "tags": [
-    "Beginners Guide to Aeronautics",
-    "Aeronautics STEM"
-   ],
-   "category": "altro",
-   "placeId": null
   },
   {
    "id": "esa-luLWFsaWdubWVudA",
@@ -923,29 +998,6 @@
    "placeId": "asi-roma"
   },
   {
-   "id": "astrospace-LWFtYXpvbi1sZW8v",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Amazon ha acquistato altri 120 lanci del New Glenn per la seconda generazione di Amazon Leo",
-   "summary": "Amazon ha acquistato da Blue Origin altri 120 lanci del razzo New Glenn per la sua costellazione Amazon Leo. I lanci inizieranno nel 2029 e porteranno in orbita i satelliti…",
-   "url": "https://www.astrospace.it/2026/12/03/amazon-ha-acquistato-altri-120-lanci-del-new-glenn-per-la-seconda-generazione-di-amazon-leo/",
-   "date": "2026-12-03T11:49:35.000Z",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png",
-   "tags": [
-    "Blue Origin",
-    "Satelliti",
-    "Amazon",
-    "amazon leo",
-    "Costellazione",
-    "lanci",
-    "New Glenn",
-    "satelliti"
-   ],
-   "category": "lancio",
-   "placeId": null
-  },
-  {
    "id": "esa-uZXRpYy1zdG9ybXM",
    "source": "esa",
    "sourceName": "ESA",
@@ -958,51 +1010,6 @@
    "tags": [],
    "category": "altro",
    "placeId": null
-  },
-  {
-   "id": "astrospace-8taW4tb3JiaXRhLw",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Cisco e Thales Alenia Space collaboreranno per un’infrastruttura europea di calcolo in orbita",
-   "summary": "Cisco e Thales Alenia Space hanno annunciato il 2 dicembre una collaborazione per sviluppare un’infrastruttura di calcolo in orbita, la prima di questo tipo in Europa. Il progetto prevede di…",
-   "url": "https://www.astrospace.it/2026/12/02/cisco-e-thales-alenia-space-collaboreranno-per-uninfrastruttura-europea-di-calcolo-in-orbita/",
-   "date": "2026-12-02T13:45:31.000Z",
-   "image": "https://okapiorbits.space/wp-content/uploads/2018/05/31100433_135902750597095_9112045475225141248_o-e1568207524271.jpg",
-   "tags": [
-    "Satelliti",
-    "Space economy",
-    "Cisco",
-    "Data center",
-    "Intelligenza artificiale",
-    "Space Economy",
-    "Thales Alenia Space"
-   ],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "astrospace-0dGktY2VsZXN0aS8",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "L’ESA ha pubblicato il più grande rilascio di dati finora della missione Gaia. Contiene 2.8 miliardi di oggetti celesti",
-   "summary": "L’ESA ha pubblicato oggi il quarto rilascio dei dati della missione Gaia, il Data Release 4 (DR4). È il più grande catalogo mai prodotto dalla missione che, per oltre dieci…",
-   "url": "https://www.astrospace.it/2026/12/02/lesa-ha-pubblicato-il-piu-grande-rilascio-di-dati-finora-della-missione-gaia-contiene-2-8-miliardi-di-oggetti-celesti/",
-   "date": "2026-12-02T09:04:20.000Z",
-   "image": "https://www.astrospace.it/wp-content/uploads/2026/12/LR_GAIA_Infographic_2026-1024x576.jpeg",
-   "tags": [
-    "Astronomia e astrofisica",
-    "ESA",
-    "Scienza",
-    "astrometria",
-    "catalogo",
-    "data release",
-    "Gaia",
-    "Stelle"
-   ],
-   "category": "industria",
-   "placeId": "gaia"
   },
   {
    "id": "esa-5LWFuZC1iZXlvbmQ",
