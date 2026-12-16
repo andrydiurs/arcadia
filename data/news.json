@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T10:41:28.855Z",
+ "generated": "2026-12-16T20:06:53.223Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,134 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-tc2F0ZWxsaXRlcy8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+   "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA…",
+   "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+   "date": "2026-12-16T18:53:01.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg?w=150&h=150&fit=clip",
+   "tags": [],
+   "category": "altro",
+   "placeId": null
+  },
+  {
+   "id": "nasa-tYS1kaXN0YW5jZS8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "OSIRIS-APEX Sees Earth from a Distance",
+   "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the…",
+   "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+   "date": "2026-12-16T16:45:01.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=2048",
+   "tags": [
+    "Earth",
+    "OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification, and Security – Apophis Explorer)"
+   ],
+   "category": "esplorazione",
+   "placeId": "osiris-apex"
+  },
+  {
+   "id": "nasa-13b3JsZC1odW50Lw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+   "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound…",
+   "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+   "date": "2026-12-16T16:00:54.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_DoubleExposure_2.png?w=2048&h=1944&fit=clip",
+   "tags": [],
+   "category": "scienza",
+   "placeId": null
+  },
+  {
+   "id": "nasa-taWNhaC1qb25lcy8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+   "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he…",
+   "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+   "date": "2026-12-16T13:16:11.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/s26-015-micah-jones.jpg?w=2048",
+   "tags": [
+    "Stennis Space Center"
+   ],
+   "category": "industria",
+   "placeId": null
+  },
+  {
+   "id": "nasa-sb2Rpbmctc3Rhci8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s Hubble Catches an Exploding Star",
+   "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+   "date": "2026-12-16T13:06:22.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg?w=512&h=452&fit=clip",
+   "tags": [
+    "Astrophysics",
+    "Astrophysics Division",
+    "Galaxies",
+    "Goddard Space Flight Center",
+    "Hubble Space Telescope",
+    "Spiral Galaxies",
+    "Stars",
+    "Supernovae"
+   ],
+   "category": "scienza",
+   "placeId": "hubble"
+  },
+  {
+   "id": "astrospace-JhLXNvbm8tNDkwLw",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "LIGO, Virgo e KAGRA aggiungono 100 nuovi eventi di onde gravitazionali al catalogo: in totale ora sono 490",
+   "summary": "La collaborazione LIGO-Virgo-KAGRA (LVK) ha pubblicato oggi il catalogo GWTC-6.0, l’analisi completa dei dati della quarta campagna osservativa dei suoi rivelatori di onde gravitazionali, chiamata O4. I risultati aggiungono 100…",
+   "url": "https://www.astrospace.it/2026/12/16/ligo-virgo-e-kagra-aggiungono-100-nuovi-eventi-di-onde-gravitazionali-al-catalogo-in-totale-ora-sono-490/",
+   "date": "2026-12-16T12:51:04.000Z",
+   "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/GWTC6-EPO-landscape-scaled.jpg",
+   "tags": [
+    "Astronomia e astrofisica",
+    "Scienza",
+    "KAGRA",
+    "LIGO",
+    "Onde gravitazionali",
+    "Virgo"
+   ],
+   "category": "scienza",
+   "placeId": null
+  },
+  {
+   "id": "astrospace-YS1hc3Rlcm9pZGkv",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "È stato inaugurato ufficialmente l’Osservatorio Vera C. Rubin, che ha già scoperto quasi 50 mila asteroidi",
+   "summary": "Il Vera C. Rubin Observatory è stato inaugurato ufficialmente in Cile. La cerimonia si è svolta venerdì 11 dicembre sul Cerro Pachón, nella regione di Coquimbo, dove si trova il…",
+   "url": "https://www.astrospace.it/2026/12/16/e-stato-inaugurato-ufficialmente-losservatorio-vera-c-rubin-che-ha-gia-scoperto-quasi-50-mila-asteroidi/",
+   "date": "2026-12-16T12:10:20.000Z",
+   "image": "https://storage.noirlab.edu/media/archives/images/screen/noirlab2631c.jpg",
+   "tags": [
+    "Astronomia e astrofisica",
+    "Scienza",
+    "asteroidi",
+    "campo profondo",
+    "inaugurazione",
+    "osservatorio",
+    "Rubin",
+    "Vera C. Rubin Observatory"
+   ],
+   "category": "scienza",
+   "placeId": null
+  },
   {
    "id": "astrospace-JhbmdpYW5vLWwyLw",
    "source": "astrospace",
@@ -102,7 +230,10 @@
    "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
    "date": "2026-12-16T05:01:00.000Z",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg?w=2048&h=1600&fit=clip",
-   "tags": [],
+   "tags": [
+    "Aqua",
+    "Earth Observatory"
+   ],
    "category": "altro",
    "placeId": null
   },
@@ -196,42 +327,6 @@
    "placeId": null
   },
   {
-   "id": "nasa-lzdGVtcy1lZGdlLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-   "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system…",
-   "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-   "date": "2026-12-15T14:49:30.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=150&h=150&fit=clip",
-   "tags": [],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "nasa-ci1mb3JtYXRpb24v",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Hubble Reveals the Darker Side of Star Formation",
-   "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
-   "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
-   "date": "2026-12-15T13:25:33.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/nebulae/absorption/Hubble_NorthernCoalsack_potm2612a.jpg?w=2048&h=2048&fit=clip",
-   "tags": [
-    "Absorption / Dark Nebulae",
-    "Astrophysics",
-    "Astrophysics Division",
-    "Goddard Space Flight Center",
-    "Hubble Space Telescope",
-    "Nebulae",
-    "The Universe"
-   ],
-   "category": "scienza",
-   "placeId": "hubble"
-  },
-  {
    "id": "astrospace-yYWRhci1pcmlkZS8",
    "source": "astrospace",
    "sourceName": "Astrospace",
@@ -276,60 +371,6 @@
    ],
    "category": "lancio",
    "placeId": null
-  },
-  {
-   "id": "nasa-90YXRpbmctc3VuLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
-   "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
-   "date": "2026-12-15T05:05:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg?w=2048&h=2048&fit=clip",
-   "tags": [
-    "APOD"
-   ],
-   "category": "scienza",
-   "placeId": "sun"
-  },
-  {
-   "id": "nasa-xha2UtbWFnYWRpLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Many Shades of Lake Magadi",
-   "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-   "date": "2026-12-15T05:01:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli_20261119.jpg",
-   "tags": [
-    "Earth Observatory",
-    "Landsat 8 / LDCM (Landsat Data Continuity Mission)",
-    "Landsat 9",
-    "Surface Water",
-    "Water Blooms"
-   ],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "nasa-aW5lci1sYXVuY2gv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Invites Media to Boeing’s Starliner Launch",
-   "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called…",
-   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-   "date": "2026-12-14T21:57:22.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/starliner-media-accreditation-advisory-dec-12.jpg?w=2048",
-   "tags": [
-    "International Space Station (ISS)",
-    "Kennedy Space Center",
-    "Missions"
-   ],
-   "category": "lancio",
-   "placeId": "iss"
   },
   {
    "id": "astrospace-RpLXN0YXJzaGlwLw",
@@ -928,52 +969,6 @@
    ],
    "category": "lancio",
    "placeId": "starbase"
-  },
-  {
-   "id": "astrospace-LWthbW9vYWxld2Ev",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "La sonda cinese Tianwen-2 ha raccolto i primi campioni dall’asteroide Kamo’oalewa",
-   "summary": "La sonda cinese Tianwen-2 ha raccolto i primi campioni dalla superficie dell’asteroide Kamo’oalewa. Il contatto con la superficie è avvenuto alle 4:59 italiane di sabato 5 dicembre. La conferma è…",
-   "url": "https://www.astrospace.it/2026/12/05/la-sonda-cinese-tianwen-2-ha-raccolto-i-primi-campioni-dallasteroide-kamooalewa/",
-   "date": "2026-12-05T11:17:15.000Z",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f440.png",
-   "tags": [
-    "Cina",
-    "Esplorazione spaziale",
-    "Scienza",
-    "Sistema solare",
-    "Asteroide",
-    "Kamo'oalewa",
-    "raccolta campioni",
-    "sample return"
-   ],
-   "category": "esplorazione",
-   "placeId": "tianwen2"
-  },
-  {
-   "id": "astrospace-YW5vLWV1cm9wZW8v",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "A Roma l’ESA chiederà di spostare 260 milioni di euro sul volo umano europeo e sulla Luna",
-   "summary": "Martedì 15 dicembre l’ESA chiederà ai propri Stati membri di spostare 260 milioni di euro di fondi per l’esplorazione su tre nuove iniziative: un sistema europeo per il volo umano…",
-   "url": "https://www.astrospace.it/2026/12/04/esa-260-milioni-volo-umano-europeo/",
-   "date": "2026-12-04T15:06:45.000Z",
-   "image": "https://okapiorbits.space/wp-content/uploads/2018/05/31100433_135902750597095_9112045475225141248_o-e1568207524271.jpg",
-   "tags": [
-    "ESA",
-    "Ariane 6",
-    "Consiglio Ministeriale",
-    "Europa",
-    "iSpace",
-    "Lunar Gateway",
-    "Mars sample return",
-    "Orion"
-   ],
-   "category": "esplorazione",
-   "placeId": "moon"
   },
   {
    "id": "esa-LTEwLWRlY2VtYmVy",
