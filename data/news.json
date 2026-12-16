@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T23:34:50.069Z",
+ "generated": "2026-12-16T10:41:28.855Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,97 @@
   }
  ],
  "items": [
+  {
+   "id": "astrospace-JhbmdpYW5vLWwyLw",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Il telescopio spaziale Nancy Grace Roman è arrivato a destinazione attorno al punto lagrangiano L2",
+   "summary": "Il telescopio spaziale Nancy Grace Roman della NASA è arrivato nella sua orbita operativa attorno al punto lagrangiano L2 del sistema Sole-Terra, a circa 1.5 milioni di km dalla Terra.…",
+   "url": "https://www.astrospace.it/2026/12/16/il-telescopio-spaziale-nancy-grace-roman-e-arrivato-a-destinazione-attorno-al-punto-lagrangiano-l2/",
+   "date": "2026-12-16T10:12:14.000Z",
+   "image": "https://www.astrospace.it/wp-content/uploads/2026/12/2000x1244-1024x637.jpeg",
+   "tags": [
+    "Astronomia e astrofisica",
+    "NASA",
+    "Scienza",
+    "L2",
+    "Nasa",
+    "Roman",
+    "Telescopio spaziale"
+   ],
+   "category": "scienza",
+   "placeId": "roman"
+  },
+  {
+   "id": "astrospace-LWVxdWlwYWdnaW8v",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "La capsula Starliner di Boeing tornerà a volare a gennaio 2027, senza equipaggio",
+   "summary": "La NASA si sta preparando a lanciare la capsula Starliner di Boeing per una missione senza equipaggio, che secondo quanto annunciato il 14 dicembre dovrebbe partire a gennaio 2027. Sarebbe…",
+   "url": "https://www.astrospace.it/2026/12/16/la-capsula-starliner-di-boeing-tornera-a-volare-a-gennaio-2027-senza-equipaggio/",
+   "date": "2026-12-16T07:55:23.000Z",
+   "image": "https://pbs.twimg.com/media/HZhuA8kX0AAPZzs?format=jpg&name=large",
+   "tags": [
+    "Boeing",
+    "Esplorazione spaziale",
+    "ISS",
+    "NASA",
+    "Nasa",
+    "Starliner"
+   ],
+   "category": "stazioni",
+   "placeId": "iss"
+  },
+  {
+   "id": "nasa-FnbGUtbmVidWxhLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+   "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+   "date": "2026-12-16T05:05:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=2042&h=2048&fit=clip",
+   "tags": [
+    "APOD"
+   ],
+   "category": "scienza",
+   "placeId": null
+  },
+  {
+   "id": "nasa-VuamFiLWZpcmVzLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Aqua Satellite Eyes Punjab Fires",
+   "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+   "date": "2026-12-16T05:01:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg?w=2048&h=1600&fit=clip",
+   "tags": [],
+   "category": "altro",
+   "placeId": null
+  },
+  {
+   "id": "nasa-FuZC1tZW50b3JzLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+   "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and Inspiring…",
+   "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+   "date": "2026-12-16T00:30:35.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/img-5127.jpeg?w=1536",
+   "tags": [
+    "Johnson Space Center",
+    "Internships",
+    "STEM Engagement at NASA"
+   ],
+   "category": "altro",
+   "placeId": "jsc"
+  },
   {
    "id": "nasa-1yZWxvY2F0aW9uLw",
    "source": "nasa",
@@ -89,6 +180,20 @@
    ],
    "category": "altro",
    "placeId": "lc39a"
+  },
+  {
+   "id": "esa-tZXhwbG9yYXRpb24",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "ESA Member States make historic decision for Europe’s future in space exploration",
+   "summary": "Meeting in Rome on 15 December, ESA Member States have taken important steps towards developing a European capability to transport astronauts into space, strengthening Europe’s presence on the Moon and preparing a sustained robotic exploration of Mars.",
+   "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+   "date": "2026-12-15T16:00:00.000Z",
+   "image": "https://media.esa.int/global/public/common/image/2026/12/403126/image-thumb__403126__fit_large/103171.f1d359a6.webp",
+   "tags": [],
+   "category": "esplorazione",
+   "placeId": null
   },
   {
    "id": "nasa-lzdGVtcy1lZGdlLw",
@@ -248,45 +353,6 @@
    "placeId": "starbase"
   },
   {
-   "id": "nasa-1kaXJlY3Rpb25zLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Cyclones Spinning in Opposite Directions",
-   "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned…",
-   "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-   "date": "2026-12-14T19:08:48.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg?w=2048",
-   "tags": [
-    "Earth",
-    "Extreme Weather Events"
-   ],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "nasa-ktY2hhbGxlbmdlLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Data to Discovery Challenge",
-   "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
-   "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-   "date": "2026-12-14T14:44:48.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2022/12/iss066e084304_advanced-plant-habitat.jpg?w=2048",
-   "tags": [
-    "Prizes, Challenges, and Crowdsourcing Program",
-    "Center of Excellence for Collaborative Innovation (CoECI)",
-    "CoECI News",
-    "Get Involved",
-    "Open Science Data Repository (OSDR)",
-    "Opportunities to Contribute to NASA Missions & Get Involved",
-    "Prizes, Challenges, & Crowdsourcing News"
-   ],
-   "category": "scienza",
-   "placeId": null
-  },
-  {
    "id": "esa-ZHltb3MtcGFyZW50",
    "source": "esa",
    "sourceName": "ESA",
@@ -359,22 +425,6 @@
    ],
    "category": "altro",
    "placeId": "kourou"
-  },
-  {
-   "id": "nasa-d1bGwtbmVidWxhLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-   "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-   "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-   "date": "2026-12-14T05:05:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
-   "tags": [
-    "APOD"
-   ],
-   "category": "scienza",
-   "placeId": null
   },
   {
    "id": "astrospace-YW5lLTYtaXJpczIv",
@@ -940,27 +990,6 @@
    "placeId": "bepicolombo"
   },
   {
-   "id": "astrospace-pLXNhdGVsbGl0aS8",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "I dati della missione Swarm dell’ESA hanno mostrato i diversi effetti delle tempeste geomagnetiche sui satelliti",
-   "summary": "Non tutte le tempeste geomagnetiche hanno lo stesso effetto sui satelliti in orbita bassa. Lo mostra uno studio dell’Università di Oulu, in Finlandia, e dell’ESA, che ha analizzato 278 tempeste…",
-   "url": "https://www.astrospace.it/2026/12/03/i-dati-della-missione-swarm-dellesa-hanno-mostrato-i-diversi-effetti-delle-tempeste-geomagnetiche-sui-satelliti/",
-   "date": "2026-12-03T17:27:33.000Z",
-   "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/02/swarm_constellation/9948037-2-eng-GB/90746/image-thumb__90746__fit_medium/Swarm_constellation@2x.f0ae95d5.webp",
-   "tags": [
-    "ESA",
-    "Scienza",
-    "Meteo spaziale",
-    "Sole",
-    "swarm",
-    "tempesta geomagnetica"
-   ],
-   "category": "altro",
-   "placeId": null
-  },
-  {
    "id": "esa-1kaW1vcnBob3MtMg",
    "source": "esa",
    "sourceName": "ESA",
@@ -973,29 +1002,6 @@
    "tags": [],
    "category": "esplorazione",
    "placeId": "hera"
-  },
-  {
-   "id": "astrospace-ktb3BlcmF0aXZpLw",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Altri sei satelliti HEO della costellazione italiana IRIDE sono diventati operativi",
-   "summary": "Altri sei satelliti della costellazione HEO, una delle costellazioni di satelliti che compongono il programma italiano di osservazione della Terra IRIDE, sono entrati in servizio. L’Agenzia Spaziale Italiana (ASI) ha…",
-   "url": "https://www.astrospace.it/2026/12/03/altri-sei-satelliti-heo-della-costellazione-italiana-iride-sono-diventati-operativi/",
-   "date": "2026-12-03T12:00:10.000Z",
-   "image": "https://okapiorbits.space/wp-content/uploads/2018/05/31100433_135902750597095_9112045475225141248_o-e1568207524271.jpg",
-   "tags": [
-    "ASI",
-    "Satelliti",
-    "Spazio Italiano",
-    "Asi",
-    "Costellazione",
-    "heo",
-    "IRIDE",
-    "satelliti"
-   ],
-   "category": "altro",
-   "placeId": "asi-roma"
   },
   {
    "id": "esa-uZXRpYy1zdG9ybXM",
@@ -1080,20 +1086,6 @@
    "tags": [],
    "category": "esplorazione",
    "placeId": "hera"
-  },
-  {
-   "id": "esa-aWxsaW9uLXllYXJz",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Euclid breaks own quasar record by 40 million years",
-   "summary": "The European Space Agency’s Euclid space telescope has discovered the most distant quasar to date: a rare 360 million-sun-mass galactic core seen just 630 million years after the Big Bang. The discovery breaks Euclid’s own previous record, announced only a…",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years",
-   "date": "2026-11-24T08:00:00.000Z",
-   "image": "https://media.esa.int/global/public/common/image/2026/11/402420/image-thumb__402420__fit_large/j1504-6252-euclid-press-master-16bit-jpg.bfc2f054.webp",
-   "tags": [],
-   "category": "scienza",
-   "placeId": "euclid"
   }
  ]
 }
