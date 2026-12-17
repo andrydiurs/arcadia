@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T07:40:07.088Z",
+ "generated": "2026-12-17T14:46:27.596Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,126 @@
   }
  ],
  "items": [
+  {
+   "id": "esa-uY2lsLW1lZXRpbmc",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Key outcomes of the 353rd ESA Council meeting",
+   "summary": "ESA Member States reviewed the successful outcome of the Intermediate Ministerial Meeting (IMM26) on space exploration, adopted the agency’s €7.9 billion budgets for 2027 and advanced international cooperation through a series of agreements.",
+   "url": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting",
+   "date": "2026-12-17T13:15:00.000Z",
+   "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2016/11/europe_seen_by_ers_satellite/16486928-1-eng-GB/192835/image-thumb__192835__fit_large/Europe_seen_by_ERS_satellite.55367fc0.webp",
+   "tags": [],
+   "category": "altro",
+   "placeId": null
+  },
+  {
+   "id": "astrospace-LW5lbGxhcnRpY28v",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Thales Alenia Space costruirà per l’ESA HERAS, un sistema per comunicazioni sicure nell’Artico",
+   "summary": "Thales Alenia Space ha firmato con l’ESA un contratto per lo studio preliminare del progetto HERAS (High-altitude Elliptical Resilient Access satellite System), un sistema satellitare per comunicazioni sicure e resistenti…",
+   "url": "https://www.astrospace.it/2026/12/17/thales-alenia-space-costruira-per-lesa-heras-un-sistema-per-comunicazioni-sicure-nellartico/",
+   "date": "2026-12-17T11:38:20.000Z",
+   "image": "https://www.astrospace.it/wp-content/uploads/2026/12/render_orizzontale_v3-scaled.jpg",
+   "tags": [
+    "ASI",
+    "ESA",
+    "Satelliti",
+    "Spazio Italiano",
+    "Artico",
+    "Asi",
+    "HERAS",
+    "telecomunicazioni"
+   ],
+   "category": "altro",
+   "placeId": "asi-roma"
+  },
+  {
+   "id": "astrospace-9uZS1za3lmYWxsLw",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Completati i primi test in galleria del vento per i rotori degli elicotteri marziani della missione SkyFall",
+   "summary": "La missione SkyFall della NASA, che porterà tre elicotteri su Marte, è stata sottoposta alla prima serie di test dei rotori in galleria del vento. I test si sono svolti…",
+   "url": "https://www.astrospace.it/2026/12/17/completati-i-primi-test-in-galleria-del-vento-per-i-rotori-degli-elicotteri-marziani-della-missione-skyfall/",
+   "date": "2026-12-17T10:53:05.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/skyfall/Rotor%20Test.png?w=1280&h=853&fit=clip",
+   "tags": [
+    "Esplorazione spaziale",
+    "NASA",
+    "Scienza",
+    "Sistema solare",
+    "Droni",
+    "elicotteri",
+    "JPL",
+    "Marte"
+   ],
+   "category": "esplorazione",
+   "placeId": "mars"
+  },
+  {
+   "id": "esa-ldC1pbi1tb3Rpb24",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Hera closes in on worldlet in motion",
+   "summary": "The European Space Agency’s Hera mission for planetary defence has moved closer to its target asteroids, providing the most detailed view yet of Didymos and Dimorphos.",
+   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
+   "date": "2026-12-17T10:47:07.000Z",
+   "image": "https://media.esa.int/global/public/common/misc/2026/12/403187/image-thumb__403187__fit_large/ds9-dec17.eeb1abdb.webp",
+   "tags": [],
+   "category": "esplorazione",
+   "placeId": "hera"
+  },
+  {
+   "id": "astrospace-iZXBpY29sb21iby8",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Anche lo scudo solare MOSIF si è separato dall’orbiter MPO di BepiColombo",
+   "summary": "Lo scudo solare MOSIF si è separato con successo dal Mercury Planetary Orbiter (MPO), il modulo europeo della missione BepiColombo. La separazione è avvenuta nella serata del 16 dicembre, in…",
+   "url": "https://www.astrospace.it/2026/12/17/anche-lo-scudo-solare-mosif-si-e-separato-dallorbiter-mpo-di-bepicolombo/",
+   "date": "2026-12-17T10:15:53.000Z",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f389.png",
+   "tags": [
+    "Astronomia e astrofisica",
+    "ESA",
+    "Esplorazione spaziale",
+    "Scienza",
+    "Sistema solare",
+    "BepiColombo",
+    "Mercurio",
+    "MOSIF"
+   ],
+   "category": "esplorazione",
+   "placeId": "bepicolombo"
+  },
+  {
+   "id": "astrospace-aW8taXRhbGlhbm8v",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Ecco “La Guida completa allo spazio italiano”",
+   "summary": "La sera del 15 dicembre 1964, da una base di lancio negli Stati Uniti, partiva il San Marco 1, il primo satellite italiano. Sono passati ormai 62 anni da quel…",
+   "url": "https://www.astrospace.it/2026/12/17/ecco-la-guida-completa-allo-spazio-italiano/",
+   "date": "2026-12-17T10:01:55.000Z",
+   "image": "https://www.astrospace.it/wp-content/uploads/2026/12/Screenshot-2026-12-17-alle-10.41.56-scaled.png",
+   "tags": [
+    "ASI",
+    "Esplorazione spaziale",
+    "Libri",
+    "Spazio Italiano",
+    "Asi",
+    "Italia",
+    "Le Guide",
+    "Le guide di Astrospace"
+   ],
+   "category": "lancio",
+   "placeId": "asi-roma"
+  },
   {
    "id": "nasa-hbG51dC10cmVlcy8",
    "source": "nasa",
@@ -840,29 +960,6 @@
    "placeId": "jezero"
   },
   {
-   "id": "astrospace-LXN1bGxhLWx1bmEv",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Italia e Stati Uniti firmano un accordo per sviluppo e utilizzo di MPH, la prima casa degli astronauti sulla Luna",
-   "summary": "L’Agenzia Spaziale Italiana (ASI) e la NASA hanno firmato l’accordo che definisce sviluppo e utilizzo del Multi-Purpose Habitation (MPH), il modulo abitativo pressurizzato che l’Italia costruirà per la superficie lunare.…",
-   "url": "https://www.astrospace.it/2026/12/09/italia-e-stati-uniti-firmano-un-accordo-per-sviluppo-e-utilizzo-di-mph-la-prima-casa-degli-astronauti-sulla-luna/",
-   "date": "2026-12-09T06:40:41.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-italy-moon-base-signing-dec-8.jpg",
-   "tags": [
-    "ASI",
-    "Esplorazione spaziale",
-    "Luna",
-    "NASA",
-    "Spazio Italiano",
-    "Asi",
-    "Italia",
-    "MPH"
-   ],
-   "category": "esplorazione",
-   "placeId": "moon"
-  },
-  {
    "id": "esa-8tZmx5LWl0c2VsZg",
    "source": "esa",
    "sourceName": "ESA",
@@ -877,27 +974,6 @@
    "placeId": "hera"
   },
   {
-   "id": "astrospace-Y2NlZGVyYS1vcmEv",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "SpaceX inizia il trasporto di Super Heavy in Florida. Ecco cosa succederà ora",
-   "summary": "L’8 dicembre è iniziato il viaggio del primo Super Heavy diretto in Florida. Si tratta del Booster 24 che, insieme alla Ship 44, formerà la prima Starship a partire dal…",
-   "url": "https://www.astrospace.it/2026/12/08/spacex-inizia-il-trasporto-di-super-heavy-in-florida-ecco-cosa-succedera-ora/",
-   "date": "2026-12-08T09:49:30.000Z",
-   "image": "https://www.astrospace.it/wp-content/uploads/2024/11/Sombrero-galaxy-James-Webb.png",
-   "tags": [
-    "Space economy",
-    "SpaceX",
-    "39a",
-    "Florida",
-    "Starship",
-    "Super Heavy"
-   ],
-   "category": "starship",
-   "placeId": null
-  },
-  {
    "id": "esa-vcGUtdW52ZWlsZWQ",
    "source": "esa",
    "sourceName": "ESA",
@@ -910,52 +986,6 @@
    "tags": [],
    "category": "scienza",
    "placeId": "roman"
-  },
-  {
-   "id": "astrospace-BlLXNwaWVnYXRlLw",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Ecco le prime, straordinarie immagini del Nancy Grace Roman Space Telescope, spiegate!",
-   "summary": "La NASA ha presentato le prime sette immagini del Nancy Grace Roman Space Telescope, il nuovo grande telescopio spaziale dell’agenzia. Sono state mostrate lunedì 7 dicembre alle 21:30 italiane, durante…",
-   "url": "https://www.astrospace.it/2026/12/07/ecco-le-prime-straordinarie-immagini-del-nancy-grace-roman-space-telescope-spiegate/",
-   "date": "2026-12-07T22:05:04.000Z",
-   "image": "https://assets.science.nasa.gov/content/dam/science/missions/rst/releases/2026/12/STScI-01M9127D0NP9VQR3GVYXKY7AYM.jpg",
-   "tags": [
-    "Astronomia e astrofisica",
-    "NASA",
-    "Scienza",
-    "immagini",
-    "Nancy Grace Roman Space Telescope",
-    "Nasa",
-    "Roman",
-    "Telescopio spaziale"
-   ],
-   "category": "scienza",
-   "placeId": "roman"
-  },
-  {
-   "id": "astrospace-RpLXN0YXJzaGlwLw",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Verso il primo lancio dalla Florida. I progressi di Starship",
-   "summary": "Il 14 novembre abbiamo assistito, per la prima volta, alla spettacolare cattura al volo della Ship 42. Dopo 15 voli di test, SpaceX è riuscita finalmente a dimostrare che recuperare…",
-   "url": "https://www.astrospace.it/2026/12/05/verso-il-primo-lancio-dalla-florida-i-progressi-di-starship/",
-   "date": "2026-12-05T16:06:39.000Z",
-   "image": null,
-   "tags": [
-    "I progressi di Starship",
-    "Rubriche",
-    "SpaceX",
-    "cattura",
-    "Florida",
-    "Starbase",
-    "Starship",
-    "volo 16"
-   ],
-   "category": "lancio",
-   "placeId": "starbase"
   },
   {
    "id": "esa-LTEwLWRlY2VtYmVy",
@@ -1040,34 +1070,6 @@
    "tags": [],
    "category": "altro",
    "placeId": null
-  },
-  {
-   "id": "esa-LWNvc21pYy1kYXRh",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
-   "summary": "Join the European Space Agency and Gaia mission representatives on Wednesday 2 December for the unveiling of Gaia Data Release 4, the mission’s first principal data release.",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data",
-   "date": "2026-11-26T12:39:02.000Z",
-   "image": "https://media.esa.int/global/public/common/misc/2026/11/402750/image-thumb__402750__fit_large/gaia-artist-impression-science-int.e219a70d.webp",
-   "tags": [],
-   "category": "scienza",
-   "placeId": "gaia"
-  },
-  {
-   "id": "esa-NyYWZ0LWltcGFjdA",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
-   "summary": "Arriving at the site of humankind's first planetary defence experiment, the European Space Agency's Hera mission has found a miniature world of surprises.",
-   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
-   "date": "2026-11-25T11:02:51.000Z",
-   "image": "https://media.esa.int/global/public/common/misc/2026/11/402774/image-thumb__402774__fit_large/hera-afc-dimorphos-crater-261107crop.0c2ee86a.webp",
-   "tags": [],
-   "category": "esplorazione",
-   "placeId": "hera"
   }
  ]
 }
