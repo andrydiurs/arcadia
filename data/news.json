@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T14:46:27.596Z",
+ "generated": "2026-12-17T19:28:55.456Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,63 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-c2Fjay1uZWJ1bGEv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Northern Coalsack Nebula",
+   "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two…",
+   "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+   "date": "2026-12-17T17:13:58.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg?w=2048",
+   "tags": [
+    "Nebulae"
+   ],
+   "category": "scienza",
+   "placeId": "hubble"
+  },
+  {
+   "id": "nasa-BhY2UtcG9saWN5Lw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+   "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as…",
+   "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+   "date": "2026-12-17T16:52:46.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/08/architecture-illustrations-lunar-objectives-triptych.png?w=1536",
+   "tags": [
+    "General",
+    "Artemis",
+    "Humans in Space",
+    "Moon Base"
+   ],
+   "category": "industria",
+   "placeId": null
+  },
+  {
+   "id": "astrospace-Vuby1lZC1lbGlvLw",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Scoperta la galassia più “incontaminata” mai osservata, composta quasi solo da idrogeno ed elio",
+   "summary": "Un team internazionale di astronomi ha scoperto UMP-DLA-1, la galassia chimicamente più primitiva mai osservata. È composta quasi interamente da idrogeno ed elio, i due elementi prodotti dal Big Bang…",
+   "url": "https://www.astrospace.it/2026/12/17/scoperta-la-galassia-piu-incontaminata-mai-osservata-composta-quasi-solo-da-idrogeno-ed-elio/",
+   "date": "2026-12-17T15:38:51.000Z",
+   "image": "https://www.astrospace.it/wp-content/uploads/2026/12/render_orizzontale_v3-scaled.jpg",
+   "tags": [
+    "Astronomia e astrofisica",
+    "Scienza",
+    "Galassia",
+    "galassie primordiali",
+    "Gemini South",
+    "stelle di popolazione III",
+    "universo primordiale"
+   ],
+   "category": "scienza",
+   "placeId": null
+  },
   {
    "id": "esa-uY2lsLW1lZXRpbmc",
    "source": "esa",
@@ -271,29 +328,6 @@
    "placeId": null
   },
   {
-   "id": "nasa-sb2Rpbmctc3Rhci8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA’s Hubble Catches an Exploding Star",
-   "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-   "date": "2026-12-16T13:06:22.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg?w=512&h=452&fit=clip",
-   "tags": [
-    "Astrophysics",
-    "Astrophysics Division",
-    "Galaxies",
-    "Goddard Space Flight Center",
-    "Hubble Space Telescope",
-    "Spiral Galaxies",
-    "Stars",
-    "Supernovae"
-   ],
-   "category": "scienza",
-   "placeId": "hubble"
-  },
-  {
    "id": "astrospace-JhLXNvbm8tNDkwLw",
    "source": "astrospace",
    "sourceName": "Astrospace",
@@ -379,22 +413,6 @@
    ],
    "category": "stazioni",
    "placeId": "iss"
-  },
-  {
-   "id": "nasa-FnbGUtbmVidWxhLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
-   "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
-   "date": "2026-12-16T05:05:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=2042&h=2048&fit=clip",
-   "tags": [
-    "APOD"
-   ],
-   "category": "scienza",
-   "placeId": null
   },
   {
    "id": "astrospace-12b2xvLXVtYW5vLw",
@@ -935,29 +953,6 @@
    ],
    "category": "esplorazione",
    "placeId": null
-  },
-  {
-   "id": "astrospace-sZS1hdHRpdml0YS8",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "La NASA ha dichiarato conclusa la missione Mars Odyssey, dopo 25 anni. Perseverance ha invece ripreso le attività",
-   "summary": "La NASA ha dichiarato conclusa la missione 2001 Mars Odyssey, la sonda rimasta più a lungo in attività attorno a un altro pianeta. Il 7 dicembre gli ingegneri hanno inviato…",
-   "url": "https://www.astrospace.it/2026/12/09/la-nasa-ha-dichiarato-conclusa-la-missione-mars-odyssey-dopo-25-anni-perseverance-ha-invece-ripreso-le-attivita/",
-   "date": "2026-12-09T07:42:37.000Z",
-   "image": "https://www.astrospace.it/wp-content/uploads/2023/05/I-fianchi-di-Ascraeus-Mons-scaled.jpg",
-   "tags": [
-    "Esplorazione spaziale",
-    "NASA",
-    "Scienza",
-    "Sistema solare",
-    "Mars Odyssey",
-    "Marte",
-    "Nasa",
-    "Perseverance"
-   ],
-   "category": "esplorazione",
-   "placeId": "jezero"
   },
   {
    "id": "esa-8tZmx5LWl0c2VsZg",
