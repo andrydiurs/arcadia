@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T20:06:53.223Z",
+ "generated": "2026-12-17T01:29:46.538Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,34 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-tY3JhdGVyLXJpbS8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+   "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them…",
+   "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+   "date": "2026-12-16T23:03:19.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2048&h=2048&fit=clip",
+   "tags": [],
+   "category": "esplorazione",
+   "placeId": "jezero"
+  },
+  {
+   "id": "nasa-FpbS1hLXBpeGVsLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+   "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first…",
+   "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+   "date": "2026-12-16T21:08:26.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=2048&h=1246&fit=clip",
+   "tags": [],
+   "category": "scienza",
+   "placeId": "roman"
+  },
   {
    "id": "nasa-tc2F0ZWxsaXRlcy8",
    "source": "nasa",
@@ -256,23 +284,6 @@
    "placeId": "jsc"
   },
   {
-   "id": "nasa-1yZWxvY2F0aW9uLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-   "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different…",
-   "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-   "date": "2026-12-15T18:21:41.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg?w=1280",
-   "tags": [
-    "Humans in Space",
-    "International Space Station (ISS)"
-   ],
-   "category": "stazioni",
-   "placeId": "iss"
-  },
-  {
    "id": "astrospace-12b2xvLXVtYW5vLw",
    "source": "astrospace",
    "sourceName": "Astrospace",
@@ -294,23 +305,6 @@
    ],
    "category": "stazioni",
    "placeId": "kourou"
-  },
-  {
-   "id": "nasa-YXNhLWtlbm5lZHkv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Great Egret at NASA Kennedy",
-   "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of…",
-   "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
-   "date": "2026-12-15T16:32:13.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg?w=2048",
-   "tags": [
-    "Earth",
-    "Kennedy Space Center"
-   ],
-   "category": "altro",
-   "placeId": "lc39a"
   },
   {
    "id": "esa-tZXhwbG9yYXRpb24",
