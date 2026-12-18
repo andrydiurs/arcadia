@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T07:47:24.037Z",
+ "generated": "2026-12-18T14:33:17.528Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,111 @@
   }
  ],
  "items": [
+  {
+   "id": "astrospace-xhc3NpYS1oZWJlLw",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Il James Webb potrebbe aver osservato alcune delle prime stelle dell’Universo, nella piccola galassia Hebe",
+   "summary": "Il telescopio spaziale James Webb potrebbe aver fornito la prima prova diretta dell’esistenza delle stelle di Popolazione III, la prima generazione di stelle dell’Universo. Le avrebbe trovate in Hebe, una…",
+   "url": "https://www.astrospace.it/2026/12/18/il-james-webb-potrebbe-aver-osservato-alcune-delle-prime-stelle-delluniverso-nella-piccola-galassia-hebe/",
+   "date": "2026-12-18T14:33:02.000Z",
+   "image": "https://cdn.esawebb.org/archives/images/screen/weic2623c.jpg",
+   "tags": [
+    "Astronomia e astrofisica",
+    "ESA",
+    "NASA",
+    "Scienza",
+    "James Webb",
+    "Prime stelle",
+    "stelle di popolazione III",
+    "universo primordiale"
+   ],
+   "category": "scienza",
+   "placeId": "jwst-l2"
+  },
+  {
+   "id": "nasa-YXJzLXRvLWZvcm0v",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+   "summary": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the…",
+   "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+   "date": "2026-12-18T13:00:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6.jpg?w=1280&h=620&fit=clip",
+   "tags": [],
+   "category": "scienza",
+   "placeId": "jwst-l2"
+  },
+  {
+   "id": "astrospace-ydmF0YS1wcmltYS8",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Scoperta una stella antichissima con una composizione chimica mai osservata prima",
+   "summary": "Un team di astronomi ha individuato una stella antichissima con una composizione chimica mai osservata finora. Si chiama DESI 1917 e contiene meno di un milionesimo del ferro presente nel…",
+   "url": "https://www.astrospace.it/2026/12/18/scoperta-una-stella-antichissima-con-una-composizione-chimica-mai-osservata-prima/",
+   "date": "2026-12-18T11:37:47.000Z",
+   "image": "https://cdn.eso.org/images/screen/eso2616c.jpg",
+   "tags": [
+    "Astronomia e astrofisica",
+    "Scienza",
+    "astrochimica",
+    "Big bang",
+    "ESO",
+    "Prime stelle",
+    "Stelle",
+    "VLT"
+   ],
+   "category": "scienza",
+   "placeId": null
+  },
+  {
+   "id": "astrospace-JlcGljb2xvbWJvLw",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Lo scudo solare MOSIF è ancora attaccato all’orbiter europeo di BepiColombo",
+   "summary": "Lo scudo solare MOSIF non si è separato dal Mercury Planetary Orbiter (MPO), il modulo europeo della missione BepiColombo. L’ESA lo ha comunicato nella mattinata del 18 dicembre su X…",
+   "url": "https://www.astrospace.it/2026/12/18/lo-scudo-solare-mosif-e-ancora-attaccato-allorbiter-europeo-di-bepicolombo/",
+   "date": "2026-12-18T10:32:57.000Z",
+   "image": "https://www.astrospace.it/wp-content/uploads/2026/12/render_orizzontale_v3-scaled.jpg",
+   "tags": [
+    "ESA",
+    "Esplorazione spaziale",
+    "Scienza",
+    "Sistema solare",
+    "BepiColombo",
+    "MOSIF",
+    "Problema",
+    "scudo solare"
+   ],
+   "category": "esplorazione",
+   "placeId": "bepicolombo"
+  },
+  {
+   "id": "astrospace-hLW1vb24tYmFzZS8",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "La Camera USA approva il NASA Authorization Act 2026: Moon Base entro il 2030 e orbita bassa fino al 2032",
+   "summary": "La Camera dei Rappresentanti degli Stati Uniti ha approvato il NASA Authorization Act of 2026, la legge che fissa priorità e indirizzi dell’agenzia spaziale americana per i prossimi anni. Il…",
+   "url": "https://www.astrospace.it/2026/12/18/nasa-authorization-act-2026-camera-usa-moon-base/",
+   "date": "2026-12-18T09:22:04.000Z",
+   "image": "https://www.astrospace.it/wp-content/uploads/2026/12/render_orizzontale_v3-scaled.jpg",
+   "tags": [
+    "Esplorazione spaziale",
+    "NASA",
+    "Artemis",
+    "Congresso",
+    "ISS",
+    "moon base",
+    "Nasa"
+   ],
+   "category": "esplorazione",
+   "placeId": "moon"
+  },
   {
    "id": "nasa-Zml0aS1hcnRpc3Qv",
    "source": "nasa",
@@ -310,20 +415,6 @@
    "tags": [],
    "category": "altro",
    "placeId": null
-  },
-  {
-   "id": "nasa-tY3JhdGVyLXJpbS8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-   "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them…",
-   "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-   "date": "2026-12-16T23:03:19.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2048&h=2048&fit=clip",
-   "tags": [],
-   "category": "esplorazione",
-   "placeId": "jezero"
   },
   {
    "id": "astrospace-JhLXNvbm8tNDkwLw",
@@ -852,91 +943,6 @@
    "tags": [],
    "category": "esplorazione",
    "placeId": "bepicolombo"
-  },
-  {
-   "id": "astrospace-VzdC1mYWxsaXRvLw",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Individuate le cause del drop test fallito di Space Rider, nuova prova nel 2027",
-   "summary": "L’ESA ha pubblicato le conclusioni preliminari dell’indagine sul drop test dello Space Rider del 6 ottobre, quello che si è concluso con la perdita del modello di prova. Secondo l’Agenzia…",
-   "url": "https://www.astrospace.it/2026/12/09/space-rider-cause-drop-test-fallito/",
-   "date": "2026-12-09T14:42:14.000Z",
-   "image": "https://okapiorbits.space/wp-content/uploads/2018/05/31100433_135902750597095_9112045475225141248_o-e1568207524271.jpg",
-   "tags": [
-    "ESA",
-    "drop test",
-    "modello di prova",
-    "Parafoil",
-    "Space Rider"
-   ],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "astrospace-xpdGktb3R0aWNpLw",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "L’ASI e Thales Alenia Space firmano un contratto per VHR, due nuovi satelliti ottici italiani ad altissima risoluzione",
-   "summary": "L’Agenzia Spaziale Italiana e Thales Alenia Space, joint venture tra Thales (67%) e Leonardo (33%), hanno firmato il contratto per la missione VHR (Very High Resolution), formata da due satelliti…",
-   "url": "https://www.astrospace.it/2026/12/09/asi-thales-alenia-space-vhr-satelliti-ottici/",
-   "date": "2026-12-09T14:21:37.000Z",
-   "image": "https://www.astrospace.it/wp-content/uploads/2026/12/IMG_5724-scaled.jpg",
-   "tags": [
-    "ASI",
-    "Satelliti",
-    "Spazio Italiano",
-    "Asi",
-    "Leonardo",
-    "Osservazione della Terra",
-    "satellite",
-    "Thales Alenia Space"
-   ],
-   "category": "industria",
-   "placeId": "asi-roma"
-  },
-  {
-   "id": "astrospace-sYW5vLWNpbmVzZS8",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Vantor ha presentato il servizio IA Space Sentry e fotografato l’interno dello spazioplano cinese",
-   "summary": "L’8 dicembre 2026, Vantor ha presentato Space Sentry, una nuova piattaforma basata sull’intelligenza artificiale per l’intelligence satellitare. Il software permette infatti di monitorare satelliti e altri oggetti in orbita, analizzandone…",
-   "url": "https://www.astrospace.it/2026/12/09/vantor-ha-presentato-il-servizio-ia-space-sentry-e-fotografato-linterno-dello-spazioplano-cinese/",
-   "date": "2026-12-09T12:02:06.000Z",
-   "image": "https://www.astrospace.it/wp-content/uploads/2026/12/HZBq9FgW8AApNk-.jpeg",
-   "tags": [
-    "Difesa",
-    "spazioplano cinese",
-    "Usa",
-    "Vantor"
-   ],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "astrospace-pdW50by1wcmltYS8",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "La missione IMAP della NASA ha mappato i confini dell’eliosfera con un dettaglio mai raggiunto prima",
-   "summary": "I primi sei mesi di osservazioni della sonda IMAP (Interstellar Mapping and Acceleration Probe) della NASA ci hanno mostrato l’eliosfera con un dettaglio mai raggiunto prima. L’eliosfera è l’enorme bolla…",
-   "url": "https://www.astrospace.it/2026/12/09/la-missione-imap-della-nasa-ha-mappato-i-confini-delleliosfera-con-un-dettaglio-mai-raggiunto-prima/",
-   "date": "2026-12-09T08:44:29.000Z",
-   "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solar_System_true_color.jpg",
-   "tags": [
-    "Astronomia e astrofisica",
-    "Esplorazione spaziale",
-    "NASA",
-    "Scienza",
-    "Sistema solare",
-    "IMAP",
-    "Nasa",
-    "Sole"
-   ],
-   "category": "esplorazione",
-   "placeId": null
   },
   {
    "id": "esa-8tZmx5LWl0c2VsZg",
