@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T01:57:52.284Z",
+ "generated": "2026-12-18T07:47:24.037Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,48 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-Zml0aS1hcnRpc3Qv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Perseverance Update: The Martian Graffiti Artist",
+   "summary": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples…",
+   "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+   "date": "2026-12-18T06:12:30.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg?w=1280&h=1086&fit=clip",
+   "tags": [],
+   "category": "esplorazione",
+   "placeId": "jezero"
+  },
+  {
+   "id": "nasa-ItbGVucy1wYWlyLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+   "summary": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+   "date": "2026-12-18T05:05:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=2048&h=1800&fit=clip",
+   "tags": [],
+   "category": "scienza",
+   "placeId": null
+  },
+  {
+   "id": "nasa-ibHVlLXBsYW5ldC8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "A Gold View of the Blue Planet",
+   "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+   "date": "2026-12-18T05:01:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=2000&h=1998&fit=clip",
+   "tags": [],
+   "category": "altro",
+   "placeId": null
+  },
   {
    "id": "nasa-pb24tY29udHJvbC8",
    "source": "nasa",
@@ -282,51 +324,6 @@
    "tags": [],
    "category": "esplorazione",
    "placeId": "jezero"
-  },
-  {
-   "id": "nasa-FpbS1hLXBpeGVsLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-   "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first…",
-   "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-   "date": "2026-12-16T21:08:26.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=2048&h=1246&fit=clip",
-   "tags": [],
-   "category": "scienza",
-   "placeId": "roman"
-  },
-  {
-   "id": "nasa-tc2F0ZWxsaXRlcy8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-   "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA…",
-   "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-   "date": "2026-12-16T18:53:01.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg?w=150&h=150&fit=clip",
-   "tags": [],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "nasa-tYS1kaXN0YW5jZS8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "OSIRIS-APEX Sees Earth from a Distance",
-   "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the…",
-   "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-   "date": "2026-12-16T16:45:01.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=2048",
-   "tags": [
-    "Earth",
-    "OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification, and Security – Apophis Explorer)"
-   ],
-   "category": "esplorazione",
-   "placeId": "osiris-apex"
   },
   {
    "id": "astrospace-JhLXNvbm8tNDkwLw",
