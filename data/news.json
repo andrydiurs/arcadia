@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:28:55.456Z",
+ "generated": "2026-12-18T01:57:52.284Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,37 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-pb24tY29udHJvbC8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+   "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and…",
+   "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+   "date": "2026-12-17T23:11:51.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg?w=1936",
+   "tags": [
+    "Moon Base",
+    "Johnson Space Center"
+   ],
+   "category": "esplorazione",
+   "placeId": "moon"
+  },
+  {
+   "id": "nasa-Fyay1wZWJibGVzLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+   "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very…",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+   "date": "2026-12-17T22:05:52.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&h=1024&fit=clip",
+   "tags": [],
+   "category": "esplorazione",
+   "placeId": "gale"
+  },
   {
    "id": "nasa-c2Fjay1uZWJ1bGEv",
    "source": "nasa",
@@ -298,36 +329,6 @@
    "placeId": "osiris-apex"
   },
   {
-   "id": "nasa-13b3JsZC1odW50Lw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-   "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound…",
-   "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
-   "date": "2026-12-16T16:00:54.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_DoubleExposure_2.png?w=2048&h=1944&fit=clip",
-   "tags": [],
-   "category": "scienza",
-   "placeId": null
-  },
-  {
-   "id": "nasa-taWNhaC1qb25lcy8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-   "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he…",
-   "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-   "date": "2026-12-16T13:16:11.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/s26-015-micah-jones.jpg?w=2048",
-   "tags": [
-    "Stennis Space Center"
-   ],
-   "category": "industria",
-   "placeId": null
-  },
-  {
    "id": "astrospace-JhLXNvbm8tNDkwLw",
    "source": "astrospace",
    "sourceName": "Astrospace",
@@ -517,20 +518,6 @@
    ],
    "category": "starship",
    "placeId": "starbase"
-  },
-  {
-   "id": "esa-ZHltb3MtcGFyZW50",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Dimorphos asteroid casts shade on its Didymos parent",
-   "summary": "Its wide spacecraft-impacted crater clearly visible, the Dimorphos moonlet casts shade onto its Didymos parent asteroid as it orbits around it in this animated sequence of images from the European Space Agency’s Hera mission for planetary defence.",
-   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent",
-   "date": "2026-12-14T14:13:53.000Z",
-   "image": "https://media.esa.int/global/public/common/misc/2026/12/shadowdimorphos.gif",
-   "tags": [],
-   "category": "esplorazione",
-   "placeId": "hera"
   },
   {
    "id": "esa-1vbi1hcmlhbmUtNg",
@@ -1065,6 +1052,20 @@
    "tags": [],
    "category": "altro",
    "placeId": null
+  },
+  {
+   "id": "esa-LWNvc21pYy1kYXRh",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
+   "summary": "Join the European Space Agency and Gaia mission representatives on Wednesday 2 December for the unveiling of Gaia Data Release 4, the mission’s first principal data release.",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data",
+   "date": "2026-11-26T12:39:02.000Z",
+   "image": "https://media.esa.int/global/public/common/misc/2026/11/402750/image-thumb__402750__fit_large/gaia-artist-impression-science-int.e219a70d.webp",
+   "tags": [],
+   "category": "scienza",
+   "placeId": "gaia"
   }
  ]
 }
