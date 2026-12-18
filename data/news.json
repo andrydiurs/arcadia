@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T14:33:17.528Z",
+ "generated": "2026-12-18T19:23:55.818Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -34,6 +34,165 @@
  ],
  "items": [
   {
+   "id": "nasa-Zlc3Rpdml0aWVzLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Space Station Festivities",
+   "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+   "url": "https://www.nasa.gov/image-article/space-station-festivities/",
+   "date": "2026-12-18T17:10:13.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg?w=2048",
+   "tags": [
+    "International Space Station (ISS)"
+   ],
+   "category": "stazioni",
+   "placeId": "iss"
+  },
+  {
+   "id": "nasa-tYnktZWxlbWVudC8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+   "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and…",
+   "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "date": "2026-12-18T16:56:28.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048&h=2048&fit=clip",
+   "tags": [],
+   "category": "esplorazione",
+   "placeId": "saturn"
+  },
+  {
+   "id": "nasa-sb2d5LW9mZmljZS8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "EIC: Earth Science Technology Office",
+   "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to…",
+   "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+   "date": "2026-12-18T16:00:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_preview.png?w=150&h=150&fit=clip",
+   "tags": [],
+   "category": "altro",
+   "placeId": null
+  },
+  {
+   "id": "nasa-jZS1jb25jZXB0cy8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+   "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping…",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+   "date": "2026-12-18T15:42:24.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048",
+   "tags": [
+    "NASA Innovative Advanced Concepts (NIAC) Program",
+    "Research and Technology Mission Directorate",
+    "Space Technology Mission Directorate",
+    "Technology"
+   ],
+   "category": "industria",
+   "placeId": null
+  },
+  {
+   "id": "nasa-cm9iaW9sb2d5LTIv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+   "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a…",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+   "date": "2026-12-18T15:27:54.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png?w=1370",
+   "tags": [
+    "NIAC Studies"
+   ],
+   "category": "esplorazione",
+   "placeId": "venus"
+  },
+  {
+   "id": "nasa-NlcnZhdGlvbi0yLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+   "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made…",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+   "date": "2026-12-18T15:26:35.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png?w=820",
+   "tags": [
+    "NIAC Studies"
+   ],
+   "category": "altro",
+   "placeId": null
+  },
+  {
+   "id": "nasa-b3Jlci1tYWdnaWUv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+   "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on…",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+   "date": "2026-12-18T15:23:15.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-zha-1.png?w=1898",
+   "tags": [
+    "NASA Innovative Advanced Concepts (NIAC) Program"
+   ],
+   "category": "esplorazione",
+   "placeId": "mars"
+  },
+  {
+   "id": "nasa-dGhlLXBsdW1lLTIv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "LEAP: Legged Exploration Across the Plume",
+   "summary": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific…",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+   "date": "2026-12-18T15:22:51.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-yim.png?w=1317",
+   "tags": [
+    "NASA Innovative Advanced Concepts (NIAC) Program"
+   ],
+   "category": "esplorazione",
+   "placeId": null
+  },
+  {
+   "id": "nasa-1bWFucy1zdGFzaC8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+   "summary": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for…",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+   "date": "2026-12-18T15:22:33.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-sprenger.png?w=991",
+   "tags": [
+    "NASA Innovative Advanced Concepts (NIAC) Program"
+   ],
+   "category": "altro",
+   "placeId": null
+  },
+  {
+   "id": "nasa-9tLW1hcnMtaWNlLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+   "summary": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude. ALF is based…",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+   "date": "2026-12-18T15:22:12.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-spacek.png?w=1324",
+   "tags": [
+    "NASA Innovative Advanced Concepts (NIAC) Program"
+   ],
+   "category": "esplorazione",
+   "placeId": "mars"
+  },
+  {
    "id": "astrospace-xhc3NpYS1oZWJlLw",
    "source": "astrospace",
    "sourceName": "Astrospace",
@@ -53,20 +212,6 @@
     "stelle di popolazione III",
     "universo primordiale"
    ],
-   "category": "scienza",
-   "placeId": "jwst-l2"
-  },
-  {
-   "id": "nasa-YXJzLXRvLWZvcm0v",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
-   "summary": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the…",
-   "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
-   "date": "2026-12-18T13:00:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6.jpg?w=1280&h=620&fit=clip",
-   "tags": [],
    "category": "scienza",
    "placeId": "jwst-l2"
   },
@@ -137,114 +282,6 @@
    ],
    "category": "esplorazione",
    "placeId": "moon"
-  },
-  {
-   "id": "nasa-Zml0aS1hcnRpc3Qv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Perseverance Update: The Martian Graffiti Artist",
-   "summary": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples…",
-   "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
-   "date": "2026-12-18T06:12:30.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg?w=1280&h=1086&fit=clip",
-   "tags": [],
-   "category": "esplorazione",
-   "placeId": "jezero"
-  },
-  {
-   "id": "nasa-ItbGVucy1wYWlyLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
-   "summary": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
-   "date": "2026-12-18T05:05:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=2048&h=1800&fit=clip",
-   "tags": [],
-   "category": "scienza",
-   "placeId": null
-  },
-  {
-   "id": "nasa-ibHVlLXBsYW5ldC8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "A Gold View of the Blue Planet",
-   "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
-   "date": "2026-12-18T05:01:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=2000&h=1998&fit=clip",
-   "tags": [],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "nasa-pb24tY29udHJvbC8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-   "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and…",
-   "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
-   "date": "2026-12-17T23:11:51.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg?w=1936",
-   "tags": [
-    "Moon Base",
-    "Johnson Space Center"
-   ],
-   "category": "esplorazione",
-   "placeId": "moon"
-  },
-  {
-   "id": "nasa-Fyay1wZWJibGVzLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-   "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very…",
-   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-   "date": "2026-12-17T22:05:52.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&h=1024&fit=clip",
-   "tags": [],
-   "category": "esplorazione",
-   "placeId": "gale"
-  },
-  {
-   "id": "nasa-c2Fjay1uZWJ1bGEv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Northern Coalsack Nebula",
-   "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two…",
-   "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-   "date": "2026-12-17T17:13:58.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg?w=2048",
-   "tags": [
-    "Nebulae"
-   ],
-   "category": "scienza",
-   "placeId": "hubble"
-  },
-  {
-   "id": "nasa-BhY2UtcG9saWN5Lw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-   "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as…",
-   "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-   "date": "2026-12-17T16:52:46.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/08/architecture-illustrations-lunar-objectives-triptych.png?w=1536",
-   "tags": [
-    "General",
-    "Artemis",
-    "Humans in Space",
-    "Moon Base"
-   ],
-   "category": "industria",
-   "placeId": null
   },
   {
    "id": "astrospace-Vuby1lZC1lbGlvLw",
@@ -387,34 +424,6 @@
    ],
    "category": "lancio",
    "placeId": "asi-roma"
-  },
-  {
-   "id": "nasa-hbG51dC10cmVlcy8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-   "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-   "date": "2026-12-17T05:05:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg?w=2048&h=2048&fit=clip",
-   "tags": [],
-   "category": "scienza",
-   "placeId": null
-  },
-  {
-   "id": "nasa-YXJ0aW5nLXNob3Qv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Terra’s Parting Shot",
-   "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-   "date": "2026-12-17T05:00:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg",
-   "tags": [],
-   "category": "altro",
-   "placeId": null
   },
   {
    "id": "astrospace-JhLXNvbm8tNDkwLw",
