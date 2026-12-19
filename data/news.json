@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T22:57:22.605Z",
+ "generated": "2026-12-19T07:16:36.545Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,54 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-tc29sYXJncmFwaC8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+   "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+   "date": "2026-12-19T05:05:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=4397&h=4397&fit=clip",
+   "tags": [],
+   "category": "scienza",
+   "placeId": null
+  },
+  {
+   "id": "nasa-cm1hbmNlLWRhdGEv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+   "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated…",
+   "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+   "date": "2026-12-19T03:21:02.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg?w=1365",
+   "tags": [
+    "Revolutionary Vertical Lift Technology",
+    "Advanced Air Vehicles Program",
+    "Aeronautics Research Mission Directorate"
+   ],
+   "category": "altro",
+   "placeId": null
+  },
+  {
+   "id": "nasa-YXJ0bmVyc2hpcHMv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+   "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA…",
+   "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+   "date": "2026-12-18T23:22:21.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg?w=2048",
+   "tags": [
+    "Small Spacecraft Technology Program"
+   ],
+   "category": "altro",
+   "placeId": null
+  },
   {
    "id": "nasa-lY2hub2xvZ2llcy8",
    "source": "nasa",
@@ -155,54 +203,6 @@
    "placeId": "venus"
   },
   {
-   "id": "nasa-NlcnZhdGlvbi0yLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-   "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made…",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-   "date": "2026-12-18T15:26:35.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png?w=820",
-   "tags": [
-    "NIAC Studies"
-   ],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "nasa-b3Jlci1tYWdnaWUv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-   "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on…",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
-   "date": "2026-12-18T15:23:15.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-zha-1.png?w=1898",
-   "tags": [
-    "NASA Innovative Advanced Concepts (NIAC) Program"
-   ],
-   "category": "esplorazione",
-   "placeId": "mars"
-  },
-  {
-   "id": "nasa-dGhlLXBsdW1lLTIv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "LEAP: Legged Exploration Across the Plume",
-   "summary": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific…",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
-   "date": "2026-12-18T15:22:51.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-yim.png?w=1317",
-   "tags": [
-    "NASA Innovative Advanced Concepts (NIAC) Program"
-   ],
-   "category": "esplorazione",
-   "placeId": null
-  },
-  {
    "id": "astrospace-xhc3NpYS1oZWJlLw",
    "source": "astrospace",
    "sourceName": "Astrospace",
@@ -222,6 +222,20 @@
     "stelle di popolazione III",
     "universo primordiale"
    ],
+   "category": "scienza",
+   "placeId": "jwst-l2"
+  },
+  {
+   "id": "esa-dGFycy10by1mb3Jt",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Evidence stacks up: Webb details some of first stars to form",
+   "summary": "Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the…",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+   "date": "2026-12-18T13:00:00.000Z",
+   "image": "https://media.esa.int/global/public/common/image/2026/11/402477/image-thumb__402477__fit_large/weic2623a.e1f794fa.webp",
+   "tags": [],
    "category": "scienza",
    "placeId": "jwst-l2"
   },
@@ -292,6 +306,20 @@
    ],
    "category": "esplorazione",
    "placeId": "moon"
+  },
+  {
+   "id": "esa-1vbi1hcmlhbmUtNg",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+   "summary": "The launch of MetOp-SG-B1, scheduled on 18 December aboard Ariane 6 from Europe’s Spaceport in French Guiana, has been postponed. The new launch date will be announced shortly.",
+   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+   "date": "2026-12-18T01:00:00.000Z",
+   "image": "https://media.esa.int/global/public/on-demand/image/2026/12/403081/image-thumb__403081__fit_large/metop-sg-b1-a6-fairing-1797000407.6bc3ac40.webp",
+   "tags": [],
+   "category": "lancio",
+   "placeId": "kourou"
   },
   {
    "id": "astrospace-Vuby1lZC1lbGlvLw",
@@ -625,20 +653,6 @@
    ],
    "category": "starship",
    "placeId": "starbase"
-  },
-  {
-   "id": "esa-1vbi1hcmlhbmUtNg",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-   "summary": "Watch the MetOp-SG-B1 launch live on 18 December, with coverage beginning at 01:10 CET.",
-   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-   "date": "2026-12-14T09:45:00.000Z",
-   "image": "https://media.esa.int/global/public/on-demand/image/2026/12/403081/image-thumb__403081__fit_large/metop-sg-b1-a6-fairing-1797000407.6bc3ac40.webp",
-   "tags": [],
-   "category": "lancio",
-   "placeId": "kourou"
   },
   {
    "id": "astrospace-cmRpLWFydGVtaXMv",
@@ -1074,20 +1088,6 @@
    "tags": [],
    "category": "altro",
    "placeId": null
-  },
-  {
-   "id": "esa-LWNvc21pYy1kYXRh",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
-   "summary": "Join the European Space Agency and Gaia mission representatives on Wednesday 2 December for the unveiling of Gaia Data Release 4, the mission’s first principal data release.",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data",
-   "date": "2026-11-26T12:39:02.000Z",
-   "image": "https://media.esa.int/global/public/common/misc/2026/11/402750/image-thumb__402750__fit_large/gaia-artist-impression-science-int.e219a70d.webp",
-   "tags": [],
-   "category": "scienza",
-   "placeId": "gaia"
   }
  ]
 }
