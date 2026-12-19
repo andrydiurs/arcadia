@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T07:16:36.545Z",
+ "generated": "2026-12-19T13:27:59.287Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,27 @@
   }
  ],
  "items": [
+  {
+   "id": "astrospace-c2EtMWtuLXRlc3Qv",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Il CIRA ha completato la campagna di test del motore ibrido SSA 1 kN",
+   "summary": "Il CIRA, il Centro Italiano Ricerche Aerospaziali, ha completato la campagna sperimentale del motore ibrido SSA 1 kN, con 24 prove di accensione. L’annuncio è stato fatto dal CIRA venerdì…",
+   "url": "https://www.astrospace.it/2026/12/19/cira-motore-ibrido-ssa-1kn-test/",
+   "date": "2026-12-19T08:44:42.000Z",
+   "image": "https://www.astrospace.it/wp-content/uploads/2026/12/render_orizzontale_v3-scaled.jpg",
+   "tags": [
+    "Spazio Italiano",
+    "CIRA",
+    "HREP",
+    "Motore ibrido",
+    "Napoli",
+    "propulsione"
+   ],
+   "category": "altro",
+   "placeId": null
+  },
   {
    "id": "nasa-tc29sYXJncmFwaC8",
    "source": "nasa",
@@ -939,29 +960,6 @@
    ],
    "category": "esplorazione",
    "placeId": "europa-clipper"
-  },
-  {
-   "id": "astrospace-b24tc3VjY2Vzc28v",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "I due orbiter scientifici della missione BepiColombo si sono separati con successo",
-   "summary": "I due orbiter scientifici della missione BepiColombo si sono separati con successo in orbita attorno a Mercurio. Sono il Mercury Planetary Orbiter (MPO) dell’ESA e il Mercury Magnetospheric Orbiter (Mio)…",
-   "url": "https://www.astrospace.it/2026/12/10/i-due-orbiter-scientifici-della-missione-bepicolombo-si-sono-separati-con-successo/",
-   "date": "2026-12-10T09:53:41.000Z",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f64c.png",
-   "tags": [
-    "ESA",
-    "Esplorazione spaziale",
-    "Scienza",
-    "Sistema solare",
-    "BepiColombo",
-    "Mercurio",
-    "Mio",
-    "MPO"
-   ],
-   "category": "esplorazione",
-   "placeId": "bepicolombo"
   },
   {
    "id": "esa-bi1hdC1tZXJjdXJ5",
