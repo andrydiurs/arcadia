@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T09:07:55.927Z",
+ "generated": "2026-12-20T15:23:11.818Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,28 @@
   }
  ],
  "items": [
+  {
+   "id": "astrospace-cGlhLWNhdHR1cmEv",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Dove, quando e perché seguire il Volo 16 di Starship. Nuovo tentativo di doppia cattura",
+   "summary": "Dopo il successo del volo di novembre, SpaceX punta a ripetere e migliorare i risultati ottenuti. Durante quel lancio, infatti, non erano riusciti a recuperare il Super Heavy, rinunciando così…",
+   "url": "https://www.astrospace.it/2026/12/20/dove-quando-e-perche-seguire-il-volo-16-di-starship-nuovo-tentativo-di-doppia-cattura/",
+   "date": "2026-12-20T09:27:47.000Z",
+   "image": "https://www.astrospace.it/wp-content/uploads/2026/12/render_orizzontale_v3-scaled.jpg",
+   "tags": [
+    "Space economy",
+    "SpaceX",
+    "esplorazione",
+    "Nasa",
+    "Scienza",
+    "Spaziale",
+    "Starship"
+   ],
+   "category": "starship",
+   "placeId": null
+  },
   {
    "id": "nasa-bmlhLXN1bnNldHMv",
    "source": "nasa",
@@ -935,29 +957,6 @@
    ],
    "category": "lancio",
    "placeId": "lc39a"
-  },
-  {
-   "id": "astrospace-ZlcnNvLWdpb3ZlLw",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Ecco le immagini della Terra scattate da Europa Clipper durante il sorvolo che l’ha spinta verso Giove",
-   "summary": "La NASA ha pubblicato le immagini della Terra raccolte dalla missione Europa Clipper durante il sorvolo del 3 dicembre. Il passaggio vicino al nostro pianeta, avvenuto con successo, è servito…",
-   "url": "https://www.astrospace.it/2026/12/10/ecco-le-immagini-della-terra-scattate-da-europa-clipper-durante-il-sorvolo-che-lha-spinta-verso-giove/",
-   "date": "2026-12-10T11:39:53.000Z",
-   "image": "https://www.astrospace.it/wp-content/uploads/2026/12/1-PIA26821_Clipper_ETHEMIS-1024x576.jpg",
-   "tags": [
-    "Esplorazione spaziale",
-    "NASA",
-    "Scienza",
-    "Sistema solare",
-    "Europa Clipper",
-    "flyby",
-    "Giove",
-    "Nasa"
-   ],
-   "category": "esplorazione",
-   "placeId": "europa-clipper"
   },
   {
    "id": "esa-bi1hdC1tZXJjdXJ5",
