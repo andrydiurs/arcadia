@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T02:59:41.644Z",
+ "generated": "2026-12-20T09:07:55.927Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,20 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-bmlhLXN1bnNldHMv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+   "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+   "date": "2026-12-20T05:05:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&h=2048&fit=clip",
+   "tags": [],
+   "category": "scienza",
+   "placeId": null
+  },
   {
    "id": "esa-1vbi1hcmlhbmUtNg",
    "source": "esa",
@@ -220,22 +234,6 @@
    ],
    "category": "industria",
    "placeId": null
-  },
-  {
-   "id": "nasa-cm9iaW9sb2d5LTIv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-   "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a…",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-   "date": "2026-12-18T15:27:54.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png?w=1370",
-   "tags": [
-    "NIAC Studies"
-   ],
-   "category": "esplorazione",
-   "placeId": "venus"
   },
   {
    "id": "astrospace-xhc3NpYS1oZWJlLw",
