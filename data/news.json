@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T15:23:11.818Z",
+ "generated": "2026-12-20T22:39:20.597Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -186,10 +186,13 @@
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg?w=2048",
    "tags": [
     "Aeronautics",
+    "Advanced Air Vehicles Program",
+    "Aeronautics Research Mission Directorate",
     "Ames Research Center",
     "Armstrong Flight Research Center",
+    "Flight Demonstrations and Capabilities",
     "Glenn Research Center",
-    "Research and Technology Mission Directorate"
+    "Integrated Aviation Systems Program"
    ],
    "category": "altro",
    "placeId": "ames"
