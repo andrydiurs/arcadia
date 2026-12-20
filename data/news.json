@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T13:27:59.287Z",
+ "generated": "2026-12-20T02:59:41.644Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,20 @@
   }
  ],
  "items": [
+  {
+   "id": "esa-1vbi1hcmlhbmUtNg",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+   "summary": "Due to unfavourable weather conditions, today's launch is rescheduled. The launch is now planned on Tuesday 22 December at 01:36 CET (21 December at 21:36 local time).",
+   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+   "date": "2026-12-19T23:15:00.000Z",
+   "image": "https://media.esa.int/global/public/on-demand/image/2026/12/403081/image-thumb__403081__fit_large/metop-sg-b1-a6-fairing-1797000407.6bc3ac40.webp",
+   "tags": [],
+   "category": "lancio",
+   "placeId": "kourou"
+  },
   {
    "id": "astrospace-c2EtMWtuLXRlc3Qv",
    "source": "astrospace",
@@ -327,20 +341,6 @@
    ],
    "category": "esplorazione",
    "placeId": "moon"
-  },
-  {
-   "id": "esa-1vbi1hcmlhbmUtNg",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-   "summary": "The launch of MetOp-SG-B1, scheduled on 18 December aboard Ariane 6 from Europe’s Spaceport in French Guiana, has been postponed. The new launch date will be announced shortly.",
-   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-   "date": "2026-12-18T01:00:00.000Z",
-   "image": "https://media.esa.int/global/public/on-demand/image/2026/12/403081/image-thumb__403081__fit_large/metop-sg-b1-a6-fairing-1797000407.6bc3ac40.webp",
-   "tags": [],
-   "category": "lancio",
-   "placeId": "kourou"
   },
   {
    "id": "astrospace-Vuby1lZC1lbGlvLw",
