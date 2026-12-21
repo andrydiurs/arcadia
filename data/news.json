@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T08:11:40.881Z",
+ "generated": "2026-12-21T18:03:22.317Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -34,6 +34,113 @@
  ],
  "items": [
   {
+   "id": "nasa-QtbGFuZHNjYXBlLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+   "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec…",
+   "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+   "date": "2026-12-21T16:36:57.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg?w=2048",
+   "tags": [
+    "Mars Odyssey",
+    "Jet Propulsion Laboratory",
+    "Mars",
+    "Mars Exploration Program"
+   ],
+   "category": "esplorazione",
+   "placeId": "mars"
+  },
+  {
+   "id": "esa-LWZvci1nYWxpbGVv",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "New brain for Galileo",
+   "summary": "Sixteen Galileo Second Generation satellites will join the current fleet in the coming years. They will deliver unprecedented positioning, navigation and timing capabilities thanks to an array of new features, including a new signal generator, the ‘brain' of…",
+   "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
+   "date": "2026-12-21T15:12:00.000Z",
+   "image": "https://media.esa.int/global/public/common/misc/2026/10/400962/image-thumb__400962__fit_large/2025-1.057806b2.webp",
+   "tags": [],
+   "category": "altro",
+   "placeId": null
+  },
+  {
+   "id": "nasa-dHMtaW50ZXJpb3Iv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+   "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+   "date": "2026-12-21T15:00:28.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1536&h=1536&fit=clip",
+   "tags": [],
+   "category": "scienza",
+   "placeId": "hubble"
+  },
+  {
+   "id": "esa-JzLXdoYXQtbmV4dA",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Hera asteroid mission versus boulders: what next?",
+   "summary": "As the European Space Agency’s Hera mission for planetary defence drew near to its target binary asteroid system this autumn, its instruments were detecting more than just a pair of asteroids. Numerous bright points became visible: small boulders swarming…",
+   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next",
+   "date": "2026-12-21T13:58:23.000Z",
+   "image": "https://media.esa.int/global/public/common/misc/2026/12/outreach-trm3b-framed-v2-ezgif-com-optimize.gif",
+   "tags": [],
+   "category": "esplorazione",
+   "placeId": "hera"
+  },
+  {
+   "id": "astrospace-LXJhZGlhemlvbmkv",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "L’ESA sta valutando di cambiare la traiettoria di JUICE attorno a Giove, per proteggerla dalle radiazioni",
+   "summary": "L’Agenzia Spaziale Europea (ESA) sta valutando di cambiare la traiettoria che la sonda JUICE seguirà attorno a Giove. Per ridurre l’esposizione alle radiazioni, la missione potrebbe rinunciare ai due sorvoli…",
+   "url": "https://www.astrospace.it/2026/12/21/lesa-sta-valutando-di-cambiare-la-traiettoria-di-juice-attorno-a-giove-per-proteggerla-dalle-radiazioni/",
+   "date": "2026-12-21T09:10:26.000Z",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6f0.png",
+   "tags": [
+    "ESA",
+    "Esplorazione spaziale",
+    "Scienza",
+    "Sistema solare",
+    "Europa",
+    "Giove",
+    "Juice",
+    "radiazioni"
+   ],
+   "category": "esplorazione",
+   "placeId": "juice"
+  },
+  {
+   "id": "astrospace-kZWxsYS10ZXJyYS8",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Officina Stellare fornirà ad Argotec nuovi telescopi spaziali per una costellazione di osservazione della Terra",
+   "summary": "Officina Stellare ha firmato con Argotec S.R.L., parte del gruppo Argotec Group S.P.A., un nuovo contratto da circa 1.7 milioni di Euro per la fornitura di telescopi spaziali. Saranno installati…",
+   "url": "https://www.astrospace.it/2026/12/21/officina-stellare-fornira-ad-argotec-nuovi-telescopi-spaziali-per-una-costellazione-di-osservazione-della-terra/",
+   "date": "2026-12-21T09:03:05.000Z",
+   "image": "https://www.astrospace.it/wp-content/uploads/2026/12/render_orizzontale_v3-scaled.jpg",
+   "tags": [
+    "Satelliti",
+    "Space economy",
+    "Spazio Italiano",
+    "Argotec",
+    "Officina Stellare",
+    "satelliti",
+    "Spazio italiano",
+    "Telescopi"
+   ],
+   "category": "scienza",
+   "placeId": null
+  },
+  {
    "id": "nasa-pcmFsLWdhbGF4eS8",
    "source": "nasa",
    "sourceName": "NASA",
@@ -53,7 +160,7 @@
    "sourceName": "Astrospace",
    "lang": "it",
    "title": "Dove, quando e perché seguire il Volo 16 di Starship. Nuovo tentativo di doppia cattura",
-   "summary": "Dopo il successo del volo di novembre, SpaceX punta a ripetere e migliorare i risultati ottenuti. Durante quel lancio, infatti, non erano riusciti a recuperare il Super Heavy, rinunciando così…",
+   "summary": "Aggiornamento: Il lancio è stato annullato durante il countdown, a 20 minuti circa dal lancio previsto. SpaceX ha annunciato un nuovo tentativo di lancio per la sera del 21 dicembre…",
    "url": "https://www.astrospace.it/2026/12/20/dove-quando-e-perche-seguire-il-volo-16-di-starship-nuovo-tentativo-di-doppia-cattura/",
    "date": "2026-12-20T09:27:47.000Z",
    "image": "https://www.astrospace.it/wp-content/uploads/2026/12/render_orizzontale_v3-scaled.jpg",
@@ -226,34 +333,6 @@
    ],
    "category": "stazioni",
    "placeId": "iss"
-  },
-  {
-   "id": "nasa-tYnktZWxlbWVudC8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-   "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and…",
-   "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-   "date": "2026-12-18T16:56:28.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048&h=2048&fit=clip",
-   "tags": [],
-   "category": "esplorazione",
-   "placeId": "saturn"
-  },
-  {
-   "id": "nasa-sb2d5LW9mZmljZS8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "EIC: Earth Science Technology Office",
-   "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to…",
-   "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-   "date": "2026-12-18T16:00:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_preview.png?w=150&h=150&fit=clip",
-   "tags": [],
-   "category": "altro",
-   "placeId": null
   },
   {
    "id": "astrospace-xhc3NpYS1oZWJlLw",
@@ -912,51 +991,6 @@
    "placeId": null
   },
   {
-   "id": "astrospace-1hbWF6b24tbGVvLw",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Amazon ha acquistato 28 lanci del razzo Terran R di Relativity Space per Amazon Leo",
-   "summary": "Amazon ha annunciato il 10 dicembre di aver firmato un nuovo accordo con Relativity Space per 28 lanci del razzo Terran R, destinati al trasporto della costellazione di satelliti Amazon…",
-   "url": "https://www.astrospace.it/2026/12/10/amazon-ha-acquistato-28-lanci-del-razzo-terran-r-di-relativity-space-per-amazon-leo/",
-   "date": "2026-12-10T16:18:21.000Z",
-   "image": "https://images.squarespace-cdn.com/content/v1/59a8fb50d2b8575fad311abb/1687302779606-6BR2BFFOLWNNDICEKC9H/GLHF_0033.JPG?format=1000w",
-   "tags": [
-    "Satelliti",
-    "Amazon",
-    "amazon leo",
-    "lanci",
-    "Relativity Space",
-    "satelliti",
-    "Terran R"
-   ],
-   "category": "lancio",
-   "placeId": null
-  },
-  {
-   "id": "astrospace-pZm9ybmltZW50by8",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "L’SLS di Artemis III sarà portato sulla rampa a fine dicembre per un primo test di rifornimento",
-   "summary": "La NASA porterà l’SLS di Artemis III sulla rampa di lancio non prima di lunedì 28 dicembre. Il lanciatore lascerà il Vehicle Assembly Building (VAB) del Kennedy Space Center, in…",
-   "url": "https://www.astrospace.it/2026/12/10/sls-artemis-iii-rampa-test-rifornimento/",
-   "date": "2026-12-10T16:09:50.000Z",
-   "image": "https://okapiorbits.space/wp-content/uploads/2018/05/31100433_135902750597095_9112045475225141248_o-e1568207524271.jpg",
-   "tags": [
-    "Esplorazione spaziale",
-    "Luna",
-    "NASA",
-    "Speciale Artemis",
-    "Artemis",
-    "Artemis III",
-    "Luca Parmitano",
-    "Nasa"
-   ],
-   "category": "lancio",
-   "placeId": "lc39a"
-  },
-  {
    "id": "esa-bi1hdC1tZXJjdXJ5",
    "source": "esa",
    "sourceName": "ESA",
@@ -1053,34 +1087,6 @@
    "tags": [],
    "category": "scienza",
    "placeId": "gaia"
-  },
-  {
-   "id": "esa-cm9pZC1taXNzaW9u",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Hera Assemble! 10 ways we made ESA's asteroid mission",
-   "summary": "Space missions are the last word in ‘form follows function’. Why then did the European Space Agency’s Hera spacecraft – extending human presence far beyond the limits of astronaut survivability, to a binary asteroid system millions of kilometres from Earth –…",
-   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission",
-   "date": "2026-12-01T14:23:26.000Z",
-   "image": "https://media.esa.int/global/public/common/misc/2026/12/hera-exploded-clean-ezgif-com-speed.gif",
-   "tags": [],
-   "category": "esplorazione",
-   "placeId": "hera"
-  },
-  {
-   "id": "esa-0LWluLWRlY2FkZXM",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Ozone hole one of the largest in decades",
-   "summary": "In contrast to the 2025 seasonal ozone hole above Antarctica, which was the fifth smallest since 1992, this year’s ozone hole ranks as one of the largest in 48 years.",
-   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-5p/ozone-hole-one-of-the-largest-in-decades",
-   "date": "2026-11-26T13:00:00.000Z",
-   "image": "https://media.esa.int/global/public/on-demand/image/2026/11/402797/image-thumb__402797__fit_large/ozone2026.c601061a.webp",
-   "tags": [],
-   "category": "altro",
-   "placeId": null
   }
  ]
 }
