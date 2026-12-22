@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T07:13:27.627Z",
+ "generated": "2026-12-22T15:11:27.319Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,122 @@
   }
  ],
  "items": [
+  {
+   "id": "astrospace-kdWxpLWx1bmFyaS8",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "La NASA assegna nuovi contratti per la Moon Base per il trasporto di esperimenti e studi sui collegamenti tra moduli lunari",
+   "summary": "La NASA ha assegnato nuovi contratti per lo sviluppo della Moon Base, la futura base lunare permanente. Il più importante è andato all’azienda statunitense Voyager Technologies, che dovrà portare sulla…",
+   "url": "https://www.astrospace.it/2026/12/22/la-nasa-assegna-nuovi-contratti-per-la-moon-base-per-il-trasporto-di-esperimenti-e-studi-sui-collegamenti-tra-moduli-lunari/",
+   "date": "2026-12-22T12:29:39.000Z",
+   "image": "https://d2pn8kiwq2w21t.cloudfront.net/images/07DC0740-B184-4059-8122-7DD9F6579435.width-1320.jpg",
+   "tags": [
+    "Esplorazione spaziale",
+    "Luna",
+    "NASA",
+    "Space economy",
+    "Base lunare",
+    "contratti",
+    "Esplorazione Lunare",
+    "moon base"
+   ],
+   "category": "esplorazione",
+   "placeId": "moon"
+  },
+  {
+   "id": "astrospace-zY29ub3NjaXV0by8",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "La missione Hera dell’ESA è stata estesa: nel 2028 sorvolerà Benguella, un asteroide quasi sconosciuto",
+   "summary": "La missione Hera dell’ESA continuerà oltre la data di conclusione prevista. Il Consiglio del programma di Sicurezza spaziale dell’ESA ha approvato un’estensione, con cui, dopo aver concluso lo studio di…",
+   "url": "https://www.astrospace.it/2026/12/22/la-missione-hera-dellesa-e-stata-estesa-nel-2028-sorvolera-benguella-un-asteroide-quasi-sconosciuto/",
+   "date": "2026-12-22T11:57:30.000Z",
+   "image": "https://media.esa.int/global/public/common/misc/2026/12/403257/image-thumb__403257__fit_large/benguella-mission-extension.23c36683.webp",
+   "tags": [
+    "ESA",
+    "Esplorazione spaziale",
+    "Scienza",
+    "Sistema solare",
+    "asteroidi",
+    "HERA"
+   ],
+   "category": "esplorazione",
+   "placeId": "hera"
+  },
+  {
+   "id": "esa-b3duLWFzdGVyb2lk",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Extended Hera mission will go to unknown asteroid",
+   "summary": "The European Space Agency’s Hera mission for planetary defence will go on to visit a third asteroid once its current exploration of the Didymos and Dimorphos binary system comes to an end next year. After an 11-month trip into the inner Asteroid Belt, the…",
+   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid",
+   "date": "2026-12-22T09:59:14.000Z",
+   "image": "https://media.esa.int/global/public/common/misc/2026/12/2-hera-360-v2-ezgif-com-optimize.gif",
+   "tags": [],
+   "category": "esplorazione",
+   "placeId": "hera"
+  },
+  {
+   "id": "esa-lZC1pbi1ldXJvcGU",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Artemis solar wing controller tested in Europe",
+   "summary": "The technology responsible for moving the European Service Module’s solar arrays that power NASA’s Orion spacecraft was recently tested at ESTEC, ESA’s technical centre in the Netherlands.",
+   "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
+   "date": "2026-12-22T08:58:32.000Z",
+   "image": "https://media.esa.int/global/public/common/misc/2026/12/403230/image-thumb__403230__fit_large/21-12-26%20ESM%20SADA%20testing%20ESTEC%20high-res-3az-9052.071190cb.webp",
+   "tags": [],
+   "category": "esplorazione",
+   "placeId": "moon"
+  },
+  {
+   "id": "astrospace-kaS1naGlhY2Npby8",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Vent’anni di dati di Hubble suggeriscono che il pianeta nano Haumea abbia un nucleo roccioso e un mantello di ghiaccio",
+   "summary": "Il pianeta nano Haumea, uno degli oggetti più strani del Sistema solare, avrebbe una struttura interna a strati, con un nucleo roccioso e un mantello di ghiaccio. Lo avrebbe confermato…",
+   "url": "https://www.astrospace.it/2026/12/22/ventanni-di-dati-di-hubble-suggeriscono-che-il-pianeta-nano-haumea-abbia-un-nucleo-roccioso-e-un-mantello-di-ghiaccio/",
+   "date": "2026-12-22T08:51:29.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSWX9062M7YRWA8PD9P8JS.tif?w=2000&h=2000&fit=clip",
+   "tags": [
+    "Astronomia e astrofisica",
+    "Scienza",
+    "Sistema solare",
+    "Fascia di Kuiper",
+    "Haumea",
+    "Hubble",
+    "pianeta nano"
+   ],
+   "category": "scienza",
+   "placeId": "hubble"
+  },
+  {
+   "id": "astrospace-lLWRpLXRpdGFuby8",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Installato su Dragonfly lo strumento DraGNS, che studierà la composizione della superficie di Titano",
+   "summary": "Un altro strumento scientifico è stato installato su Dragonfly, il drone della NASA che esplorerà Titano, la più grande luna di Saturno. Si chiama DraGNS (Dragonfly Gamma-ray and Neutron Spectrometer)…",
+   "url": "https://www.astrospace.it/2026/12/22/installato-su-dragonfly-lo-strumento-dragns-che-studiera-la-composizione-della-superficie-di-titano/",
+   "date": "2026-12-22T08:40:29.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Adjust.jpg?w=1536&h=1536&fit=clip",
+   "tags": [
+    "Esplorazione spaziale",
+    "NASA",
+    "Scienza",
+    "Sistema solare",
+    "dragonfly",
+    "Nasa",
+    "Titano"
+   ],
+   "category": "esplorazione",
+   "placeId": "saturn"
+  },
   {
    "id": "nasa-nLXdpdGgtZ2FpYS8",
    "source": "nasa",
@@ -144,20 +260,6 @@
    "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
    "date": "2026-12-21T20:28:21.000Z",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&h=861&fit=clip",
-   "tags": [],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "nasa-YXJ5LXNjaWVuY2Uv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
-   "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary…",
-   "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
-   "date": "2026-12-21T20:25:40.000Z",
-   "image": null,
    "tags": [],
    "category": "altro",
    "placeId": null
@@ -297,6 +399,20 @@
     "Spazio italiano",
     "Telescopi"
    ],
+   "category": "scienza",
+   "placeId": null
+  },
+  {
+   "id": "nasa-pcmFsLWdhbGF4eS8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+   "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+   "date": "2026-12-21T05:05:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&h=2048&fit=clip",
+   "tags": [],
    "category": "scienza",
    "placeId": null
   },
@@ -874,27 +990,6 @@
    "placeId": null
   },
   {
-   "id": "astrospace-1wYS1mbG9yaWRhLw",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Relativity Space costruirà in Florida una seconda rampa, una fabbrica e un sito di test per il Terran R",
-   "summary": "Relativity Space ha annunciato il 10 dicembre un piano di espansione delle proprie infrastrutture in Florida per il Terran R. Il piano comprende una seconda rampa di lancio a Cape…",
-   "url": "https://www.astrospace.it/2026/12/13/relativity-space-terran-r-seconda-rampa-florida/",
-   "date": "2026-12-13T09:17:41.000Z",
-   "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solar_System_true_color.jpg",
-   "tags": [
-    "Space economy",
-    "Cape Canaveral",
-    "Kennedy space center",
-    "lanci",
-    "Relativity Space",
-    "Terran R"
-   ],
-   "category": "lancio",
-   "placeId": "lc39a"
-  },
-  {
    "id": "esa-luLWFsaWdubWVudA",
    "source": "esa",
    "sourceName": "ESA",
@@ -907,74 +1002,6 @@
    "tags": [],
    "category": "esplorazione",
    "placeId": "hera"
-  },
-  {
-   "id": "astrospace-OS1vcGEtaWNleWUv",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Leonardo potrà salire fino al 29,9% di Avio, ma esclude un’OPA concorrente a quella di ICEYE",
-   "summary": "Il consiglio di amministrazione di Leonardo ha approvato giovedì 10 dicembre la possibilità di aumentare la propria partecipazione in Avio fino a un massimo del 29.9%, dall’attuale 18.04% del capitale.…",
-   "url": "https://www.astrospace.it/2026/12/11/leonardo-avio-29-9-opa-iceye/",
-   "date": "2026-12-11T11:31:18.000Z",
-   "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solar_System_true_color.jpg",
-   "tags": [
-    "Space economy",
-    "Spazio Italiano",
-    "Avio",
-    "ICEYE",
-    "Leonardo",
-    "OPA",
-    "Vega"
-   ],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "astrospace-YXRpLWEtdGVycmEv",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "La sonda Voyager 1 ha ripreso a inviare dati a Terra",
-   "summary": "La sonda Voyager 1 della NASA ha ripreso a inviare dati alla Terra. L’8 dicembre sono arrivati di nuovo i dati ingegneristici, quelli che descrivono lo stato di salute della…",
-   "url": "https://www.astrospace.it/2026/12/11/la-sonda-voyager-1-ha-ripreso-a-inviare-dati-a-terra/",
-   "date": "2026-12-11T09:43:25.000Z",
-   "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solar_System_true_color.jpg",
-   "tags": [
-    "Esplorazione spaziale",
-    "NASA",
-    "Sistema solare",
-    "Deep Space Network",
-    "JPL",
-    "Nasa",
-    "Voyager",
-    "Voyager 1"
-   ],
-   "category": "esplorazione",
-   "placeId": null
-  },
-  {
-   "id": "astrospace-Juby1hbC1zb2xlLw",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "La Parker Solar Probe ha superato il 30° perielio in orbita attorno al Sole",
-   "summary": "La sonda Parker Solar Probe della NASA ha superato il suo 30° perielio, cioè il 30° passaggio nel punto della sua orbita più vicino al Sole. Il massimo avvicinamento è avvenuto…",
-   "url": "https://www.astrospace.it/2026/12/11/la-parker-solar-probe-ha-superato-il-30-perielio-in-orbita-attorno-al-sole/",
-   "date": "2026-12-11T08:51:52.000Z",
-   "image": "https://assets.science.nasa.gov/content/dam/science/missions/psp/ParkerOrbit30.jpg",
-   "tags": [
-    "Astronomia e astrofisica",
-    "Esplorazione spaziale",
-    "NASA",
-    "Scienza",
-    "Sistema solare",
-    "corona solare",
-    "Nasa",
-    "Parker Solar Probe"
-   ],
-   "category": "esplorazione",
-   "placeId": "parker"
   },
   {
    "id": "esa-bi1hdC1tZXJjdXJ5",
@@ -1045,34 +1072,6 @@
    "tags": [],
    "category": "esplorazione",
    "placeId": "hera"
-  },
-  {
-   "id": "esa-uZXRpYy1zdG9ybXM",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Swarm unveils the impacts of different geomagnetic storms",
-   "summary": "Swarm reveals how three different types of geomagnetic storm affect Earth’s upper atmosphere, shedding new light on the complex processes that shape our near-Earth space environment.",
-   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms",
-   "date": "2026-12-02T14:15:12.000Z",
-   "image": "https://media.esa.int/global/public/on-demand/image/2026/12/402913/image-thumb__402913__fit_large/swarm-geomag-storms-1796136138.772e3b3b.webp",
-   "tags": [],
-   "category": "altro",
-   "placeId": null
-  },
-  {
-   "id": "esa-5LWFuZC1iZXlvbmQ",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-   "summary": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever…",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-   "date": "2026-12-02T09:00:00.000Z",
-   "image": "https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__fit_large/gaia-dr4-rgb-cartesian-2000x1000.6ca46ae2.webp",
-   "tags": [],
-   "category": "scienza",
-   "placeId": "gaia"
   }
  ]
 }
