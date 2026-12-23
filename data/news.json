@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T20:55:56.799Z",
+ "generated": "2026-12-23T00:56:57.005Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,44 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-zdC1jb3ZlcmFnZS8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST…",
+   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "date": "2026-12-22T22:28:49.000Z",
+   "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "tags": [
+    "Space Launch System (SLS)",
+    "Artemis",
+    "Artemis 3",
+    "Human Spaceflight Mission Directorate",
+    "Kennedy Space Center",
+    "Missions"
+   ],
+   "category": "esplorazione",
+   "placeId": "moon"
+  },
+  {
+   "id": "nasa-B1bXAtbW9kdWxlLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+   "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first…",
+   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "date": "2026-12-22T21:57:06.000Z",
+   "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "tags": [
+    "Humans in Space",
+    "International Space Station (ISS)"
+   ],
+   "category": "stazioni",
+   "placeId": "iss"
+  },
   {
    "id": "nasa-vb24tdG8tbWFycy8",
    "source": "nasa",
@@ -75,6 +113,20 @@
    ],
    "category": "starship",
    "placeId": null
+  },
+  {
+   "id": "esa-1vbi1hcmlhbmUtNg",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+   "summary": "Following a technical event affecting the launcher’s ground support means, the launch has been postponed to early January 2027. The new launch date will be announced soon.",
+   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+   "date": "2026-12-22T20:00:00.000Z",
+   "image": "https://media.esa.int/global/public/on-demand/image/2026/12/403081/image-thumb__403081__fit_large/metop-sg-b1-a6-fairing-1797000407.6bc3ac40.webp",
+   "tags": [],
+   "category": "lancio",
+   "placeId": "kourou"
   },
   {
    "id": "nasa-bGFuaWMtY2xvdWQv",
@@ -320,56 +372,6 @@
    "tags": [],
    "category": "altro",
    "placeId": null
-  },
-  {
-   "id": "nasa-1sYXVuY2gtcGFkLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-   "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the…",
-   "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-   "date": "2026-12-21T19:56:24.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg?w=2048",
-   "tags": [
-    "Artemis",
-    "Kennedy Space Center"
-   ],
-   "category": "lancio",
-   "placeId": "lc39a"
-  },
-  {
-   "id": "esa-1vbi1hcmlhbmUtNg",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-   "summary": "Due to unfavourable weather conditions, the launch is rescheduled to 23 December at 01:36 CET (22 December at 21:36 local time).",
-   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-   "date": "2026-12-21T19:45:00.000Z",
-   "image": "https://media.esa.int/global/public/on-demand/image/2026/12/403081/image-thumb__403081__fit_large/metop-sg-b1-a6-fairing-1797000407.6bc3ac40.webp",
-   "tags": [],
-   "category": "lancio",
-   "placeId": "kourou"
-  },
-  {
-   "id": "nasa-QtbGFuZHNjYXBlLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-   "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec…",
-   "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-   "date": "2026-12-21T16:36:57.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg?w=2048",
-   "tags": [
-    "Mars Odyssey",
-    "Jet Propulsion Laboratory",
-    "Mars",
-    "Mars Exploration Program"
-   ],
-   "category": "esplorazione",
-   "placeId": "mars"
   },
   {
    "id": "esa-LWZvci1nYWxpbGVv",
