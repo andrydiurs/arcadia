@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T00:56:57.005Z",
+ "generated": "2026-12-23T06:52:34.308Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -34,6 +34,20 @@
  ],
  "items": [
   {
+   "id": "nasa-ItZzE1Ni0yNS03Lw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+   "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+   "date": "2026-12-23T05:05:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500&h=2048&fit=clip",
+   "tags": [],
+   "category": "scienza",
+   "placeId": null
+  },
+  {
    "id": "nasa-zdC1jb3ZlcmFnZS8",
    "source": "nasa",
    "sourceName": "NASA",
@@ -60,7 +74,7 @@
    "sourceName": "NASA",
    "lang": "en",
    "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first…",
+   "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two…",
    "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
    "date": "2026-12-22T21:57:06.000Z",
    "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
@@ -358,20 +372,6 @@
    ],
    "category": "esplorazione",
    "placeId": "moon"
-  },
-  {
-   "id": "nasa-Fuay1vZi1mdWVsLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-   "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-   "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-   "date": "2026-12-21T20:28:21.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&h=861&fit=clip",
-   "tags": [],
-   "category": "altro",
-   "placeId": null
   },
   {
    "id": "esa-LWZvci1nYWxpbGVv",
