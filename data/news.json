@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T20:21:50.314Z",
+ "generated": "2026-12-24T00:36:04.782Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,20 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-Nvbi1vbi1tYXJzLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+   "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it…",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+   "date": "2026-12-23T22:42:08.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip",
+   "tags": [],
+   "category": "esplorazione",
+   "placeId": "gale"
+  },
   {
    "id": "nasa-aGFwZS1hdC1qcGwv",
    "source": "nasa",
@@ -243,20 +257,6 @@
    "placeId": null
   },
   {
-   "id": "esa-1vbi1hcmlhbmUtNg",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-   "summary": "Following a technical event affecting the launcher’s ground support means, the launch has been postponed to early January 2027. The new launch date will be announced soon.",
-   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-   "date": "2026-12-22T20:00:00.000Z",
-   "image": "https://media.esa.int/global/public/on-demand/image/2026/12/403081/image-thumb__403081__fit_large/metop-sg-b1-a6-fairing-1797000407.6bc3ac40.webp",
-   "tags": [],
-   "category": "lancio",
-   "placeId": "kourou"
-  },
-  {
    "id": "nasa-bGFuaWMtY2xvdWQv",
    "source": "nasa",
    "sourceName": "NASA",
@@ -399,20 +399,6 @@
    "tags": [],
    "category": "scienza",
    "placeId": "gaia"
-  },
-  {
-   "id": "nasa-hbGxlLWdyYW5kZS8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-   "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must…",
-   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-   "date": "2026-12-21T23:43:48.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip",
-   "tags": [],
-   "category": "esplorazione",
-   "placeId": "gale"
   },
   {
    "id": "astrospace-waWEtY2F0dHVyYS8",
@@ -1080,6 +1066,20 @@
    "tags": [],
    "category": "esplorazione",
    "placeId": "bepicolombo"
+  },
+  {
+   "id": "esa-1kaW1vcnBob3MtMg",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Hera’s asteroid shows its crater face",
+   "summary": "The outsized asteroid crater due to a spacecraft impact is picked out in shadow in this image from the European Space Agency’s Hera mission. The entire side of the smaller asteroid, Dimorphos, facing the larger asteroid Didymos, was turned into a flattened…",
+   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
+   "date": "2026-12-03T14:02:49.000Z",
+   "image": "https://media.esa.int/global/public/common/misc/2026/12/402940/image-thumb__402940__fit_large/shadow-dimorphos.a072388f.webp",
+   "tags": [],
+   "category": "esplorazione",
+   "placeId": "hera"
   }
  ]
 }
