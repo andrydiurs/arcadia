@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T14:35:44.199Z",
+ "generated": "2026-12-24T20:24:54.643Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -43,7 +43,14 @@
    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
    "date": "2026-12-24T10:00:00.000Z",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
-   "tags": [],
+   "tags": [
+    "Astrophysics",
+    "Astrophysics Division",
+    "Exoplanets",
+    "Goddard Space Flight Center",
+    "Hubble Space Telescope",
+    "Stars"
+   ],
    "category": "scienza",
    "placeId": "hubble"
   },
@@ -57,7 +64,9 @@
    "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
    "date": "2026-12-24T05:05:00.000Z",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&h=1282&fit=clip",
-   "tags": [],
+   "tags": [
+    "APOD"
+   ],
    "category": "scienza",
    "placeId": null
   },
@@ -199,7 +208,9 @@
    "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
    "date": "2026-12-23T05:05:00.000Z",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/snr_g1562_57_original.png?w=2048&h=1737&fit=clip",
-   "tags": [],
+   "tags": [
+    "APOD"
+   ],
    "category": "scienza",
    "placeId": null
   },
