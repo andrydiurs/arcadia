@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T20:24:54.643Z",
+ "generated": "2026-12-25T06:48:31.645Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,22 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-LXNub3ctYW5nZWwv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+   "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+   "date": "2026-12-25T05:05:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
+   "tags": [
+    "APOD"
+   ],
+   "category": "scienza",
+   "placeId": null
+  },
   {
    "id": "nasa-1hdG1vc3BoZXJlLw",
    "source": "nasa",
@@ -251,29 +267,6 @@
    ],
    "category": "stazioni",
    "placeId": "iss"
-  },
-  {
-   "id": "nasa-vb24tdG8tbWFycy8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-   "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s…",
-   "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-   "date": "2026-12-22T20:29:55.000Z",
-   "image": "https://www.youtube.com/embed/Yp4uTeQWb1Y",
-   "tags": [
-    "General",
-    "Ames Research Center",
-    "Armstrong Flight Research Center",
-    "Glenn Research Center",
-    "Goddard Institute for Space Studies",
-    "Goddard Space Flight Center",
-    "Human Spaceflight Mission Directorate",
-    "Jet Propulsion Laboratory"
-   ],
-   "category": "esplorazione",
-   "placeId": "mars"
   },
   {
    "id": "astrospace-lhLXNwYXppYWxlLw",
