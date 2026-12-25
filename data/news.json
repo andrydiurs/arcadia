@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T06:48:31.645Z",
+ "generated": "2026-12-25T14:27:23.696Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,29 @@
   }
  ],
  "items": [
+  {
+   "id": "astrospace-yYWNjb250YXJjaS8",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Cinque anni dal lancio del James Webb. Cosa ci ha raccontato finora, e cosa può ancora raccontarci?",
+   "summary": "Il 25 dicembre 2021, poco dopo le 13:20 italiane, proprio durante il pranzo del giorno di Natale, un razzo Ariane 5 partiva dallo spazioporto europeo di Kourou, in Guyana Francese…",
+   "url": "https://www.astrospace.it/2026/12/25/cinque-anni-dal-lancio-del-james-webb-cosa-ci-ha-raccontato-finora-e-cosa-puo-ancora-raccontarci/",
+   "date": "2026-12-25T09:00:07.000Z",
+   "image": "https://www.astrospace.it/wp-content/uploads/2026/12/weic2623a.jpg",
+   "tags": [
+    "Approfondimento",
+    "Astronomia e astrofisica",
+    "NASA",
+    "Scienza",
+    "anniversario",
+    "James Webb",
+    "James Webb Space Telescope",
+    "Telescopio spaziale"
+   ],
+   "category": "lancio",
+   "placeId": "jwst-l2"
+  },
   {
    "id": "nasa-LXNub3ctYW5nZWwv",
    "source": "nasa",
@@ -977,29 +1000,6 @@
    ],
    "category": "starship",
    "placeId": "starbase"
-  },
-  {
-   "id": "astrospace-cmRpLWFydGVtaXMv",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Il Kazakistan è il 79esimo Paese a firmare gli Accordi Artemis",
-   "summary": "Il Kazakistan ha aderito agli Accordi Artemis, diventando il 79esimo Paese firmatario. La firma è avvenuta domenica 13 dicembre a Miami Beach, in Florida, a margine del G20 che si…",
-   "url": "https://www.astrospace.it/2026/12/14/kazakistan-79esimo-paese-accordi-artemis/",
-   "date": "2026-12-14T06:59:28.000Z",
-   "image": "https://www.astrospace.it/wp-content/uploads/2023/08/photo_2023-08-14-11.29.57.jpeg",
-   "tags": [
-    "Esplorazione spaziale",
-    "Luna",
-    "NASA",
-    "Speciale Artemis",
-    "Accordi Artemis",
-    "Artemis",
-    "Baikonur",
-    "Esplorazione Lunare"
-   ],
-   "category": "esplorazione",
-   "placeId": "moon"
   },
   {
    "id": "esa-luLWFsaWdubWVudA",
