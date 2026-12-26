@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T14:27:23.696Z",
+ "generated": "2026-12-26T10:49:51.557Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,22 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-jb2lzLW1pbGxldC8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+   "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+   "date": "2026-12-26T05:05:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&h=1542&fit=clip",
+   "tags": [
+    "APOD"
+   ],
+   "category": "scienza",
+   "placeId": null
+  },
   {
    "id": "astrospace-yYWNjb250YXJjaS8",
    "source": "astrospace",
@@ -273,23 +289,6 @@
    ],
    "category": "esplorazione",
    "placeId": "moon"
-  },
-  {
-   "id": "nasa-B1bXAtbW9kdWxlLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two…",
-   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-   "date": "2026-12-22T21:57:06.000Z",
-   "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "tags": [
-    "Humans in Space",
-    "International Space Station (ISS)"
-   ],
-   "category": "stazioni",
-   "placeId": "iss"
   },
   {
    "id": "astrospace-lhLXNwYXppYWxlLw",
