@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T06:13:11.438Z",
+ "generated": "2026-12-28T02:34:24.645Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -208,6 +208,20 @@
    ],
    "category": "stazioni",
    "placeId": "iss"
+  },
+  {
+   "id": "esa-9uc3RlbGxhdGlvbg",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Watch live: Italy expands IRIDE constellation",
+   "summary": "The next six satellites in the IRIDE constellation will be launched on board a Vega-C rocket on 28 December at 10:44 CET. Watch live coverage from 10:25 CET.",
+   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/watch-live-italy-expands-iride-constellation",
+   "date": "2026-12-23T15:15:00.000Z",
+   "image": "https://media.esa.int/global/public/common/image/2026/11/402585/image-thumb__402585__fit_large/nimbus-sar-iride.9fc8d363.webp",
+   "tags": [],
+   "category": "lancio",
+   "placeId": "kourou"
   },
   {
    "id": "esa-taW4tc3VubGlnaHQ",
@@ -1064,20 +1078,6 @@
    "tags": [],
    "category": "esplorazione",
    "placeId": "bepicolombo"
-  },
-  {
-   "id": "esa-1kaW1vcnBob3MtMg",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Hera’s asteroid shows its crater face",
-   "summary": "The outsized asteroid crater due to a spacecraft impact is picked out in shadow in this image from the European Space Agency’s Hera mission. The entire side of the smaller asteroid, Dimorphos, facing the larger asteroid Didymos, was turned into a flattened…",
-   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
-   "date": "2026-12-03T14:02:49.000Z",
-   "image": "https://media.esa.int/global/public/common/misc/2026/12/402940/image-thumb__402940__fit_large/shadow-dimorphos.a072388f.webp",
-   "tags": [],
-   "category": "esplorazione",
-   "placeId": "hera"
   }
  ]
 }
