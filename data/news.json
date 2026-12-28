@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T10:40:37.477Z",
+ "generated": "2026-12-28T21:17:18.548Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,94 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-ZXhwbG9yYXRpb24v",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+   "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the…",
+   "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "date": "2026-12-28T20:58:44.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048",
+   "tags": [
+    "Artemis Accords",
+    "General",
+    "Office of International and Interagency Relations (OIIR)"
+   ],
+   "category": "esplorazione",
+   "placeId": null
+  },
+  {
+   "id": "nasa-lbGxpdGUtZGF0YS8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+   "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+   "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+   "date": "2026-12-28T15:25:51.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/image%20(9).png?w=1800&h=1030&fit=clip",
+   "tags": [
+    "Earth Science"
+   ],
+   "category": "industria",
+   "placeId": null
+  },
+  {
+   "id": "nasa-JzLXRvLWxpZ2h0Lw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Webb Telescope Brings Hidden Stars to Light",
+   "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another…",
+   "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+   "date": "2026-12-28T15:13:01.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016",
+   "tags": [
+    "James Webb Space Telescope (JWST)",
+    "Star Clusters"
+   ],
+   "category": "scienza",
+   "placeId": "jwst-l2"
+  },
+  {
+   "id": "esa-0YWx5LXMtaXJpZGU",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Six radar satellites join Italy’s IRIDE",
+   "summary": "Six Nimbus SAR satellites have joined the IRIDE constellation. The satellites were launched on Vega-C from Europe’s Spaceport in French Guiana.",
+   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+   "date": "2026-12-28T12:30:00.000Z",
+   "image": "https://media.esa.int/global/public/common/image/2026/12/403258/image-thumb__403258__fit_large/six-iride-satellites-lift-off-on-vega-c.95bab323.webp",
+   "tags": [],
+   "category": "lancio",
+   "placeId": "kourou"
+  },
+  {
+   "id": "astrospace-xpYW5hLWlyaWRlLw",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Vega-C ha portato in orbita i primi sei satelliti radar Nimbus SAR della costellazione italiana IRIDE",
+   "summary": "Un razzo Vega-C ha portato in orbita i primi sei satelliti con tecnologia radar Nimbus SAR della costellazione italiana IRIDE. Il lancio della missione VV31 è avvenuto alle 10:44 italiane…",
+   "url": "https://www.astrospace.it/2026/12/28/vega-c-ha-portato-in-orbita-i-primi-sei-satelliti-radar-nimbus-sar-della-costellazione-italiana-iride/",
+   "date": "2026-12-28T11:28:49.000Z",
+   "image": "https://www.astrospace.it/wp-content/uploads/2026/11/IRIDE-sar-1024x577.jpeg",
+   "tags": [
+    "ASI",
+    "ESA",
+    "Satelliti",
+    "Spazio Italiano",
+    "Avio",
+    "IRIDE",
+    "Italia",
+    "Lancio"
+   ],
+   "category": "lancio",
+   "placeId": "kourou"
+  },
   {
    "id": "nasa-lci1tYW5pdG9iYS8",
    "source": "nasa",
@@ -174,72 +262,6 @@
    ],
    "category": "scienza",
    "placeId": null
-  },
-  {
-   "id": "nasa-Nvbi1vbi1tYXJzLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-   "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it…",
-   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-   "date": "2026-12-23T22:42:08.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip",
-   "tags": [],
-   "category": "esplorazione",
-   "placeId": "gale"
-  },
-  {
-   "id": "nasa-aGFwZS1hdC1qcGwv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-   "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern…",
-   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-   "date": "2026-12-23T17:00:09.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
-   "tags": [
-    "MoonFall",
-    "Earth's Moon",
-    "Jet Propulsion Laboratory",
-    "Moon Base"
-   ],
-   "category": "esplorazione",
-   "placeId": "moon"
-  },
-  {
-   "id": "nasa-FjZS1taXNzaW9uLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-   "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols…",
-   "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-   "date": "2026-12-23T16:02:41.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
-   "tags": [
-    "Curiosity (Rover)",
-    "Jet Propulsion Laboratory",
-    "Mars",
-    "Mars Exploration Program"
-   ],
-   "category": "esplorazione",
-   "placeId": "gale"
-  },
-  {
-   "id": "esa-9uc3RlbGxhdGlvbg",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Watch live: Italy expands IRIDE constellation",
-   "summary": "The next six satellites in the IRIDE constellation will be launched on board a Vega-C rocket on 28 December at 10:44 CET. Watch live coverage from 10:25 CET.",
-   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/watch-live-italy-expands-iride-constellation",
-   "date": "2026-12-23T15:15:00.000Z",
-   "image": "https://media.esa.int/global/public/common/image/2026/11/402585/image-thumb__402585__fit_large/nimbus-sar-iride.9fc8d363.webp",
-   "tags": [],
-   "category": "lancio",
-   "placeId": "kourou"
   },
   {
    "id": "esa-taW4tc3VubGlnaHQ",
@@ -989,27 +1011,6 @@
    ],
    "category": "lancio",
    "placeId": null
-  },
-  {
-   "id": "astrospace-RpLXN0YXJzaGlwLw",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "SpaceX ha annunciato le possibili date per il volo 16 di Starship",
-   "summary": "SpaceX ha annunciato le possibili date per il volo 16 di Starship. La prima data utile è il 20 dicembre, con un backup il 21 e il 22 dicembre. Il…",
-   "url": "https://www.astrospace.it/2026/12/14/spacex-ha-annunciato-le-possibili-date-per-il-volo-16-di-starship/",
-   "date": "2026-12-14T19:53:47.000Z",
-   "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solar_System_true_color.jpg",
-   "tags": [
-    "SpaceX",
-    "booster 23",
-    "ship 43",
-    "Starbase",
-    "Starship",
-    "volo 16"
-   ],
-   "category": "starship",
-   "placeId": "starbase"
   },
   {
    "id": "esa-luLWFsaWdubWVudA",
