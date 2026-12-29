@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T21:17:18.548Z",
+ "generated": "2026-12-29T11:53:38.241Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,42 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-Mtb2YtdXJhbnVzLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+   "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+   "date": "2026-12-29T05:05:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&h=925&fit=clip",
+   "tags": [
+    "APOD"
+   ],
+   "category": "scienza",
+   "placeId": "uranus"
+  },
+  {
+   "id": "nasa-tMjAyNy10aHJlZS8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Counting Down to 2027: Three",
+   "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+   "date": "2026-12-29T05:00:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdown_three_oli_20140906.jpg?w=1440&h=1600&fit=clip",
+   "tags": [
+    "Earth Observatory",
+    "Heat & Radiation",
+    "Ice & Glaciers",
+    "Landsat 8 / LDCM (Landsat Data Continuity Mission)",
+    "Volcanoes"
+   ],
+   "category": "altro",
+   "placeId": null
+  },
   {
    "id": "nasa-ZXhwbG9yYXRpb24v",
    "source": "nasa",
@@ -220,43 +256,6 @@
    "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
    "date": "2026-12-25T05:05:00.000Z",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
-   "tags": [
-    "APOD"
-   ],
-   "category": "scienza",
-   "placeId": null
-  },
-  {
-   "id": "nasa-1hdG1vc3BoZXJlLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-   "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-   "date": "2026-12-24T10:00:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
-   "tags": [
-    "Astrophysics",
-    "Astrophysics Division",
-    "Exoplanets",
-    "Goddard Space Flight Center",
-    "Hubble Space Telescope",
-    "Stars"
-   ],
-   "category": "scienza",
-   "placeId": "hubble"
-  },
-  {
-   "id": "nasa-yLWluLXgtcmF5cy8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-   "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-   "date": "2026-12-24T05:05:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&h=1282&fit=clip",
    "tags": [
     "APOD"
    ],
