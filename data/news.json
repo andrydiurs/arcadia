@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T11:53:38.241Z",
+ "generated": "2026-12-29T19:27:43.592Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,43 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-1pbi1vcmlvbi1hLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Dramatic, Colorful Scene in Orion A",
+   "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and…",
+   "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "date": "2026-12-29T15:23:02.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048",
+   "tags": [
+    "Chandra X-Ray Observatory"
+   ],
+   "category": "altro",
+   "placeId": null
+  },
+  {
+   "id": "astrospace-tc3VsbGEtbHVuYS8",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Ecco le prime informazioni su Lunarlink, la costellazione di SpaceX per internet sulla Luna",
+   "summary": "SpaceX ha presentato un piano per realizzare una costellazione satellitare per le telecomunicazioni per collegare la Terra alla Luna. L’azienda ha presentato alla Federal Communications Commission (FCC) una richiesta di…",
+   "url": "https://www.astrospace.it/2026/12/29/ecco-le-prime-informazioni-su-lunarlink-la-costellazione-di-spacex-per-internet-sulla-luna/",
+   "date": "2026-12-29T12:02:21.000Z",
+   "image": "https://www.astrospace.it/wp-content/uploads/2026/12/Orbite_Lunarlink-scaled.png",
+   "tags": [
+    "Space economy",
+    "SpaceX",
+    "Luna",
+    "lunarlink",
+    "starlink",
+    "Starship"
+   ],
+   "category": "esplorazione",
+   "placeId": "moon"
+  },
   {
    "id": "nasa-Mtb2YtdXJhbnVzLw",
    "source": "nasa",
@@ -245,22 +282,6 @@
    ],
    "category": "lancio",
    "placeId": "jwst-l2"
-  },
-  {
-   "id": "nasa-LXNub3ctYW5nZWwv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-   "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-   "date": "2026-12-25T05:05:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
-   "tags": [
-    "APOD"
-   ],
-   "category": "scienza",
-   "placeId": null
   },
   {
    "id": "esa-taW4tc3VubGlnaHQ",
@@ -987,29 +1008,6 @@
    ],
    "category": "lancio",
    "placeId": "kourou"
-  },
-  {
-   "id": "astrospace-pdGUtZXF1YXR5cy8",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Rocket Lab costruirà 160 bus satellitari Flatellite per la costellazione direct-to-device di Equatys",
-   "summary": "Rocket Lab ha ricevuto da Viasat un contratto da 591 milioni di dollari per progettare e costruire 160 bus satellitari per la costellazione di Equatys, la società fondata da Viasat…",
-   "url": "https://www.astrospace.it/2026/12/15/rocket-lab-160-flatellite-equatys/",
-   "date": "2026-12-15T08:39:29.000Z",
-   "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solar_System_true_color.jpg",
-   "tags": [
-    "Rocket Lab",
-    "Satelliti",
-    "Space economy",
-    "Costellazione",
-    "Direct To Device",
-    "Equatys",
-    "Flatellite",
-    "satelliti"
-   ],
-   "category": "lancio",
-   "placeId": null
   },
   {
    "id": "esa-luLWFsaWdubWVudA",
