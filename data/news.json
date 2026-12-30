@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T07:31:12.353Z",
+ "generated": "2026-12-30T15:41:40.424Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,28 @@
   }
  ],
  "items": [
+  {
+   "id": "astrospace-ZyZWRkYW1lbnRvLw",
+   "source": "astrospace",
+   "sourceName": "Astrospace",
+   "lang": "it",
+   "title": "Dopo tre attività extraveicolari, la ISS ha di nuovo entrambi i circuiti di raffreddamento funzionanti",
+   "summary": "La Stazione Spaziale Internazionale ha di nuovo entrambi i circuiti di raffreddamento esterni funzionanti. Martedì 29 dicembre l’astronauta della NASA Anil Menon e Joshua Kutryk, dell’Agenzia Spaziale Canadese (CSA), hanno…",
+   "url": "https://www.astrospace.it/2026/12/30/stazione-spaziale-internazionale-pompa-raffreddamento/",
+   "date": "2026-12-30T09:50:46.000Z",
+   "image": "https://www.astrospace.it/wp-content/uploads/2026/12/render_orizzontale_v3-scaled.jpg",
+   "tags": [
+    "Esplorazione spaziale",
+    "ISS",
+    "NASA",
+    "Anil Menon",
+    "EVA",
+    "Joshua Kutryk",
+    "Nasa"
+   ],
+   "category": "stazioni",
+   "placeId": "iss"
+  },
   {
    "id": "nasa-LWEtbmV3LXllYXIv",
    "source": "nasa",
@@ -985,29 +1007,6 @@
    "tags": [],
    "category": "esplorazione",
    "placeId": null
-  },
-  {
-   "id": "astrospace-yYWRhci1pcmlkZS8",
-   "source": "astrospace",
-   "sourceName": "Astrospace",
-   "lang": "it",
-   "title": "Fissato per il 23 dicembre il lancio dei satelliti Nimbus SAR della costellazione IRIDE",
-   "summary": "Avio ha fissato la data del lancio dei primi sei satelliti radar della costellazione italiana IRIDE. Partiranno mercoledì 23 dicembre alle 10:44 (ora italiana) con un razzo Vega-C dallo spazioporto…",
-   "url": "https://www.astrospace.it/2026/12/15/vega-c-vv31-satelliti-radar-iride/",
-   "date": "2026-12-15T10:02:25.000Z",
-   "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solar_System_true_color.jpg",
-   "tags": [
-    "ASI",
-    "ESA",
-    "Prossimo lancio",
-    "Satelliti",
-    "Spazio Italiano",
-    "Asi",
-    "Avio",
-    "IRIDE"
-   ],
-   "category": "lancio",
-   "placeId": "kourou"
   },
   {
    "id": "esa-luLWFsaWdubWVudA",
