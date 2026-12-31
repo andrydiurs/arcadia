@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T21:44:53.492Z",
+ "generated": "2026-12-31T09:41:08.116Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,41 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-vZi1sYXVuY2hlcy8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 31 – A Year of Launches",
+   "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+   "date": "2026-12-31T05:05:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
+   "tags": [
+    "APOD"
+   ],
+   "category": "lancio",
+   "placeId": null
+  },
+  {
+   "id": "nasa-dG8tMjAyNy1vbmUv",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Counting Down to 2027: One",
+   "summary": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+   "date": "2026-12-31T05:00:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg?w=1440&h=1600&fit=clip",
+   "tags": [
+    "Clouds",
+    "Earth Observatory",
+    "Landsat 8 / LDCM (Landsat Data Continuity Mission)",
+    "Topography"
+   ],
+   "category": "altro",
+   "placeId": null
+  },
   {
    "id": "nasa-vbm9yLWF3YXJkcy8",
    "source": "nasa",
@@ -212,42 +247,6 @@
    ],
    "category": "esplorazione",
    "placeId": "moon"
-  },
-  {
-   "id": "nasa-Mtb2YtdXJhbnVzLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-   "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-   "date": "2026-12-29T05:05:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&h=925&fit=clip",
-   "tags": [
-    "APOD"
-   ],
-   "category": "scienza",
-   "placeId": "uranus"
-  },
-  {
-   "id": "nasa-tMjAyNy10aHJlZS8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Counting Down to 2027: Three",
-   "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-   "date": "2026-12-29T05:00:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdown_three_oli_20140906.jpg?w=1440&h=1600&fit=clip",
-   "tags": [
-    "Earth Observatory",
-    "Heat & Radiation",
-    "Ice & Glaciers",
-    "Landsat 8 / LDCM (Landsat Data Continuity Mission)",
-    "Volcanoes"
-   ],
-   "category": "altro",
-   "placeId": null
   },
   {
    "id": "esa-0YWx5LXMtaXJpZGU",
