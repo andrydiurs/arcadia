@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T17:38:36.445Z",
+ "generated": "2026-12-31T22:59:31.050Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,28 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-zLWZyb20tbmFzYS8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+   "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the…",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "date": "2026-12-31T17:00:05.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg?w=2048&h=2048&fit=clip",
+   "tags": [
+    "Earth's Moon",
+    "Meteor Showers",
+    "Quadrantids",
+    "Skywatching",
+    "Skywatching Tips",
+    "The Solar System",
+    "Venus"
+   ],
+   "category": "esplorazione",
+   "placeId": "venus"
+  },
   {
    "id": "nasa-stcm9sbHMtb3V0Lw",
    "source": "nasa",
@@ -224,23 +246,6 @@
    ],
    "category": "altro",
    "placeId": null
-  },
-  {
-   "id": "nasa-lcy1jb250cmFjdC8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Awards Program Analysis, Support Services Contract",
-   "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1…",
-   "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-   "date": "2026-12-29T21:05:59.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp?w=1920",
-   "tags": [
-    "Goddard Space Flight Center",
-    "Langley Research Center"
-   ],
-   "category": "industria",
-   "placeId": "goddard"
   },
   {
    "id": "astrospace-tc3VsbGEtbHVuYS8",
