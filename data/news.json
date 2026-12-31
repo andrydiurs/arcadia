@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T09:41:08.116Z",
+ "generated": "2026-12-31T17:38:36.445Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,37 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-stcm9sbHMtb3V0Lw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Artemis III SLS Short Stack Rolls Out",
+   "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack…",
+   "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+   "date": "2026-12-31T15:38:20.000Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg?w=1365",
+   "tags": [
+    "Artemis 3",
+    "Kennedy Space Center"
+   ],
+   "category": "lancio",
+   "placeId": "lc39a"
+  },
+  {
+   "id": "esa-reS1hc3Rlcm9pZHM",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Hera’s underlit view of rocky asteroids",
+   "summary": "This latest image from the European Space Agency’s Hera mission for planetary defence flips the standard view of its target Didymos and Dimorphos asteroids: underlighting from the Sun exaggerates every bump and wrinkle – like someone shining up a flashlight…",
+   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids",
+   "date": "2026-12-31T13:54:01.000Z",
+   "image": "https://media.esa.int/global/public/common/misc/2026/12/403315/image-thumb__403315__fit_large/shadow-cast.e1215d41.webp",
+   "tags": [],
+   "category": "esplorazione",
+   "placeId": "hera"
+  },
   {
    "id": "nasa-vZi1sYXVuY2hlcy8",
    "source": "nasa",
@@ -210,22 +241,6 @@
    ],
    "category": "industria",
    "placeId": "goddard"
-  },
-  {
-   "id": "nasa-1pbi1vcmlvbi1hLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Dramatic, Colorful Scene in Orion A",
-   "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and…",
-   "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-   "date": "2026-12-29T15:23:02.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048",
-   "tags": [
-    "Chandra X-Ray Observatory"
-   ],
-   "category": "altro",
-   "placeId": null
   },
   {
    "id": "astrospace-tc3VsbGEtbHVuYS8",
@@ -1066,20 +1081,6 @@
    "tags": [],
    "category": "scienza",
    "placeId": "roman"
-  },
-  {
-   "id": "esa-LTEwLWRlY2VtYmVy",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "BepiColombo orbiters to separate on 9–10 December",
-   "summary": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration…",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-   "date": "2026-12-04T08:05:56.000Z",
-   "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
-   "tags": [],
-   "category": "esplorazione",
-   "placeId": "bepicolombo"
   }
  ]
 }
