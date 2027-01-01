@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T03:37:24.934Z",
+ "generated": "2027-01-01T12:00:26.899Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,43 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-tc3VtbWVyLXNreS8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+   "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+   "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+   "date": "2027-01-01T05:05:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg?w=2900&h=1813&fit=clip",
+   "tags": [
+    "APOD"
+   ],
+   "category": "scienza",
+   "placeId": null
+  },
+  {
+   "id": "nasa-xsLWNvdW50aW5nLw",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "2027 and Still Counting",
+   "summary": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+   "date": "2027-01-01T05:00:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg?w=1440&h=600&fit=clip",
+   "tags": [
+    "Aqua",
+    "Earth Observatory",
+    "Landsat 8 / LDCM (Landsat Data Continuity Mission)",
+    "Landsat 9",
+    "NOAA-20 (JPSS-1)",
+    "Terra"
+   ],
+   "category": "altro",
+   "placeId": null
+  },
   {
    "id": "nasa-ZWxlYXNlL25hc2Ev",
    "source": "nasa",
@@ -194,23 +231,6 @@
    "placeId": null
   },
   {
-   "id": "nasa-93eS1jaGljYWdvLw",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Snowy Chicago",
-   "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks…",
-   "url": "https://www.nasa.gov/image-article/snowy-chicago/",
-   "date": "2026-12-30T16:33:12.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg?w=2048",
-   "tags": [
-    "Earth",
-    "International Space Station (ISS)"
-   ],
-   "category": "stazioni",
-   "placeId": "iss"
-  },
-  {
    "id": "astrospace-ZyZWRkYW1lbnRvLw",
    "source": "astrospace",
    "sourceName": "Astrospace",
@@ -231,22 +251,6 @@
    ],
    "category": "stazioni",
    "placeId": "iss"
-  },
-  {
-   "id": "nasa-LWEtbmV3LXllYXIv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-   "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
-   "date": "2026-12-30T05:05:00.000Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=2048&h=2048&fit=clip",
-   "tags": [
-    "APOD"
-   ],
-   "category": "scienza",
-   "placeId": null
   },
   {
    "id": "astrospace-tc3VsbGEtbHVuYS8",
