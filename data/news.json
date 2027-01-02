@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T12:00:26.899Z",
+ "generated": "2027-01-02T07:59:31.829Z",
  "note": "Generato da tools/build-news.mjs. Solo titolo, estratto breve, immagine del feed e link all'originale.",
  "sources": [
   {
@@ -33,6 +33,22 @@
   }
  ],
  "items": [
+  {
+   "id": "nasa-lcy1pbi1zcGFjZS8",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2027 January 2 – Galaxies in Space",
+   "summary": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+   "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+   "date": "2027-01-02T05:05:00.000Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg?w=4096&h=2731&fit=clip",
+   "tags": [
+    "APOD"
+   ],
+   "category": "scienza",
+   "placeId": null
+  },
   {
    "id": "nasa-tc3VtbWVyLXNreS8",
    "source": "nasa",
@@ -213,22 +229,6 @@
    ],
    "category": "esplorazione",
    "placeId": "moon"
-  },
-  {
-   "id": "nasa-ZW52aXJvbm1lbnQv",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-   "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for…",
-   "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-   "date": "2026-12-30T19:07:59.000Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490",
-   "tags": [
-    "NASA Engineering and Safety Center"
-   ],
-   "category": "altro",
-   "placeId": null
   },
   {
    "id": "astrospace-ZyZWRkYW1lbnRvLw",
